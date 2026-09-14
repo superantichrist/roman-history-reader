@@ -10,7 +10,7 @@
   "bookLabel": "제36권",
   "sourceKind": "fragment",
   "preservationLabel": "부분 보존",
-  "periodLabel": "기원전 216–146년 · 부분 보존",
+  "periodLabel": "기원전 150–148년",
   "chapterCount": 17,
   "passageCount": 42,
   "translationCount": 42,
@@ -54,7 +54,21 @@
       "korean": "이처럼 중대한 주제와 거대한 사건을 다루면서도, 우리가 개별 연설을 양편의 논변이 맞붙는 경연처럼 꾸미지 않은 까닭을 묻는 사람이 있을지 모른다. 대다수 역사가가 양쪽이 할 법한 말을 지어내어 그렇게 하기 때문이다. 내가 이런 서술 방식 자체를 배척하지 않는다는 사실은 역사 곳곳에서 이미 분명히 했다. 민회 연설과 정치가들의 의견을 여러 차례 전했기 때문이다. 그러나 내가 언제나 무슨 수를 써서라도 그렇게 하려는 것은 아니라는 점이 이제 드러날 것이다. 이번 일보다 더 눈에 띄는 주제도, 더 풍부한 재료와 대조도 좀처럼 찾기 어렵다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 150년",
+        "yearStartBce": 150,
+        "yearEndBce": 150,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-1-005-007",
@@ -75,7 +89,21 @@
       "korean": "나에게도 이런 수사를 꾸미기보다 손쉬운 준비는 없었을 것이다. 그러나 정치가는 제시된 모든 안건을 두고 기발한 말을 찾아 장황하게 늘어놓을 것이 아니라, 언제나 당면한 상황에 알맞은 말을 해야 한다고 나는 생각한다. 역사가 역시 독자 앞에서 웅변을 연습하거나 자기 재능을 과시할 것이 아니라, 실제로 말해진 내용을 가능한 한 세밀하게 조사하여 밝혀야 하며, 그중에서도 상황의 핵심을 찌르고 실질적인 것을 골라야 한다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 150년",
+        "yearStartBce": 150,
+        "yearEndBce": 150,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-2-001-004",
@@ -101,7 +129,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 150년",
+        "yearStartBce": 150,
+        "yearEndBce": 150,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-3-001-004",
@@ -127,7 +169,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-3-005-008",
@@ -149,7 +205,21 @@
       "korean": "앞서 말한 우티카인과 똑같이 행동해도 이제는 로마인에게 새롭거나 놀라운 일로 보이지 않을 것이었다. 그들에게 남은 선택은 악과 악 사이의 선택, 곧 용감하게 전쟁을 받아들이거나 자신들의 처분권을 넘기는 것뿐이었다. 평의회에서는 여러 사람이 온갖 의견을 비밀리에 논의한 끝에 전권 사절들을 뽑았다. 이들은 눈앞의 형편을 살펴 조국에 이롭다고 판단되는 대로 행동하라는 명령을 받고 떠났다. 사절은 ‘스트뤼타노스’라는 별명의 기스콘, 하밀카르, 미스데스, 길리마스, 마곤이었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-3-009",
@@ -168,7 +238,21 @@
       "korean": "카르타고 사절들이 로마에 도착했을 때에는 이미 전쟁이 의결되고 장군들이 군대를 이끌고 출발한 뒤였다. 사태가 더는 선택의 여지를 주지 않자 그들은 자신들의 처분권을 로마에 넘겼다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-4-001-004",
@@ -190,7 +274,21 @@
       "korean": "이러한 처분권의 양도는 앞에서도 설명했지만, 지금 요점만 다시 일깨울 필요가 있다. 자신을 로마의 처분에 맡기는 자들은 먼저 자기들의 영토와 그 안의 도시를 내준다. 그와 함께 그 영토와 도시에 있는 남녀 모두, 강과 항구와 성소와 무덤까지 내준다. 요컨대 로마인이 모든 것의 주인이 되고, 넘긴 자들은 그 무엇의 주인도 아니게 된다. 카르타고인이 이러한 내용으로 항복을 선언하고 얼마 뒤 원로원에 불려 들어가자, 법무관이 원로원의 결정을 전했다. 원로원은 그들이 현명한 결정을 내렸다고 인정하여 자유와 법, 영토 전체, 그리고 공공과 개인의 모든 재산을 그들에게 보장한다는 내용이었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-4-005-007",
@@ -211,7 +309,21 @@
       "korean": "카르타고인은 이 말을 듣고 기뻐했다. 최악의 선택지들 가운데서도 원로원이 자신들에게 잘 대해 주어 가장 필요하고 중대한 것들을 허락했다고 여겼기 때문이다. 이어 법무관은 원로원과 장로회의 아들 가운데 300명을 뽑아 30일 안에 릴뤼바이온으로 인질로 보내고, 집정관들이 내리는 명령에 복종하면 이 보장을 받을 것이라고 밝혔다. 카르타고인은 집정관들이 무슨 명령을 내릴지 잠시 걱정했지만, 당장은 곧바로 떠나 이 소식을 조국에 알리려고 서둘렀다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-4-008-009",
@@ -231,7 +343,21 @@
       "korean": "사절들이 카르타고에 돌아와 세부 내용을 시민들에게 설명했다. 시민들은 나머지 문제에서는 사절들이 받아들일 만한 결정을 내렸다고 보았지만, ‘도시’에 관한 언급이 없었다는 점 때문에 크게 멈칫하고 깊은 불안에 빠졌다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-5-001-004",
@@ -253,7 +379,21 @@
       "korean": "이때 ‘브렛티오스인’ 마곤이 사내답고 실질적인 말을 했다고 전한다. 자기들과 조국을 위해 결단을 내릴 때는 두 번뿐인데 그중 한 번은 이미 지나갔다고 했다. 지금 와서 집정관들이 무엇을 명령할지, 원로원이 왜 도시에 관해서는 아무 말도 하지 않았는지를 걱정할 것이 아니라, 처분권을 넘길 바로 그때 그것을 따졌어야 한다는 말이었다. 이미 넘겼으니 명령이 완전히 오만하고 예상을 벗어난 것이 아닌 한, 어떤 것이든 받아들여야 함을 분명히 알아야 했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-5-005-007",
@@ -274,7 +414,21 @@
       "korean": "명령이 그런 것이라면 그때 다시 결정하면 된다. 전쟁을 나라 안으로 끌어들여 그것이 가져올 온갖 참상을 겪을 것인지, 적의 공격을 두려워하여 명령받는 모든 것을 스스로 받아들일 것인지를 말이다. 모두가 닥쳐온 전쟁과 알 수 없는 앞날 때문에 명령에 복종하는 쪽으로 기울었으므로 인질들을 릴뤼바이온으로 보내기로 했다. 그들은 즉시 젊은이 300명을 뽑아 큰 울음과 눈물 속에 떠나보냈다. 가족과 친족이 저마다 배웅했고, 특히 여인들이 그 비통함을 한층 불붙였다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-5-008-009",
@@ -298,7 +452,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-6-001-004",
@@ -321,6 +489,20 @@
       "notes": [],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-36/06-utica-cape-roman-landing.webp",
         "alt": "우티카 곶에 상륙하는 로마 함대와 해안 진영, 만 건너 도시에서 오는 카르타고 사절단을 그린 고각 재구성",
@@ -346,7 +528,21 @@
       "korean": "나이가 더 많은 집정관은 그들의 뜻과 결단을 칭찬한 뒤, 속임수나 은폐 없이 모든 무기와 투사 병기를 넘기라고 명령했다. 사절들은 명령을 따르겠다고 했지만, 자기들이 무기를 포기한 뒤 로마군이 그것을 가지고 떠나 버리면 어떤 일이 생길지도 고려해 달라고 요청했다. 그래도 카르타고인은 무기를 넘겼다. — 그제야 도시가 짊어지고 있던 군비가 얼마나 막대했는지 드러났다. 로마인에게 넘긴 무장은 20만 벌을 넘었고 투석기는 2천 대였다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-7-001-005",
@@ -373,7 +569,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-8-001-006",
@@ -401,7 +611,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-8-007-008",
@@ -425,7 +649,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-9-001-004",
@@ -447,7 +685,21 @@
       "korean": "로마인이 카르타고인을 전쟁으로 굴복시켰을 때 그 처리에 관해서, 또 그리스에서 일어난 가짜 필리포스의 사건에 관해서 사람들은 처음에는 카르타고 문제를, 뒤에는 가짜 필리포스 문제를 두고 수많은 상반된 말을 했다. 카르타고 문제를 두고는 판단과 견해가 엇갈렸다. 어떤 이들은 로마인이 패권을 위해 현명하고 실질적인 결정을 내렸다고 찬성했다. 여러 차례 로마와 패권을 다퉜고 기회가 오면 지금도 다시 다툴 수 있는 도시, 머리 위에 위협처럼 매달린 그 도시를 제거하여 조국의 지배를 굳힌 일은 이성 있고 멀리 내다보는 사람들의 처사라는 주장이었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-9-005-007",
@@ -468,7 +720,21 @@
       "korean": "다른 이들은 이에 반대했다. 로마인은 그런 방침으로 패권을 얻은 것이 아니며, 이제 조금씩 아테나이와 라케다이몬의 지배욕으로 빠져들고 있다고 했다. 출발은 그들보다 늦었어도 지금 보이는 징후로 볼 때 같은 종말에 닿으리라는 말이었다. 예전에는 모든 적과 싸워 이긴 뒤, 상대가 로마에 복종하고 명령을 따라야 한다고 인정하는 데서 멈췄다. 그러나 이제 페르세우스의 일을 통해 속뜻의 첫머리를 드러내 마케도니아 왕국을 뿌리째 들어냈고, 지금 카르타고 처리로 그 방침을 완성했다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-9-008-009",
@@ -488,7 +754,21 @@
       "korean": "카르타고인은 돌이킬 수 없는 잘못을 저지른 일이 없고, 명령받은 것은 무엇이든 받아들이며 감내하려 했는데도 로마인이 그들을 두고 돌이킬 수 없이 가혹한 결정을 내렸다는 비판이었다. 또 다른 이들은 로마 민족은 본래 시민적 규범을 지키며, 특히 전쟁을 숨김없이 용감하게 치르는 점을 자기들의 고유한 긍지로 삼았다고 말했다. 밤에 기습하거나 매복하지 않고, 속임수와 기만으로 하는 일은 모두 물리치며 오직 공개적으로 얼굴을 맞대는 위험만이 자신들에게 어울린다고 여겼다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-9-010-013",
@@ -510,7 +790,21 @@
       "korean": "그런데 이번에는 카르타고인을 상대하며 모든 일을 속임수와 기만으로 처리했다. 하나는 조금씩 내보이고 다른 하나는 숨기기를 거듭하여, 마침내 동맹국들이 카르타고를 도울 모든 희망을 앗아 갔다. 이것은 시민국가 로마의 선택보다 군주가 권력을 다루는 방식에 더 어울리며, 바른 이치로 보면 신성모독과 조약 위반에 가까운 행위라는 주장이었다. 이에 다시 반박하는 사람들도 있었다. 카르타고인이 처분권을 넘기기 전에 로마인이 일부 조건만 조금씩 내보이고 나머지를 드러내는 방식으로 일을 처리했다면 그런 비난을 받아 마땅하다. 하지만 카르타고인 스스로 로마인이 자신들을 어떻게 처리하든 맡기겠다고 한 뒤, 로마인이 그 권한에 따라 좋다고 판단한 것을 차례로 명령했다면, 그 행위는 신성모독은커녕 조약 위반에도 거의 가깝지 않다는 것이었다. 더러는 아예 불의한 행위도 아니라고 했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-9-014-016",
@@ -531,7 +825,21 @@
       "korean": "모든 비난은 본질상 세 부류 가운데 하나로 들어가는데, 로마의 행위는 어느 것에도 속하지 않는다는 논리였다. 신성모독은 신과 부모와 죽은 자에게 죄를 짓는 것이고, 조약 위반은 맹세나 문서로 맺은 합의를 거슬러 행동하는 것이며, 불의는 법과 관습에 어긋나는 일을 저지르는 것이다. 지금 로마인은 어느 비난에도 해당하지 않았다. 신과 부모와 죽은 자에게 죄를 짓지 않았고 맹세나 조약을 깨뜨리지도 않았다. 오히려 로마 쪽에서 조약을 어긴 카르타고인을 고발하고 있었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-9-017",
@@ -550,7 +858,21 @@
       "korean": "법과 관습도, 개인적으로 준 신의도 저버리지 않았다는 것이다. 카르타고인이 자발적으로 모든 처분권을 맡겼으므로 로마인은 원하는 일을 할 권한을 받았다. 그런데 카르타고인이 명령에 복종하지 않자 그 권한으로 강제력을 행사했을 뿐이라는 주장이었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-10-001-004",
@@ -577,6 +899,20 @@
       ],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-36/10-strymon-macedonia-campaign.webp",
         "alt": "스트뤼몬강과 산악 지대를 사이에 두고 강을 건너 마케도니아 평원으로 진격하는 군대를 그린 고각 지형 재구성",
@@ -602,7 +938,21 @@
       "korean": "얼마 지나지 않아 그가 스트뤼몬강 이쪽에서도 마케도니아인을 회전으로 이겨 마케도니아 전역을 장악했다는 소식이 다시 닥쳤다. 테살리아인도 자신들마저 위험하다며 아카이아인에게 서신과 사절을 보내 원군을 요청했다. 사람들은 이 일을 놀랍고 뜻밖으로 여겼다. 일어난 일을 미리 그럴듯하게 보이게 할 만한 개연성도 합당한 이유도 전혀 없었기 때문이다. 당시 사람들은 이 일을 이렇게 받아들였다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-11-001-004",
@@ -624,7 +974,21 @@
       "korean": "마닐리우스가 펠로폰네소스의 아카이아인에게 공무를 위해 필요하니 메갈로폴리스인 폴뤼비오스를 서둘러 릴뤼바이온으로 보내면 좋겠다는 편지를 보냈다. 아카이아인은 집정관의 서신대로 나를 보내기로 했다. 나 역시 여러 이유에서 로마인에게 복종하는 것이 의무라고 여겨 다른 일을 모두 제쳐 두고 여름이 시작될 무렵 배를 탔다. 그러나 케르퀴라에 이르러, 카르타고인이 이미 인질들을 넘겼고 로마의 명령에 전적으로 복종할 준비가 되어 있다는 집정관들의 편지가 그곳 주민에게 도착한 것을 알게 되었다. 전쟁이 끝나 더는 내가 필요하지 않다고 판단하여 다시 펠로폰네소스로 돌아왔다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-12-001-004",
@@ -646,7 +1010,21 @@
       "korean": "우리가 때로는 고유한 이름으로 자신을 가리키고, 때로는 ‘내가 이 말을 한 뒤’ 또는 ‘우리가 동의한 뒤’처럼 보통의 표현을 쓴다고 이상하게 여겨서는 안 된다. 나는 뒤에 서술할 사건들에 오랫동안 깊이 관여했으므로 자신을 가리키는 방식을 바꿔 쓸 수밖에 없다. 계속 이름을 내세워 같은 말을 되풀이하는 불편을 피하고, 매번 ‘나’와 ‘나 때문에’라고 하여 거슬리는 인상을 주는 일도 피하기 위해서다. 이 표현들을 두루 쓰고 언제나 그때에 어울리는 방식을 택함으로써, 가능한 한 지나친 자기 이야기가 주는 불쾌감을 벗어나려 한다. 이런 말은 본래 반갑게 받아들여지지 않지만, 다른 방법으로 문제를 밝힐 수 없을 때에는 자주 필요하다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-12-005",
@@ -665,7 +1043,21 @@
       "korean": "우연히도 이 문제에 도움이 된 일이 하나 있다. 내가 아는 한 우리 시대까지 내 고유한 이름과 똑같은 이름을 물려받은 사람이 아무도 없다는 점이다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-13-001-003",
@@ -690,7 +1082,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-14-001-003",
@@ -711,7 +1117,21 @@
       "korean": "로마인은 니코메데스의 공격을 저지하고 아탈로스가 프루시아스와 전쟁하지 못하게 할 사절들을 보냈다. 임명된 사람은 통풍 때문에 두 발을 전혀 쓰지 못하는 마르쿠스 리키니우스, 지붕기와가 머리에 떨어져 어떻게 살아남았는지 놀라울 만큼 머리 전체에 크고 많은 흉터가 난 아울루스 만키누스, 그리고 모든 로마인 가운데 판단력이 가장 둔하다고 여겨진 루키우스 말레올루스였다. 신속함과 담력이 필요한 임무였으니, 임명된 사람들은 이 일에 누구보다 어울리지 않아 보였다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-14-004-005",
@@ -735,7 +1155,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-15-001-006",
@@ -763,7 +1197,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-15-007",
@@ -782,7 +1230,21 @@
       "korean": "그러므로 그의 지배를 받던 민중은 아주 작은 희망이라도 붙잡자마자 왕에게서 마음을 돌리는 데 그치지 않고 그에게 복수하려는 돌이킬 수 없는 충동에 사로잡혔다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-16-001-004",
@@ -804,7 +1266,21 @@
       "korean": "리뷔아 노마드인의 왕 마시니사는 우리 시대의 왕들 가운데 가장 훌륭하고 가장 복된 사람이었다. 60년 넘게 다스렸고 누구보다 건강하고 장수하여 아흔 살에 이르렀다. 육체의 힘도 동시대 사람 가운데 가장 강했다. 서 있어야 할 때에는 같은 자리에 발을 딛고 온종일 서 있었고, 한번 앉으면 자리에서 일어나지 않고 계속 앉아 있었다. 밤낮을 이어 말을 타고 고생을 견뎌도 아무 탈이 없었다. 그의 육체적 힘을 보여 주는 증거가 있다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148년",
+        "yearStartBce": 148,
+        "yearEndBce": 148,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-16-005-008",
@@ -830,7 +1306,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148년",
+        "yearStartBce": 148,
+        "yearEndBce": 148,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-16-009-012",
@@ -856,7 +1346,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148년",
+        "yearStartBce": 148,
+        "yearEndBce": 148,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-17-001-002",
@@ -876,7 +1380,22 @@
       "korean": "폴뤼비오스는 공적인 사건과 개인의 뜻밖의 불행을 운과 운명 탓으로 돌리는 사람들을 비판하며 말한다. ‘나는 이제 실용적 역사가 허용하는 범위 안에서 이 문제를 구별해 말하려 한다. 인간으로서는 원인을 알아낼 수 없거나 알아내기 어려운 일이라면, 난감한 끝에 그것을 신이나 운에 돌릴 수도 있다. 이를테면 엄청난 폭우와 폭설이 계속 들이닥치거나, 반대로 가뭄과 서리 때문에 농작물이 망하는 일, 전염병이 계속 도는 일과 그 밖에 원인을 쉽게 찾을 수 없는 비슷한 일들이다.’",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "인구 감소와 운명·우연을 논하는 설명이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-17-003-005",
@@ -897,7 +1416,22 @@
       "korean": "‘그런 일은 원인을 알 수 없으므로 대중의 믿음을 따르는 것도 당연하다. 우리는 기도하고 제물을 바쳐 신을 달래며, 무슨 말을 하고 무슨 일을 해야 형편이 나아지고 닥친 재앙이 그칠지를 신에게 물으러 사람을 보낸다. 그러나 어떤 사건이 무슨 원인에서 왜 생겼는지 알아낼 수 있다면 그것까지 신에게 돌려서는 안 된다고 나는 생각한다. 예를 하나 들겠다. 우리 시대에 그리스 전역은 아이를 낳지 않는 풍조와 전반적인 인구 감소에 사로잡혔다. 줄곧 전쟁을 겪거나 전염병이 닥친 것도 아닌데 도시들은 텅 비고 땅에서는 수확이 사라졌다.’",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "인구 감소와 운명·우연을 논하는 설명이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-17-006-007",
@@ -917,7 +1451,22 @@
       "korean": "‘이 문제를 두고 우리가 무슨 말을 하거나 무슨 일을 해야 더 많은 사람이 생겨나고 도시를 더 잘 채워 살 수 있는지 신들에게 물으러 가자고 권한다면, 원인이 뻔하고 바로잡을 방법도 우리 손에 있는데 그런 자는 헛된 말을 하는 사람으로 보이지 않겠는가? 사람들은 허영과 돈 욕심, 게으름에 빠져 결혼하려 하지 않았다. 결혼하더라도 태어난 아이들을 기르려 하지 않고, 많아야 한두 명만 길러 큰 재산을 물려주고 호사스럽게 키우려 했다. 그러는 동안 재앙은 눈에 띄지 않게 빠르게 커졌다.’",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "인구 감소와 운명·우연을 논하는 설명이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-17-008-010",
@@ -938,7 +1487,22 @@
       "korean": "‘자녀가 한둘뿐인데 하나는 전쟁이, 다른 하나는 닥쳐온 병이 앗아 가면 집들이 비게 되는 것은 당연하다. 벌 떼가 사라지듯 도시도 조금씩 궁핍해지고 힘을 잃는다. 이런 폐해에서 어떻게 벗어날지를 신들에게 물을 필요가 없다. 보통 사람도 먼저 우리 스스로 욕망의 방향을 바꾸어야 하며, 그렇게 하지 못한다면 태어난 아이를 기르도록 법을 만들어야 한다고 말할 것이다. 이 문제에는 예언자도 기이한 계시도 필요 없다.’",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "인구 감소와 운명·우연을 논하는 설명이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-17-011-014",
@@ -964,7 +1528,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "인구 감소와 운명·우연을 논하는 설명이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-36-17-015-016",
@@ -984,7 +1563,22 @@
       "korean": "이 일을 보고 누가 다시 의문을 품지 않겠는가? 그 원인을 찾아내기는 어렵다. 그러므로 이런 상태라면 일어난 일을 신이 내린 광기라 부르고, 모든 마케도니아인에게 신들의 분노가 닥쳤다고 말할 수도 있을 것이다. 이는 앞으로 이어질 이야기에서 분명해진다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "인구 감소와 운명·우연을 논하는 설명이다.",
+        "resolution": "chapter"
+      }
     }
   ]
 }

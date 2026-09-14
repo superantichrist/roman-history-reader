@@ -10,7 +10,7 @@
   "bookLabel": "제20권",
   "sourceKind": "epitome",
   "preservationLabel": "후대 요약",
-  "periodLabel": "기원전 264–219년",
+  "periodLabel": "기원전 241–218년",
   "chapterCount": 1,
   "passageCount": 18,
   "translationCount": 18,
@@ -35,7 +35,18 @@
       "korean": "팔리스키인들은 반란을 일으켰다가 엿새 만에 완전히 제압되어 항복했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 241년",
+        "yearStartBce": 241,
+        "yearEndBce": 241,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-002",
@@ -54,7 +65,18 @@
       "korean": "스폴레티움에 식민시가 건설되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 241년",
+        "yearStartBce": 241,
+        "yearEndBce": 241,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-003",
@@ -73,7 +95,18 @@
       "korean": "이때 처음으로 리구리아인들을 상대로 군대가 진군했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 238년",
+        "yearStartBce": 238,
+        "yearEndBce": 238,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-004",
@@ -92,7 +125,18 @@
       "korean": "사르디니아인들과 코르시카인들은 반란을 일으켰다가 제압되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 238–231년",
+        "yearStartBce": 238,
+        "yearEndBce": 231,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-005",
@@ -111,7 +155,19 @@
       "korean": "베스타 여사제 투키아는 정결 의무를 어긴 죄로 유죄 판결을 받았다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 231–229년경",
+        "yearStartBce": 231,
+        "yearEndBce": 229,
+        "certainty": "approximate",
+        "scope": "context",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ],
+        "note": "투키아 일화의 연대는 전승이 엇갈린다. 이 요약의 사건 배열상 위치만 범위로 표시한다."
+      }
     },
     {
       "id": "periochae-20-per-006",
@@ -130,7 +186,18 @@
       "korean": "일리리아인들에게 파견된 사절 가운데 한 명이 살해되자 그들에게 전쟁이 선포되었다. 일리리아인들은 제압되어 항복했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 230–228년경",
+        "yearStartBce": 230,
+        "yearEndBce": 228,
+        "certainty": "approximate",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-007",
@@ -149,7 +216,18 @@
       "korean": "법무관의 수가 늘어나 모두 네 명이 되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 227년",
+        "yearStartBce": 227,
+        "yearEndBce": 227,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-008",
@@ -168,7 +246,18 @@
       "korean": "이탈리아로 침입한 알프스 너머의 갈리아인들이 섬멸되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 225년",
+        "yearStartBce": 225,
+        "yearEndBce": 225,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-009",
@@ -187,7 +276,18 @@
       "korean": "이 전쟁 당시 로마 인민이 로마인과 라틴계 동맹군을 합쳐 무장 병력 80만 명을 보유했다고 저자는 말한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 225년",
+        "yearStartBce": 225,
+        "yearEndBce": 225,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-010",
@@ -206,7 +306,18 @@
       "korean": "로마군이 이때 처음으로 파두스강 너머로 진군했으며, 인수브레스 갈리아인들은 몇 차례 전투에서 패한 끝에 항복했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 224–222년경",
+        "yearStartBce": 224,
+        "yearEndBce": 222,
+        "certainty": "approximate",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-011",
@@ -230,7 +341,18 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 222년",
+        "yearStartBce": 222,
+        "yearEndBce": 222,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-012",
@@ -249,7 +371,18 @@
       "korean": "히스트리아인들이 제압되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 221년",
+        "yearStartBce": 221,
+        "yearEndBce": 221,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-013",
@@ -268,7 +401,18 @@
       "korean": "일리리아인들은 다시 반란을 일으켰다가 진압되어 항복했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 219년",
+        "yearStartBce": 219,
+        "yearEndBce": 219,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-014",
@@ -287,7 +431,18 @@
       "korean": "감찰관들은 세 차례 인구조사를 마치고 정화 의식을 거행했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 234–220년",
+        "yearStartBce": 234,
+        "yearEndBce": 220,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-015",
@@ -306,7 +461,18 @@
       "korean": "첫 번째 인구조사에서 시민은 27만 212명으로 집계되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 234년",
+        "yearStartBce": 234,
+        "yearEndBce": 234,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-016",
@@ -325,7 +491,18 @@
       "korean": "해방노예들은 그전까지 모든 트리부스에 흩어져 있었으나 에스퀼리나·팔라티나·수부라나·콜리나, 네 트리부스로 한정되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 220년",
+        "yearStartBce": 220,
+        "yearEndBce": 220,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-017",
@@ -344,7 +521,18 @@
       "korean": "감찰관 가이우스 플라미니우스는 플라미니아 가도를 닦고 플라미니우스 경기장을 세웠다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 220년",
+        "yearStartBce": 220,
+        "yearEndBce": 220,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-20-per-018",
@@ -363,7 +551,18 @@
       "korean": "갈리아인들에게서 빼앗은 영토에 플라켄티아와 크레모나 식민시가 건설되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 218년",
+        "yearStartBce": 218,
+        "yearEndBce": 218,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     }
   ]
 }

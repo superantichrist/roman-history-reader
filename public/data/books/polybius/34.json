@@ -10,7 +10,7 @@
   "bookLabel": "제34권",
   "sourceKind": "fragment",
   "preservationLabel": "부분 보존",
-  "periodLabel": "기원전 216–146년 · 부분 보존",
+  "periodLabel": "지리학 논설 · 단일 사건 연도 없음",
   "chapterCount": 14,
   "passageCount": 46,
   "translationCount": 46,
@@ -58,7 +58,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-1-008-010",
@@ -79,7 +94,22 @@
       "korean": "그는 그곳에도 사람이 살며, 불볕 지대의 가장자리에 사는 이들의 거주지보다 기후가 온화하다고 말한다. 일부는 그 거주지를 직접 살펴보고 눈에 보이는 현상을 증언한 사람들의 보고를 제시하고, 일부는 태양의 자연스러운 운동을 근거로 추론한다. 태양은 회귀선에 다가갈 때와 멀어질 때 모두 그 부근에 오래 머문다. 감각상 거의 사십 일 동안 회귀선 위에 머무는 듯하며, 그 때문에 낮의 길이도 거의 사십 일 동안 비슷하게 유지된다. 그러므로 회귀선 아래의 거주지 위에 태양이 오래 머물면 지나치게 달아올라 극심한 열 때문에 사람이 살 수 없게 된다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-1-011-018",
@@ -109,7 +139,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-2-001-006",
@@ -133,7 +178,22 @@
       "korean": "참된 것은 하나도 없이 텅 빈 기담만 꾸며 내는 일은 호메로스답지 않다. 거짓을 말하더라도 실제의 참된 것들을 조금 섞어야 더 그럴듯해지는 법이기 때문이다. 폴뤼비오스도 오뒷세우스의 표류를 논하며 이렇게 주장한다. — 그는 그 표류 이야기를 실제 지리에 비추어 이해한 것이 옳다고 본다. 아이올로스는 조수 때문에 물길이 양방향으로 흐르고 빠져나가기 어려운 해협 지역에서 출항 시기를 미리 알려 준 사람이어서 ‘바람의 관리자’라 불리고 왕으로 여겨졌다는 것이다. 마찬가지로 다나오스는 아르고스의 수원을 찾아냈고, 아트레우스는 태양이 하늘의 운동과 반대로 움직이는 길을 밝혔으며, 예언자와 제물을 살피는 이들도 왕으로 세워졌다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-2-007-010",
@@ -155,7 +215,22 @@
       "korean": "이집트의 사제와 칼다이아인과 마고이도 어떤 지혜에서 남보다 뛰어나 옛사람들에게 지도권과 존경을 얻었다. 신들도 저마다 유용한 무언가를 발명한 까닭에 존경받았다. 폴뤼비오스는 이런 전제를 세워 아이올로스 이야기를 단순한 신화로만 듣지 못하게 하고, 오뒷세우스의 표류 전체도 그렇게 보지 못하게 한다. 트로이아 전쟁에 그렇듯 조금은 신화가 덧붙었지만, 전체 무대는 시인에게서도 이탈리아와 시켈리아의 지방사를 쓴 다른 작가들에게서도 시켈리아 일대였다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-2-011-015",
@@ -182,7 +257,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-2-016",
@@ -201,7 +291,22 @@
       "korean": "이곳에서는 나일강과 다른 물이 불어날 때와 같은 일이 벌어진다. 불이 나 숲이 탈 때에도 마찬가지다. 짐승들이 한데 몰려 불이나 물을 피해 달아나다가 더 강한 짐승의 먹이가 된다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-3-001-005",
@@ -224,7 +329,22 @@
       "korean": "이 말을 마친 뒤 그는 스퀼라이온 부근에서 이루어지는 갈레오테스잡이를 설명한다. 공동 감시자가 서 있고, 아래에는 노 두 개짜리 작은 배 여러 척이 떠 있는데 배마다 두 사람이 탄다. 한 사람은 노를 젓고 다른 사람은 작살을 들고 뱃머리에 선다. 물고기는 몸의 삼분의 일을 물 위로 내놓고 다니며, 감시자가 나타났다고 신호하면 배가 다가간다. 뱃머리의 사람은 손으로 작살을 내리꽂고 물고기의 몸에서 자루만 다시 뽑는다. 작살촉은 갈고리 모양이고 일부러 자루에 느슨하게 끼우며 긴 줄을 매달아 두었다. 다친 물고기가 몸부림치며 달아나는 동안에는 그 줄을 풀어 준다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-3-006-010",
@@ -247,7 +367,22 @@
       "korean": "물고기가 지치면 땅으로 끌어내거나, 몸집이 아주 크지 않으면 배 안으로 들어 올린다. 작살 자루가 바다에 빠져도 잃어버리지 않는다. 참나무와 전나무를 이어 만들었으므로 무거운 참나무 쪽이 잠기면 나머지가 물 위에 떠 쉽게 건질 수 있다. 갈레오테스의 칼 같은 주둥이가 워낙 크고 이 물고기를 잡는 일도 멧돼지 사냥처럼 거칠어서, 때로는 작은 배를 꿰뚫고 노 젓는 사람에게 상처를 입히기도 한다. 폴뤼비오스는 이런 사실에서도 호메로스가 말한 표류가 시켈리아 부근에서 일어났다고 짐작할 수 있다고 한다. 스퀼라이온 지방의 대표적인 사냥을 스퀼라에게 붙였고, 카륍디스의 묘사도 해협에서 일어나는 현상과 닮았기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-3-011-012",
@@ -267,7 +402,22 @@
       "korean": "‘하루에 세 번 토해 낸다’고 한 것은 ‘두 번’을 잘못 베낀 필사 오류이거나 사실을 잘못 안 역사적 오류일 수 있다. 메닝크스섬의 사정도 로토파고이인에 관한 이야기와 들어맞는다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-4-001-004",
@@ -289,7 +439,22 @@
       "korean": "맞지 않는 점이 있다면 변화나 무지, 또는 시인에게 허용된 자유 탓으로 돌려야 한다. 시의 자유는 사실과 극적 구성과 신화로 이루어진다. 사실의 목적은 진실이다. 이를테면 시인이 선박 목록에서 각 장소의 특징을 말하며 어떤 도시는 바위가 많고, 어떤 도시는 변방에 있고, 어떤 도시는 비둘기가 많으며, 또 어떤 도시는 바닷가에 있다고 하는 경우다. 극적 구성의 목적은 생생함으로, 싸우는 사람들을 무대에 올릴 때와 같다. 신화의 목적은 즐거움과 놀라움이다. 모든 것을 지어내는 것은 그럴듯하지도 호메로스답지도 않다. 사람들은 모두 그의 시를 철학적 탐구로 여기며, 시의 뜻을 따져서는 안 되고 시에서 사실을 찾지도 말라는 에라토스테네스의 주장처럼 보지 않는다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-4-005-007",
@@ -314,7 +479,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-4-008",
@@ -333,7 +513,22 @@
       "korean": "오뒷세우스가 시켈리아에 세 번이나 왔으면서 한 번도 해협을 지나지 않은 까닭을 묻는 사람들에게는, 뒤 시대 사람들도 모두 그 항로를 피했다는 말로 답한다. 폴뤼비오스의 설명은 이러하다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-5-001-004",
@@ -359,7 +554,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-5-005-009",
@@ -382,7 +592,22 @@
       "korean": "퓌테아스는 바다허파 같은 물질은 직접 보았고 나머지는 전해 들었다고 했다. 그곳에서 돌아온 뒤에는 가데이라에서 타나이스강까지 유럽의 오케아노스 연안을 전부 돌아보았다고도 했다. 폴뤼비오스는 사인이고 가난한 사람이 그처럼 먼 거리를 어떻게 바다와 육지로 여행할 수 있었겠느냐며 이 주장 역시 믿기 어렵다고 한다. 에라토스테네스는 이를 믿어야 할지 의심하면서도 브리타니아와 가데이라 및 이베리아에 관한 퓌테아스의 말은 믿었다. 그러나 폴뤼비오스는 차라리 이 사람보다 메세네인 에우헤메로스를 믿는 편이 훨씬 낫다고 한다. 에우헤메로스는 판카이아 한 나라로 항해했다고 말했을 뿐이지만, 퓌테아스는 헤르메스가 말한다 해도 믿기 어려울 유럽 북부를 세계 끝까지 살펴보았다고 했기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-5-010-014",
@@ -409,7 +634,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-6-001-004",
@@ -431,7 +671,22 @@
       "korean": "디카이아르코스는 펠로폰네소스에서 헤라클레스의 기둥까지 1만 스타디온이고, 아드리아해 맨 안쪽까지는 그보다 더 멀다고 했다. 펠로폰네소스에서 해협까지를 3천 스타디온으로 잡았으므로 해협에서 기둥까지 남은 거리는 7천 스타디온이다. 폴뤼비오스는 처음의 3천은 옳든 그르든 내버려 두지만, 7천은 해안을 따라 재도 바다 한가운데를 가로질러 재도 맞지 않는다고 한다. 해안선은 해협과 기둥을 양 끝으로 하고 나르보를 꼭짓점으로 삼은 둔각과 가장 비슷하다. 따라서 바다를 가로지르는 직선을 밑변으로, 앞서 말한 각을 이루는 두 해안선을 변으로 하는 삼각형이 생긴다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-6-005-007",
@@ -452,7 +707,22 @@
       "korean": "그 두 변 가운데 해협에서 나르보까지는 1만 1천2백 스타디온이 넘고, 나머지 변은 8천 스타디온에 조금 못 미친다. 한편 유럽에서 리비아까지의 가장 먼 구간도 튀레니아해에서는 3천 스타디온을 넘지 않는다고 모두 인정하며, 사르도해에서는 폭이 더 좁아진다. 그래도 폴뤼비오스는 이 거리도 3천이라 해 두고, 나르보의 만 깊이는 둔각의 꼭짓점에서 밑변으로 내린 수선처럼 2천 스타디온이라고 미리 가정하자고 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-6-008-013",
@@ -476,7 +746,22 @@
       "korean": "그러면 어린아이도 할 수 있는 계산으로 해협에서 기둥까지의 전체 해안선은 바다를 가로지른 직선보다 약 5백 스타디온 길다는 사실이 분명해진다고 한다. 여기에 펠로폰네소스에서 해협까지 3천 스타디온을 더하면 직선거리만으로도 디카이아르코스가 말한 수치의 두 배를 넘는다. 그의 계산대로라면 아드리아해 맨 안쪽까지는 그보다 더 멀다고 해야 한다. 그러나 누군가는 이렇게 말할 것이다. ‘친애하는 폴뤼비오스여, 그대 자신이 펠로폰네소스에서 레우카스까지 7백, 거기서 코르퀴라까지 다시 7백, 코르퀴라에서 케라우니아까지 또 7백, 케라우니아에서 오른편 이아퓌디아까지 일리리아 해안이 6천1백50스타디온이라고 한 수치들만 보아도 이 거짓은 경험으로 환히 드러난다. 디카이아르코스가 해협에서 기둥까지 7천이라 한 말과 그대가 증명한다는 말은 둘 다 거짓이다.’",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-6-014-015",
@@ -500,7 +785,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-7-001-003",
@@ -521,7 +821,22 @@
       "korean": "그다음 폴뤼비오스는 에라토스테네스의 수치들을 바로잡는데, 어떤 것은 더 옳고 어떤 것은 오히려 더 나쁘다. 에라토스테네스가 이타케에서 코르퀴라까지 3백 스타디온이라 하자 9백보다 멀다고 했고, 에피담노스에서 테살로니케까지 9백이라 하자 2천보다 멀다고 했다. 이 두 수정은 옳다. 그러나 에라토스테네스가 마살리아에서 기둥까지 7천, 퓌레네산맥에서 6천이라 한 데 맞서, 마살리아에서는 9천보다 멀고 퓌레네에서는 8천에 조금 못 미친다고 한 수치는 더 나쁘다. 에라토스테네스의 수치가 진실에 더 가깝기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-7-004-007",
@@ -543,7 +858,22 @@
       "korean": "오늘날 사람들은 길의 굴곡을 빼면 퓌레네산맥에서 서쪽 끝까지 이베리아 전체의 길이가 6천 스타디온보다 길지 않다고 인정한다. 그런데 폴뤼비오스는 타고스강 하나만도 발원지에서 하구까지 8천 스타디온이라고 한다. 지리학에서는 굴곡을 모두 합산하지 않으므로 이는 직선거리라는 뜻일 텐데, 타고스강 발원지는 퓌레네산맥에서도 1천 스타디온 넘게 떨어져 있다. 한편 에라토스테네스가 이베리아를 잘 모르고 그곳에 관해 서로 모순되는 말을 한다는 지적은 옳다. 그는 가데이라까지 유럽 서부에 갈라티아인이 산다고 말해 놓고, 이베리아를 차례로 서술할 때에는 그 사실을 잊어 갈라티아인을 어디에서도 언급하지 않는다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-7-008-011",
@@ -565,7 +895,22 @@
       "korean": "폴뤼비오스는 유럽의 길이가 리비아와 아시아의 길이를 합친 것보다 짧다고 제시하지만 비교 방식은 옳지 않다. 그는 헤라클레스의 기둥에 있는 해협 입구가 춘분 때의 해가 지는 방향에 있고, 타나이스강은 하지 때의 해가 뜨는 방향에서 흐른다고 한다. 그러므로 유럽의 길이는 하지 일출 방향과 춘분 일출 방향 사이의 차이만큼 두 대륙의 합친 길이보다 짧아진다. 아시아가 북쪽 반구에서 춘분 일출 방향으로 그만큼 더 뻗기 때문이다. — 유럽에는 여러 반도가 앞으로 튀어나와 있다. 폴뤼비오스의 설명은 에라토스테네스보다 낫지만 아직 충분하지 않다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-7-012-014",
@@ -586,7 +931,22 @@
       "korean": "에라토스테네스는 세 반도를 들었다. 헤라클레스의 기둥 쪽으로 뻗어 이베리아가 놓인 반도, 해협 쪽으로 뻗어 이탈리아가 놓인 반도, 말레아곶 쪽으로 뻗어 아드리아해와 에욱세이노스해 및 타나이스강 사이의 모든 민족이 놓인 반도다. 폴뤼비오스도 앞의 둘은 같게 제시하지만, 셋째는 말레아곶과 수니온곶의 반도로 그리스 전체와 일리리아 및 트라키아 일부가 놓였다고 한다. 넷째는 트라키아의 케르소네소스로 세스토스와 아뷔도스 사이의 해협이 있고 트라키아인이 차지한 곳이며, 다섯째는 킴메리아 보스포로스와 마이오티스호 입구에 놓인 반도다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-8-001-004",
@@ -612,7 +972,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-8-005-009",
@@ -639,7 +1014,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-8-010",
@@ -658,7 +1048,22 @@
       "korean": "야생동물의 고기는 거의 값을 매길 만한 물건으로조차 여기지 않았다. 다른 것을 거래할 때 덤이나 선물로 주고받았기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-9-001-005",
@@ -685,7 +1090,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-9-006-009",
@@ -712,6 +1132,21 @@
       ],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-34/09-new-carthage-silver-mines.webp",
         "alt": "해안의 신카르타고와 내륙 은광 사이에 채굴장, 계단식 세광조, 제련로가 이어진 고각 재구성",
@@ -743,7 +1178,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-9-015",
@@ -766,7 +1216,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-10-001-008",
@@ -796,7 +1261,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-10-009-012",
@@ -822,7 +1302,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-10-013-017",
@@ -846,6 +1341,21 @@
       "notes": [],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-34/10-alpine-passes-lakes-drainage.webp",
         "alt": "알프스 남쪽의 세 호수에서 강들이 파도스강으로 모이고 가파른 통로들이 산맥을 넘는 고각 지형 재구성",
@@ -876,7 +1386,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-11-001-003",
@@ -901,7 +1426,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-11-004-009",
@@ -929,7 +1469,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-11-010-014",
@@ -956,7 +1511,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-11-015-018",
@@ -982,7 +1552,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-11-019-020",
@@ -1002,7 +1587,22 @@
       "korean": "이를테면 리파라이에서 배가 뜨지 못할 때에도 몇몇 사람이 앞으로 불 바람을 예고했고 그 예측은 빗나가지 않았다고 한다. 그러므로 시인이 아이올로스를 ‘바람의 관리자’라고 한, 가장 신화처럼 보이는 말도 헛되이 지어낸 것이 아니라 진실을 암시한 것임이 드러난다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-12-001-02a",
@@ -1028,6 +1628,21 @@
       ],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-34/12-via-egnatia-balkan-route.webp",
         "alt": "아드리아해의 두 항구에서 출발한 길이 산악에서 합쳐져 마케도니아와 트라키아를 가로지르는 고각 지형 재구성",
@@ -1058,7 +1673,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-12-007-010",
@@ -1080,7 +1710,22 @@
       "korean": "거기서 길은 바르누스산 곁을 지나 헤라클레이아와 뤼크네스티스와 에오르다이아를 거쳐 에데사와 펠라로 가고 테살로니케에 닿는다. 폴뤼비오스에 따르면 이 구간은 267밀리아다. — 페린토스에서 뷔잔티온까지는 630스타디온이다. 헤브로스강과 퀩셀라에서 뷔잔티온을 지나 퀴아네아이까지는 아르테미도로스의 계산으로 3천1백스타디온이며, 아폴로니아 쪽 이오니아만에서 뷔잔티온까지의 총길이는 7천3백20스타디온이다. 폴뤼비오스는 1밀리아를 8스타디온으로 친 값마다 스타디온의 3분의 1을 더하므로 여기에 다시 180스타디온을 덧붙인다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-12-011-012",
@@ -1104,7 +1749,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-13-001",
@@ -1123,7 +1783,22 @@
       "korean": "이 지점들에서 곧장 동쪽으로 인도까지 이어지는 지역에 관해서는 아르테미도로스와 에라토스테네스가 같은 내용을 제시한다. 폴뤼비오스도 그곳에 관한 설명에서는 무엇보다 에라토스테네스를 믿어야 한다고 말한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-34-14-001-008",
@@ -1153,7 +1828,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이 권은 지리학적 논설과 지명·풍속·자연에 관한 발췌다. 이 앞뒤의 전쟁 연도를 지리 설명에 붙이지 않는다.",
+        "resolution": "chapter"
+      }
     }
   ]
 }

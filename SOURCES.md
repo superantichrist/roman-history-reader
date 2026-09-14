@@ -33,4 +33,6 @@
 - 폴리비오스 절별 사건 연대 대조: [Attalus, Polybius reference chronology](https://www.attalus.org/refs/Polyb.html)
 - 실제 적용 규칙과 불확실성 표시는 `sources/chronology.json`에 고정해 둔다. 웹사이트가 외부 페이지를 실시간으로 스크래핑하지는 않는다.
 
+보완 규칙은 `sources/chronology-supplement.json`에 둔다. 폴리비오스 2–39권은 Büttner-Wobst의 그리스어 본문 문맥, Attalus의 사건별 연대표, [Shuckburgh 1889년 판본의 여백 연대](https://github.com/PerseusDL/canonical-greekLit/blob/7b8a2c9636bd90c7684c00624a392d3058ae9d22/data/tlg0543/tlg001/tlg0543.tlg001.perseus-eng2.xml)를 대조했다. 이 영어 번역문을 한국어 번역에 복제하거나 공개 데이터에 실은 것은 아니다. 후반부의 판본별 장 번호 차이 때문에 여백 날짜를 자동으로 다음 장에 이어 붙이지 않는다. 사건을 특정하지 않는 제도·지리·역사론과 문맥 소실로 날짜를 모르는 단편을 구별한다. 페리오카이 16–20·46–52권도 Livius.org의 해당 권 페이지와 사건·집정관을 대조하며, 그 사이트와 이 사이트의 문장 번호가 서로 다름을 고려한다. 상세 출처 URL은 보완 파일 및 공개 manifest에 기록한다.
+
 원문 데이터의 재사용 조건은 각 PerseusDL upstream 저장소의 라이선스를 따른다. 사이트 코드와 프로젝트에서 새로 작성한 한국어 번역은 별도 저작물이며, 명시적 허락 없이 상업 출판 번역으로 재배포할 수 없다.

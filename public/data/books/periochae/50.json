@@ -10,7 +10,7 @@
   "bookLabel": "제50권",
   "sourceKind": "epitome",
   "preservationLabel": "후대 요약",
-  "periodLabel": "기원전 166–146년",
+  "periodLabel": "기원전 149–147년",
   "chapterCount": 1,
   "passageCount": 14,
   "translationCount": 14,
@@ -35,7 +35,18 @@
       "korean": "가짜 필리포스가 무력으로 침입해 차지하려던 테살리아는 로마 사절들의 주선으로 아카이아인들의 지원을 받아 방어되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-002",
@@ -54,7 +65,18 @@
       "korean": "온갖 가장 비천한 악덕을 지녔던 비튀니아 왕 프루시아스는 페르가몬 왕 아탈로스의 도움을 받은 아들 니코메데스에게 살해되었다. 그에게는 아들이 하나 더 있었는데, 이 아들은 윗니 한 줄 대신 그것을 모두 담은 뼈 하나가 자라 있었다고 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-003",
@@ -78,7 +100,18 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149년",
+        "yearStartBce": 149,
+        "yearEndBce": 149,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-004",
@@ -102,7 +135,18 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 150–148년",
+        "yearStartBce": 150,
+        "yearEndBce": 148,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-005",
@@ -121,7 +165,18 @@
       "korean": "누미디아 왕 마시니사가 아흔 살을 넘겨 죽었다. 그는 뛰어난 인물이었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148년",
+        "yearStartBce": 148,
+        "yearEndBce": 148,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-006",
@@ -140,7 +195,18 @@
       "korean": "그가 생애 마지막까지 보여 준 다른 젊은이다운 활력 가운데서도, 노년에 성적 능력이 대단히 왕성하여 여든여섯 살이 지난 뒤에도 아들을 낳았다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 152–148년경",
+        "yearStartBce": 152,
+        "yearEndBce": 148,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-007",
@@ -159,7 +225,18 @@
       "korean": "마시니사는 맏아들 미킵사, 굴루사, 그리고 그리스 문학에도 정통한 마스타나발, 세 아들에게 공동 왕국을 남기고 스키피오의 판단에 따라 나누라고 명했다. 푸블리우스 스키피오 아이밀리아누스는 세 사람에게 왕국을 통치할 역할을 나누어 주었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148년",
+        "yearStartBce": 148,
+        "yearEndBce": 148,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-008",
@@ -178,7 +255,18 @@
       "korean": "스키피오는 또 카르타고 기병대장 파마이아스 히밀콘을 설득하여 자기 기병과 함께 로마 편으로 넘어오게 했다. 그는 용맹한 사람이었고 포에니인들이 특히 크게 의지하던 인물이었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148년",
+        "yearStartBce": 148,
+        "yearEndBce": 148,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-009",
@@ -197,7 +285,18 @@
       "korean": "마시니사에게 파견된 사절 세 명 가운데 마르쿠스 클라우디우스 마르켈루스는 폭풍이 일어나 파도에 휩쓸려 죽었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148년",
+        "yearStartBce": 148,
+        "yearEndBce": 148,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-010",
@@ -216,7 +315,18 @@
       "korean": "카르타고인들은 자기들의 장군이던 마시니사의 외손자 하스드루발을 배신 혐의가 있는 사람으로 여겨 원로원 회의장에서 죽였다. 그가 로마인들의 지원을 돕던 굴루사의 친척이라는 데서 의심이 생겼다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148년",
+        "yearStartBce": 148,
+        "yearEndBce": 148,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-011",
@@ -235,7 +345,18 @@
       "korean": "푸블리우스 스키피오 아이밀리아누스는 조영관직에 출마했다가 인민에 의해 집정관으로 지명되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148–147년경",
+        "yearStartBce": 148,
+        "yearEndBce": 147,
+        "certainty": "approximate",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-012",
@@ -254,7 +375,18 @@
       "korean": "그는 나이 제한 때문에 집정관이 될 수 없었다. 인민이 그를 지지하고 원로원 의원들이 한동안 반대하면서 큰 다툼이 벌어진 끝에, 법률의 적용을 면제받고 집정관으로 선출되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148–147년경",
+        "yearStartBce": 148,
+        "yearEndBce": 147,
+        "certainty": "approximate",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-013",
@@ -273,7 +405,18 @@
       "korean": "마니우스 마닐리우스가 카르타고 주변의 여러 도시를 함락했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 149–148년경",
+        "yearStartBce": 149,
+        "yearEndBce": 148,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     },
     {
       "id": "periochae-50-per-014",
@@ -292,7 +435,18 @@
       "korean": "마케도니아의 가짜 필리포스는 법무관 푸블리우스 유벤티우스와 그의 군대를 살해했으나, 퀸투스 카이킬리우스에게 패해 사로잡혔으며 마케도니아는 되찾아졌다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 148년",
+        "yearStartBce": 148,
+        "yearEndBce": 148,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-46-50"
+        ]
+      }
     }
   ]
 }

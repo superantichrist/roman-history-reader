@@ -10,7 +10,7 @@
   "bookLabel": "제19권",
   "sourceKind": "fragment",
   "preservationLabel": "부분 보존",
-  "periodLabel": "기원전 216–146년 · 부분 보존",
+  "periodLabel": "기원전 195–194년 · 두 단편만 보존",
   "chapterCount": 2,
   "passageCount": 2,
   "translationCount": 2,
@@ -41,7 +41,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 195년",
+        "yearStartBce": 195,
+        "yearEndBce": 195,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "스페인 도시들의 성벽 철거에 관한 카토 원정 단편이다. 앞뒤 문맥은 소실되었으며 사건을 병행 전승과 대조했다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-19-2-001",
@@ -65,7 +80,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 194년",
+        "yearStartBce": 194,
+        "yearEndBce": 194,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "그리스에서 로마인 포로들의 몸값을 지불한 사건이다. 한니발 전쟁 자체의 연도와 구별한다.",
+        "resolution": "chapter"
+      }
     }
   ]
 }

@@ -10,7 +10,7 @@
   "bookLabel": "제25권",
   "sourceKind": "fragment",
   "preservationLabel": "부분 보존",
-  "periodLabel": "기원전 216–146년 · 부분 보존",
+  "periodLabel": "기원전 180–177년",
   "chapterCount": 6,
   "passageCount": 15,
   "translationCount": 15,
@@ -47,6 +47,20 @@
       ],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 180–179년경",
+        "yearStartBce": 180,
+        "yearEndBce": 179,
+        "certainty": "approximate",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-25/01-iberian-towers-versus-cities.webp",
         "alt": "이베리아 산악 지대에 흩어진 망루와 작은 요새 취락들을 규모가 큰 성곽도시와 대비한 고각 재구성",
@@ -74,6 +88,20 @@
       "notes": [],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 179년",
+        "yearStartBce": 179,
+        "yearEndBce": 179,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-25/02-pontic-peace-restorations.webp",
         "alt": "폰토스 연안과 내륙 길을 따라 포로와 주민, 군수품과 재산을 돌려보내는 평화 협정 이행 장면",
@@ -102,7 +130,21 @@
       "korean": "파플라고니아에서도 물러나고, 전에 내쫓은 주민들을 무기·투사 무기·그 밖의 장비와 함께 돌려보낸다. 아리아라테스에게는 빼앗은 요새들을 기존 시설과 함께, 그리고 인질들도 돌려준다. 폰토스 연안의 티온도 돌려준다. 얼마 뒤 에우메네스는 크게 호의를 얻고 설득되어 이 도시를 프루시아스에게 주었다. 파르나케스는 모든 포로와 투항자를 몸값 없이 돌려보낸다. 모르지오스와 아리아라테스에게서 가져간 돈과 왕실 재산의 보상으로 두 왕에게 9백 탈란톤을 지급하고, 에우메네스 일행에게는 전쟁 비용으로 3백 탈란톤을 더 지급한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 179년",
+        "yearStartBce": 179,
+        "yearEndBce": 179,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-2-011-014",
@@ -124,7 +166,21 @@
       "korean": "아르메니아 사트라프 미트리다테스에게도 3백 탈란톤을 부담시켰다. 그는 에우메네스와 맺은 조약을 어기고 아리아라테스와 싸웠기 때문이다. 아시아의 군주 가운데 대아르메니아를 대부분 다스린 아르탁시아스와 아쿠실로코스, 유럽에서는 사르마티아인 가탈로스가 조약에 포함되었다. 자치 공동체 가운데서는 헤라클레이아인·메셈브리아인·케르소네소스인과 퀴지코스인이 포함되었다. 마지막에는 파르나케스가 몇 명을 누구로 골라 인질로 내야 하는지도 적었다. 인질들이 도착하자 군대는 곧 진을 거두었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 179년",
+        "yearStartBce": 179,
+        "yearEndBce": 179,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-2-015",
@@ -143,7 +199,21 @@
       "korean": "에우메네스·아리아라테스와 파르나케스 사이에 일어난 전쟁은 이렇게 끝났다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 179년",
+        "yearStartBce": 179,
+        "yearEndBce": 179,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-3-001-003",
@@ -164,7 +234,21 @@
       "korean": "페르세우스는 로마인과의 우호 관계를 갱신하자 곧 그리스인의 환심을 사기 시작했다. 빚을 피해 달아난 자들, 유죄 판결을 받고 망명한 자들, 왕에게 고발당해 떠난 자들을 마케도니아로 불러들였다. 델로스와 델포이, 이토니아의 아테나 신전에 포고문을 내걸어, 귀환자의 안전뿐 아니라 각자 도망치며 남겨 둔 재산까지 되찾아 주겠다고 했다. 마케도니아 안에서는 왕실에 진 빚을 면제하고, 왕과 관련된 혐의로 감옥에 갇힌 자들도 풀어 주었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 179년",
+        "yearStartBce": 179,
+        "yearEndBce": 179,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-3-004-007",
@@ -186,7 +270,21 @@
       "korean": "이런 조처로 그는 모든 그리스인에게 자기에게서 훌륭한 희망을 기대할 수 있다고 보이며 많은 사람의 마음을 들뜨게 했다. 나머지 생활과 몸가짐에서도 왕다운 위엄을 드러냈다. 외모가 당당하고 실무에 필요한 모든 신체 활동에 적합했다. 얼굴에는 나이에 어울리는 엄숙함과 질서가 있었다. 여자와 술에 빠졌던 아버지의 방종도 피했다. 저녁 자리에서 자신만 절제해 마신 것이 아니라 함께한 친구들도 그렇게 했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 179년",
+        "yearStartBce": 179,
+        "yearEndBce": 179,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-3-008-010",
@@ -212,7 +310,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 179년",
+        "yearStartBce": 179,
+        "yearEndBce": 179,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-4-001-004",
@@ -234,7 +346,21 @@
       "korean": "원로원은 집정관 티베리우스와 클라우디우스를 히스트리아인과 아그리오이인에게 파견한 뒤, 여름이 저물 무렵 뤼키아 사절들을 접견했다. 이들이 로마에 이르렀을 때에는 뤼키아인이 이미 전쟁에서 패했지만, 사절단 자체는 훨씬 전에 출발했다. 크산토스인은 전쟁에 들어가려던 때 니코스트라토스 일행을 아카이아와 로마에 사절로 보냈다. 이제 로마에 도착한 이들은 로도스인의 가혹함과 자기들이 처한 곤경을 눈앞에 펼쳐 보이며 원로원 의원 다수의 연민을 불러일으켰다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 178년",
+        "yearStartBce": 178,
+        "yearEndBce": 178,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-4-005-008",
@@ -256,7 +382,21 @@
       "korean": "마침내 그들은 원로원이 로도스에 사절을 보내게 했다. 사절은 안티오코스 문제를 처리할 때 열 명의 로마 사절이 아시아에서 작성한 기록을 다시 검토한 결과, 뤼키아인은 로도스인에게 선물로 주어진 것이 아니라 오히려 친구이자 동맹으로 맡겨졌다고 알렸다. 그러나 이런 결정은 많은 사람에게도 전혀 온당해 보이지 않았다. 로도스인이 얼마 전 페르세우스의 신부를 호송하고 함대를 과시했다는 소식을 들은 로마인이, 뤼키아 문제를 경기처럼 조종하여 로도스의 비축물과 국고를 소모시키려 한다고 보였기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 178년",
+        "yearStartBce": 178,
+        "yearEndBce": 178,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-4-009-010",
@@ -281,7 +421,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 178년",
+        "yearStartBce": 178,
+        "yearEndBce": 178,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-5-001-003",
@@ -302,7 +456,21 @@
       "korean": "로마 사절들이 로도스에 도착하여 원로원의 결정을 알리자, 로도스에는 큰 소란이 일고 정치가들도 크게 동요했다. 뤼키아인을 선물로 준 것이 아니라 동맹 관계로 맡겼다는 말에 분개했다. 뤼키아 문제를 훌륭히 정리했다고 막 생각하던 참에 또 다른 사태가 시작되는 것을 보았기 때문이다. 로마인이 와서 이 결정을 알리자 뤼키아인은 곧 다시 반란을 일으켰고, 자치와 자유를 위해서라면 무슨 일이든 견딜 태세였다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 177년",
+        "yearStartBce": 177,
+        "yearEndBce": 177,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-5-004-005",
@@ -322,7 +490,21 @@
       "korean": "그래도 로도스인은 사절들의 설명을 들은 뒤 로마인이 뤼키아인에게 속았다고 판단했다. 곧 뤼코프론 일행을 사절로 임명해 앞서 말한 사정을 원로원에 설명하게 했다. 뤼키아인이 당장이라도 다시 봉기할 듯한 가운데 사태는 이러했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 177년",
+        "yearStartBce": 177,
+        "yearEndBce": 177,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-6-001-005",
@@ -345,7 +527,21 @@
       "korean": "원로원은 로도스 사절들이 도착해 주장하는 말을 들었지만 답변을 미뤘다. 다르다니아인도 찾아와 바스타르나이인의 수가 얼마나 많은지, 그들의 체격이 얼마나 크고 위험 앞에서 얼마나 대담한지 설명했다. 또 페르세우스와 갈라티아인이 그들과 함께 일을 꾸미고 있으며, 바스타르나이인보다 오히려 페르세우스를 더 두려워한다고 자세히 말하며 원군을 청했다. 테살리아인도 와서 다르다니아인의 말을 증언하고 함께 지원을 요청했다. 원로원은 보고된 일을 직접 볼 사람들을 보내기로 했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 177년",
+        "yearStartBce": 177,
+        "yearEndBce": 177,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-25-6-006",
@@ -364,7 +560,21 @@
       "korean": "곧 아울루스 포스투미우스를 임명하고 젊은이 몇 명을 함께 보내었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 177년",
+        "yearStartBce": 177,
+        "yearEndBce": 177,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     }
   ]
 }

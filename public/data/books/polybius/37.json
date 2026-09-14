@@ -10,7 +10,7 @@
   "bookLabel": "제37권",
   "sourceKind": "fragment",
   "preservationLabel": "부분 보존",
-  "periodLabel": "기원전 216–146년 · 부분 보존",
+  "periodLabel": "지명 사전 인용 한 단편만 보존",
   "chapterCount": 1,
   "passageCount": 1,
   "translationCount": 1,
@@ -39,7 +39,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "현존 본문은 무세이온의 위치를 전하는 지명 사전의 한 문장뿐이다.",
+        "resolution": "chapter"
+      }
     }
   ]
 }

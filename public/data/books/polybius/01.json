@@ -10,7 +10,7 @@
   "bookLabel": "제1권",
   "sourceKind": "full",
   "preservationLabel": "보존 본문",
-  "periodLabel": "기원전 264–220년",
+  "periodLabel": "기원전 264–237년 · 앞선 시대 회고 포함",
   "chapterCount": 88,
   "passageCount": 286,
   "translationCount": 286,
@@ -125,7 +125,22 @@
       "korean": "우리보다 앞서 역사를 기록한 이들이 역사 자체에 대한 찬양을 빠뜨렸다면, 과거에 일어난 일들에 대한 지식보다 인간에게 더 손쉬운 교정 수단은 없으므로 모든 이에게 이런 기록을 선택하고 받아들이라고 권할 필요가 있었을지도 모른다. 그러나 몇몇 사람이 잠시 언급한 정도가 아니라 거의 모든 역사가가 그것을 저술의 처음이자 끝으로 삼았다. 역사에서 배우는 것이 정치 활동을 위한 가장 참된 교육이자 훈련이며, 남들이 겪은 운명의 전복을 기억하는 것이 운명의 변화를 의연하게 견딜 수 있게 하는 가장 분명하고 유일한 스승이라고 말해 왔다. 그러므로 이미 훌륭하게, 또 여러 번 말해진 것을 되풀이하는 일이 누구에게도 어울리지 않으며 특히 나에게는 더욱 어울리지 않음이 분명하다. 내가 쓰기로 한 사건들은 그 놀라움 자체만으로도 젊은이와 노인을 가리지 않고 모두 이 역사서를 읽도록 부르고 재촉하기에 충분하다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 220–168년",
+        "yearStartBce": 220,
+        "yearEndBce": 168,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "서론이 제시하는 로마의 패권 형성 기간이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-1-005-006",
@@ -145,7 +160,22 @@
       "korean": "도대체 누가 그토록 하찮고 게을러, 로마인들이 어떤 방법과 어떤 형태의 정체를 통해 채 53년도 되지 않아 거의 온 세계를 제압하여 하나의 지배 아래 두었는지 알고 싶어 하지 않겠는가? 전에는 한 번도 일어난 적이 없는 일이다. 또 누가 다른 볼거리나 배움에 그토록 빠져 이 지식보다 더 중요한 것을 앞세우겠는가?",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 220–168년",
+        "yearStartBce": 220,
+        "yearEndBce": 168,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "서론이 제시하는 로마의 패권 형성 기간이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-2-001-002",
@@ -165,7 +195,22 @@
       "korean": "우리 주제가 보여 주는 광경이 얼마나 놀랍고 위대한지는, 역사가들이 가장 많은 글을 바친 과거의 유명한 패권들을 로마의 우위와 나란히 놓고 비교하면 가장 분명해질 것이다. 비교하고 대조할 만한 패권들은 다음과 같다. 페르시아인들은 한때 거대한 제국과 권세를 얻었다. 그러나 아시아의 경계를 넘어가려 할 때마다 제국뿐 아니라 자기들의 생존까지 위험에 빠뜨렸다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 550–168년경",
+        "yearStartBce": 550,
+        "yearEndBce": 168,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "페르시아·스파르타·마케도니아와 로마의 패권을 비교하는 넓은 회고다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-2-003-005",
@@ -191,7 +236,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 550–168년경",
+        "yearStartBce": 550,
+        "yearEndBce": 168,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "페르시아·스파르타·마케도니아와 로마의 패권을 비교하는 넓은 회고다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-2-006-008",
@@ -221,7 +281,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 550–168년경",
+        "yearStartBce": 550,
+        "yearEndBce": 168,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "페르시아·스파르타·마케도니아와 로마의 패권을 비교하는 넓은 회고다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-3-001-002",
@@ -246,7 +321,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 220–168년",
+        "yearStartBce": 220,
+        "yearEndBce": 168,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "출발점은 제140회 올림피아드(기원전 220–217년)이며, 이어 후대의 로마 팽창을 개괄한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-3-003-005",
@@ -267,7 +357,22 @@
       "korean": "이 시기 전에는 세계의 사건들이 씨앗처럼 흩어져 있었다. 각 사건은 목적도 결과도 장소도 서로 달랐기 때문이다. 그러나 이때부터 역사는 하나의 몸과 같은 것이 되어, 이탈리아와 리비아의 사건들이 아시아와 그리스의 사건들과 얽히고 모든 것이 하나의 결말을 향하게 되었다. 그래서 우리도 이 시기를 역사서의 시작으로 삼았다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 220–168년",
+        "yearStartBce": 220,
+        "yearEndBce": 168,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "출발점은 제140회 올림피아드(기원전 220–217년)이며, 이어 후대의 로마 팽창을 개괄한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-3-006-007",
@@ -287,7 +392,22 @@
       "korean": "로마인들은 앞서 말한 전쟁에서 카르타고인들을 이긴 뒤 세계 전체를 장악하려는 계획에서 가장 중요하고 큰 부분을 이루었다고 생각했다. 그리하여 그때 처음으로 나머지 지역을 향해 손을 뻗을 용기를 내고, 군대를 이끌어 그리스와 아시아 지역으로 건너갔다. 세계의 지배권을 다툰 두 국가의 정체와 역사가 우리에게 익숙하고 잘 알려져 있었다면, 그들이 어떤 의도와 힘을 출발점으로 삼아 그처럼 크고 중대한 일에 손댔는지 이전 역사를 쓸 필요는 없었을지도 모른다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 220–168년",
+        "yearStartBce": 220,
+        "yearEndBce": 168,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "출발점은 제140회 올림피아드(기원전 220–217년)이며, 이어 후대의 로마 팽창을 개괄한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-3-008-010",
@@ -308,7 +428,22 @@
       "korean": "그러나 많은 그리스인은 로마와 카르타고의 정체가 지녔던 이전의 힘도, 그들이 이룬 일도 쉽게 알 수 없다. 그래서 우리는 본격적인 역사에 앞서 이 권과 다음 권을 써야 한다고 판단했다. 실제 사건의 서술에 들어간 독자가 그제야 로마인들이 어떤 판단과 힘과 자원을 바탕으로 이런 계획을 시작하여 우리 시대의 모든 육지와 바다를 지배하게 되었는지 몰라 당황하며 묻지 않게 하려는 것이다. 이 두 권의 예비 서술을 통해 독자들은 로마인들이 충분히 타당한 기반을 갖추고 세계 전체의 지배와 패권을 구상했으며, 마침내 그것을 달성했다는 사실을 분명히 알게 될 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 220–168년",
+        "yearStartBce": 220,
+        "yearEndBce": 168,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "출발점은 제140회 올림피아드(기원전 220–217년)이며, 이어 후대의 로마 팽창을 개괄한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-4-001-002",
@@ -328,7 +463,22 @@
       "korean": "우리 역사서의 고유한 점이자 우리 시대의 놀라운 점은 이것이다. 운명이 거의 온 세계의 사건을 한 방향으로 기울이고 모두가 하나의 동일한 목표를 향하게 한 것처럼, 역사가도 운명이 모든 사건을 하나의 결말로 이끌기 위해 사용한 작용을 독자들이 한눈에 볼 수 있게 모아 보여 주어야 한다. 바로 이것이 무엇보다 나를 역사 저술로 부르고 재촉했다. 여기에 우리 시대의 누구도 세계의 사건 전체를 하나로 엮는 일에 손대지 않았다는 사실도 더해졌다. 누군가 그랬다면 나도 이 분야에 훨씬 덜 뜻을 두었을 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "보편사 서술 방법에 대한 논의다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-4-003-005",
@@ -349,7 +499,22 @@
       "korean": "지금 나는 여러 사람이 개별 전쟁과 그에 딸린 몇몇 사건을 다루면서도, 사건 전체의 포괄적 짜임이 언제 어디에서 시작되어 어떻게 결말에 이르렀는지를 비판적으로 살피려고 시도한 사람은, 내가 아는 한 아무도 없음을 본다. 그러므로 운명이 이룬 가장 아름답고 동시에 가장 유익한 일을 빠뜨리거나 알지 못한 채 흘려보내지 않는 것이 반드시 필요하다고 판단했다. 운명은 수많은 새 일을 만들고 끊임없이 인간의 삶에 개입하지만, 우리 시대에 이룬 것과 같은 일이나 위업은 아직 한 번도 해낸 적이 없다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "보편사 서술 방법에 대한 논의다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-4-006-007",
@@ -369,7 +534,22 @@
       "korean": "개별 사건만 기록한 역사들로는 이 전체를 함께 볼 수 없다. 이름난 도시들을 하나씩 모두 돌아보거나, 맹세코 서로 떨어진 그림들을 보고서 세계 전체의 형태와 그 모든 위치와 질서를 곧바로 파악했다고 생각할 수 없는 것과 같다. 그런 일은 도무지 있을 법하지 않다. 개별 역사로 전체를 제법 잘 조망할 수 있다고 믿는 사람들은, 살아 있고 아름다웠던 한 동물의 흩어진 신체 부위를 보고 그 생명체가 움직일 때의 힘과 아름다움을 충분히 직접 보았다고 생각하는 사람들과 비슷하다고 나는 본다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "보편사 서술 방법에 대한 논의다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-4-008-010",
@@ -390,7 +570,22 @@
       "korean": "누군가 곧 그 동물의 부위를 맞추어 다시 온전하게 만들고, 모습과 생명의 아름다움을 되살린 다음 같은 사람들에게 보여 준다면, 그들은 앞서 진실에서 아주 멀리 떨어져 있었고 꿈꾸는 사람과 다르지 않았음을 빠르게 인정할 것이라고 나는 생각한다. 부분에서 전체에 대한 관념을 얻는 일은 가능하지만 정확한 지식과 판단을 갖는 일은 불가능하다. 그러므로 개별 역사는 전체에 대한 경험과 확신에 아주 조금밖에 기여하지 못한다고 보아야 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "보편사 서술 방법에 대한 논의다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-4-011",
@@ -409,7 +604,22 @@
       "korean": "모든 사건이 서로 얽히는 방식과 나란히 놓인 모습, 나아가 닮은 점과 다른 점을 살펴보아야만 전체를 조망하고 역사에서 유익함과 즐거움을 함께 얻을 수 있다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "보편사 서술 방법에 대한 논의다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-5-001-003",
@@ -1196,7 +1406,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 264–220년",
+        "yearStartBce": 264,
+        "yearEndBce": 220,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "제1차 포에니 전쟁부터 예비 서술 두 권의 끝까지를 예고한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-13-005-008",
@@ -1218,7 +1443,22 @@
       "korean": "같은 시기 그리스에서는 이른바 클레오메네스 전쟁이 진행되고 있었다. 우리는 이 전쟁을 전체 예비 서술과 제2권의 끝으로 삼았다. 앞서 말한 사건들을 하나하나 자세히 열거하는 일은 우리에게 필요하지도, 독자에게 유익하지도 않다. 그것들을 본격적으로 서술하려는 것이 아니라, 앞으로 우리가 서술할 사건들을 준비하기 위해 요점만 되새기려는 것이기 때문이다. 그러므로 앞서 말한 사건들의 요지를 시간 순서대로 짚으면서, 예비 서술의 끝을 우리 역사의 시작이자 본래 목적과 잇도록 하겠다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 264–220년",
+        "yearStartBce": 264,
+        "yearEndBce": 220,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "제1차 포에니 전쟁부터 예비 서술 두 권의 끝까지를 예고한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-13-009-011",
@@ -1239,7 +1479,22 @@
       "korean": "이런 방식으로 이야기가 끊김 없이 이어지면, 우리는 다른 이들이 이미 서술한 사건에 합당하게 접속하는 셈이 되고, 배우기를 좋아하는 독자에게는 뒤이어 말할 내용을 쉽고 수월하게 이해할 길을 마련해 줄 것이다. 다만 로마인들과 카르타고인들이 시켈리아를 두고 처음 벌인 전쟁은 조금 더 세심하게 다루어 보겠다. 이 전쟁보다 더 오래 지속된 전쟁, 더 방대한 준비, 더 끊임없는 작전, 더 많은 전투, 양쪽에 더 큰 운명의 전복을 가져온 전쟁은 쉽게 찾아볼 수 없기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 264–220년",
+        "yearStartBce": 264,
+        "yearEndBce": 220,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "제1차 포에니 전쟁부터 예비 서술 두 권의 끝까지를 예고한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-13-012-013",
@@ -1259,7 +1514,22 @@
       "korean": "당시 두 국가의 정체는 아직 관습이 온전히 보존되어 있었고, 형세는 지나치게 크지 않았으며, 국력은 거의 대등했다. 그러므로 두 정체 각각의 고유한 성격과 역량을 제대로 함께 살펴보려는 사람은 후대의 전쟁들보다 이 전쟁을 통해 비교해야 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 264–220년",
+        "yearStartBce": 264,
+        "yearEndBce": 220,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "제1차 포에니 전쟁부터 예비 서술 두 권의 끝까지를 예고한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-01-14-001-003",

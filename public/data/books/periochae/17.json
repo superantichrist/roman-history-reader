@@ -10,7 +10,7 @@
   "bookLabel": "제17권",
   "sourceKind": "epitome",
   "preservationLabel": "후대 요약",
-  "periodLabel": "기원전 264–219년",
+  "periodLabel": "기원전 260–256년",
   "chapterCount": 1,
   "passageCount": 7,
   "translationCount": 7,
@@ -35,7 +35,18 @@
       "korean": "집정관 그나이우스 코르넬리우스는 카르타고 함대에 포위된 뒤, 회담에 불려 나가는 것처럼 속임수에 넘어가 사로잡혔다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 260년",
+        "yearStartBce": 260,
+        "yearEndBce": 260,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-17-per-002",
@@ -54,7 +65,18 @@
       "korean": "집정관 가이우스 두일리우스는 카르타고 함대를 상대로 싸워 승리했으며, 로마의 모든 장군 가운데 처음으로 해전 승리에 대한 개선식을 거행했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 260년",
+        "yearStartBce": 260,
+        "yearEndBce": 260,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-17-per-003",
@@ -73,7 +95,18 @@
       "korean": "그 공로로 그는 평생의 특별한 영예도 받았다. 저녁 식사를 마치고 돌아올 때 피리 연주자가 곡을 연주하고 횃불을 든 사람이 앞장서게 한 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 260년",
+        "yearStartBce": 260,
+        "yearEndBce": 260,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-17-per-004",
@@ -92,7 +125,18 @@
       "korean": "집정관 루키우스 코르넬리우스는 사르디니아와 코르시카에서 사르디니아인들, 코르시카인들, 카르타고 지휘관 한노를 상대로 싸워 승리했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 259년",
+        "yearStartBce": 259,
+        "yearEndBce": 259,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-17-per-005",
@@ -111,7 +155,18 @@
       "korean": "집정관 아틸리우스 칼라티누스는 카르타고인들에게 포위된 곳으로 군대를 경솔하게 이끌고 갔다가, 군사 호민관 마르쿠스 칼푸르니우스의 용맹과 활약 덕분에 빠져나왔다. 칼푸르니우스가 병사 300명과 함께 돌격하여 적의 공격을 자기 쪽으로 돌렸던 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 258년",
+        "yearStartBce": 258,
+        "yearEndBce": 258,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-17-per-006",
@@ -130,7 +185,18 @@
       "korean": "카르타고 지휘관 한니발은 자신이 지휘하던 함대가 패배하자 자기 병사들에 의해 십자가에 매달렸다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 258–257년경",
+        "yearStartBce": 258,
+        "yearEndBce": 257,
+        "certainty": "approximate",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     },
     {
       "id": "periochae-17-per-007",
@@ -149,7 +215,18 @@
       "korean": "집정관 아틸리우스 레굴루스는 해전에서 카르타고인들을 격파한 뒤 아프리카로 건너갔다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 256년",
+        "yearStartBce": 256,
+        "yearEndBce": 256,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "livius-periochae-16-20"
+        ]
+      }
     }
   ]
 }

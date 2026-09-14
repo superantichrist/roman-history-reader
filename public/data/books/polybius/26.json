@@ -10,7 +10,7 @@
   "bookLabel": "제26권",
   "sourceKind": "fragment",
   "preservationLabel": "부분 보존",
-  "periodLabel": "기원전 216–146년 · 부분 보존",
+  "periodLabel": "안티오코스 4세의 일화 · 재위 기원전 175–164년",
   "chapterCount": 2,
   "passageCount": 4,
   "translationCount": 4,
@@ -42,7 +42,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 175–164년",
+        "yearStartBce": 175,
+        "yearEndBce": 164,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "안티오코스 4세의 치세에 걸친 성격·행동의 일화들이다. 그의 사망 연도 164년을 모든 일화에 적용하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-26-1-001-004",
@@ -69,7 +84,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 175–164년",
+        "yearStartBce": 175,
+        "yearEndBce": 164,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "안티오코스 4세의 치세에 걸친 성격·행동의 일화들이다. 그의 사망 연도 164년을 모든 일화에 적용하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-26-1-005-008",
@@ -91,7 +121,22 @@
       "korean": "왕복을 벗고 토가를 두른 채 시장을 돌면서 선거운동을 벌일 때도 많았다. 어떤 이에게는 악수하고 어떤 이에게는 끌어안으며, 때로는 시장 감독관이 되게, 때로는 민중의 관리가 되게 자기에게 표를 달라고 청했다. 관직을 얻으면 로마 관습에 따라 상아 의자에 앉아 시장에서 이루어지는 거래를 심리하고 대단한 열성과 의욕으로 판정했다. 그 때문에 분별 있는 사람들은 어찌 판단할지 몰랐다. 어떤 이는 그가 소박한 사람이라고 생각했고 어떤 이는 미쳤다고 여겼다. 선물을 줄 때도 비슷했다. 어떤 이에게는 영양의 복사뼈를, 어떤 이에게는 대추야자 열매를, 또 어떤 이에게는 금을 주었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 175–164년",
+        "yearStartBce": 175,
+        "yearEndBce": 164,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "안티오코스 4세의 치세에 걸친 성격·행동의 일화들이다. 그의 사망 연도 164년을 모든 일화에 적용하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-26-1-009-014",
@@ -120,7 +165,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 175–164년",
+        "yearStartBce": 175,
+        "yearEndBce": 164,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "안티오코스 4세의 치세에 걸친 성격·행동의 일화들이다. 그의 사망 연도 164년을 모든 일화에 적용하지 않는다.",
+        "resolution": "chapter"
+      }
     }
   ]
 }

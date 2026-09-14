@@ -60,12 +60,14 @@ type PassageIllustration = {
 
 type PassageChronology = {
   label: string;
-  yearStartBce: number;
-  yearEndBce: number;
-  certainty: 'exact' | 'range' | 'approximate';
-  scope: 'narrative' | 'background' | 'overview' | 'composition' | 'mixed';
+  yearStartBce: number | null;
+  yearEndBce: number | null;
+  certainty: 'exact' | 'range' | 'approximate' | 'not-applicable' | 'unknown';
+  scope: 'narrative' | 'background' | 'overview' | 'composition' | 'mixed' | 'context' | 'atemporal' | 'undated';
   basis: 'editorial';
   sourceIds: string[];
+  note?: string;
+  resolution?: 'chapter';
 };
 
 type Passage = {
@@ -209,9 +211,17 @@ const CHRONOLOGY_SCOPE: Record<PassageChronology['scope'], string> = {
   overview: '기간 개관',
   composition: '저술 시기',
   mixed: '복수 연대',
+  context: '문맥상 시기',
+  atemporal: '논설·전승·지리',
+  undated: '소실 문맥',
 };
 
 function chronologyTitle(chronology: PassageChronology) {
+  if (chronology.yearStartBce === null) {
+    return chronology.note ?? (chronology.scope === 'undated'
+      ? '현존 단편만으로는 사건 연도를 특정할 수 없습니다.'
+      : '연속된 사건이 아닌 설명·전승·논설이므로 단일 연도를 붙이지 않았습니다.');
+  }
   if (chronology.scope === 'composition') {
     return '저술 시기 · 추정 범위. 서문이 다루는 사건의 연도가 아니라, 서문 작성 시기에 관한 학계의 견해를 편집 정보로 표시했습니다.';
   }
@@ -221,7 +231,7 @@ function chronologyTitle(chronology: PassageChronology) {
       : chronology.certainty === 'range'
         ? '여러 해에 걸친 범위'
         : '사건 연대';
-  return `${CHRONOLOGY_SCOPE[chronology.scope]} · ${certainty}. 고대의 사건 순서·집정관·올림피아드 연대를 현대식 기원전 연도로 환산한 편집 정보입니다.`;
+  return `${CHRONOLOGY_SCOPE[chronology.scope]} · ${certainty}. ${chronology.note ?? ''} ${chronology.resolution === 'chapter' ? '이 장의 중심 사건 또는 회고 범위이며, 본문에서 인용하는 모든 과거 사건의 연도는 아닙니다. ' : ''}고대의 사건 순서·집정관·올림피아드 연대를 현대식 기원전 연도로 환산한 편집 정보입니다.`;
 }
 
 function volumeKey(sourceId: SourceId, book: number) {
@@ -583,7 +593,7 @@ export function RomanHistoryReader({
     url.searchParams.set('chapter', passage.chapter);
     url.searchParams.set('section', passage.sectionStart);
     const parts = [
-      `${currentCollection.authorKo} 《${currentCollection.workTitleKo}》 ${passage.ref}${passage.chronology ? ` · ${passage.chronology.label}` : ''}`,
+      `${currentCollection.authorKo} 《${currentCollection.workTitleKo}》 ${passage.ref}${passage.chronology ? ` · ${CHRONOLOGY_SCOPE[passage.chronology.scope]}: ${passage.chronology.label}` : ''}`,
       '',
       passage.original,
     ];
@@ -906,16 +916,19 @@ export function RomanHistoryReader({
                         {passage.ref}
                       </a>
                       {passage.chronology && (
-                        <span
-                          className="chronology-badge"
-                          data-scope={passage.chronology.scope}
-                          title={chronologyTitle(passage.chronology)}
-                          aria-label={`편집 연대 ${passage.chronology.label}, ${CHRONOLOGY_SCOPE[passage.chronology.scope]}`}
-                        >
+                        <details className="chronology-details">
+                          <summary
+                            className="chronology-badge"
+                            data-scope={passage.chronology.scope}
+                            title="연대의 성격과 근거 설명 열기"
+                            aria-label={`편집 연대 ${passage.chronology.label}, ${CHRONOLOGY_SCOPE[passage.chronology.scope]}, 근거 설명`}
+                          >
                           {passage.chronology.scope === 'narrative'
                             ? passage.chronology.label
                             : `${CHRONOLOGY_SCOPE[passage.chronology.scope]} · ${passage.chronology.label}`}
-                        </span>
+                          </summary>
+                          <p className="chronology-explanation">{chronologyTitle(passage.chronology)}</p>
+                        </details>
                       )}
                     </div>
                     <span>읽기 단락 {passage.paragraph}</span>

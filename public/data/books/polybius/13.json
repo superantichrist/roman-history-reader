@@ -10,7 +10,7 @@
   "bookLabel": "제13권",
   "sourceKind": "fragment",
   "preservationLabel": "부분 보존",
-  "periodLabel": "기원전 216–146년 · 부분 보존",
+  "periodLabel": "기원전 204년경 · 회고 포함",
   "chapterCount": 11,
   "passageCount": 23,
   "translationCount": 23,
@@ -47,7 +47,21 @@
       "korean": "아이톨리아인은 끊임없는 전쟁과 사치스러운 생활 때문에 남들뿐 아니라 자기들도 알아차리지 못하는 사이 빚더미에 올랐다. 그래서 기존 정체를 뒤엎을 마음을 품고 도리마코스와 스코파스를 입법자로 뽑았다. 두 사람은 성향부터 변혁을 좋아했고, 재산도 일상생활의 수많은 채무 관계에 얽혀 있음을 보았기 때문이다. 그들은 이 권한을 받아 법을 만들었다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-1a-001-003",
@@ -73,7 +87,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-2-001-002",
@@ -93,7 +121,21 @@
       "korean": "아이톨리아인의 장군 스코파스는 법을 만들면서 노렸던 권력을 얻지 못하자 알렉산드레이아로 떠날 생각에 들떴다. 그곳에서 얻을 희망으로 부족한 생활비도 채우고 더 많이 가지려는 마음의 욕망도 채우리라 믿었다. 그러나 몸속의 병적 상태를 고치지 않으면 밖에서 물을 아무리 보태도 수종 환자의 갈증이 멎거나 차지 않듯, 이성으로 영혼 속 악을 바로잡지 않으면 더 가지려는 욕망도 채울 수 없다는 사실을 몰랐다. 지금 말하는 이 사람에게서 그것이 가장 뚜렷하게 드러났다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-2-003-005",
@@ -119,7 +161,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-3-001-003",
@@ -140,7 +196,21 @@
       "korean": "그는 이런 악행에 가담했다. 누구도 왕다운 행동이라고는 하지 않겠지만, 오늘날 악행이 만연했기 때문에 어떤 사람들은 실무에 반드시 필요하다고 말하려 한다. 옛사람들은 이런 태도에서 아주 멀리 떨어져 있었다. 그런 속임수로 자기 권력을 키우려고 벗을 모해하는 일을 멀리했을 뿐 아니라, 적에게조차 기만으로 이기기를 원하지 않았다. 맞서는 자의 용기를 공공연히 싸워 꺾지 않는 승리는 영예롭지도 확고하지도 않다고 여겼기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-3-004-007",
@@ -162,7 +232,21 @@
       "korean": "그래서 서로 싸울 때에는 몰래 쏘는 무기나 원거리 무기를 쓰지 않기로 약속했고, 손에 든 무기로 가까이 맞붙는 싸움만이 사태를 참되게 판가름한다고 여겼다. 전쟁을 벌일 때에도 서로 미리 선포했고, 결전을 결심하면 싸울 장소까지 알렸다. 오늘날에는 전쟁에서 무엇이든 드러내 놓고 하는 지휘관을 무능하다고 말한다. 로마인에게는 군사에 관한 옛 선택의 흔적이 아직 조금 남아 있다. 그들은 전쟁을 미리 선포하고 매복을 드물게 쓰며 손에 든 무기로 가까이 싸우기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-3-008",
@@ -181,7 +265,21 @@
       "korean": "정치와 군사를 이끄는 사람들이 악행을 필요 이상으로 숭상하는 오늘의 풍조에 대해서는 이 정도로 말해 두겠다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-4-001-004",
@@ -203,7 +301,21 @@
       "korean": "필리포스는 헤라클레이데스에게 과제를 주듯 로도스 함선을 해치고 파괴할 방법을 궁리하라고 명했다. 크레테에는 사절을 보내 로도스와 전쟁하도록 사람들을 부추기고 몰아붙였다. 악행에 알맞은 천성을 지닌 헤라클레이데스는 그 명령을 뜻밖의 횡재로 여겼다. 자기 나름의 계획을 세운 뒤 얼마 지나 출항해 로도스에 닿았다. 이 헤라클레이데스는 본래 타라스 사람이었고 비천한 장인 집안에서 태어났지만 무모함과 경박한 악행에 필요한 큰 재능을 지녔다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-4-005-007",
@@ -229,7 +341,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-4-008",
@@ -248,7 +374,21 @@
       "korean": "그는 필리포스에게서 엄청난 신뢰와 권력을 얻었고, 그토록 큰 왕국이 무너지는 데 거의 가장 큰 원인이 되었다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-5-001-007",
@@ -278,7 +418,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "narrative",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-6-001-004",
@@ -300,7 +454,21 @@
       "korean": "라케다이몬의 참주 나비스는 집권한 지 이미 3년이 되었지만, 마카니다스가 아카이아인에게 당한 패배가 얼마 전 일이어서 아직 큰일을 시도하거나 감행하지 않았다. 대신 오래가고 가혹한 참주정을 세울 터와 기초를 닦았다. 스파르타에 남아 있던 사람들을 뿌리째 죽이고, 재산이나 조상의 명성에서 특히 뛰어난 이들을 추방했으며, 그들의 재산과 아내를 다른 유력자들과 용병들에게 나누어 주었다. 이들은 살인자·강도·옷을 벗겨 훔치는 자·벽을 뚫는 도둑이었다. 불경과 범죄 때문에 자기를 길러 준 고향으로 돌아갈 수 없는 그런 부류를 온 세계에서 애써 자기 곁으로 모았다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 207–204년",
+        "yearStartBce": 207,
+        "yearEndBce": 204,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-6-005-009",
@@ -323,7 +491,21 @@
       "korean": "나비스는 그들의 우두머리이자 왕을 자처하고 그들을 창을 든 호위병과 경호대로 삼았다. 그러니 불경으로 얻은 오명과 권력이 오래갈 것이 분명했다. 그는 앞서 말한 짓에 더하여 시민을 추방하는 것으로 만족하지 않았고, 달아난 사람에게 안전한 곳이나 확실한 피난처도 남겨 두지 않았다. 길을 가는 자에게 자객을 보내 죽였고, 피신한 곳에서 사람을 시켜 끌어낸 뒤 살해했다. 끝내는 어느 도시에서든 망명자가 사는 집과 붙은 집을 의심받지 않을 사람을 통해 빌리고, 그 안에 크레테인을 들여보냈다. 그들은 벽에 구멍을 내거나 이미 난 창으로 화살을 쏘아, 서 있든 자기 집에 기대어 누워 있든 망명자를 죽였다. 가련한 라케다이몬인에게는 달아날 곳도 안전한 때도 하나도 없었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 207–204년",
+        "yearStartBce": 207,
+        "yearEndBce": 204,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-6-010",
@@ -347,7 +529,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 207–204년",
+        "yearStartBce": 207,
+        "yearEndBce": 204,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-7-001-004",
@@ -369,7 +565,21 @@
       "korean": "— 그들 대부분을 없앴다. 나비스는 기계라고 불러야 할지 모를 장치도 하나 만들었다. 값비싼 옷을 입힌 여자 형상이었는데, 얼굴은 나비스의 아내와 놀랍도록 닮게 만들었다. 시민 가운데 누군가를 불러 돈을 거두려 할 때에는 먼저 다정한 말을 길게 했다. 아카이아인이 나라와 도시에 드리운 위협을 설명하고, 그들의 안전을 위해 먹여 살리는 용병의 수와 신들에게 바치는 비용 및 도시의 공동 경비를 늘어놓았다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 207–204년",
+        "yearStartBce": 207,
+        "yearEndBce": 204,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-7-005-009",
@@ -397,7 +607,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 207–204년",
+        "yearStartBce": 207,
+        "yearEndBce": 204,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-7-010-011",
@@ -417,7 +641,21 @@
       "korean": "나비스가 그 형상의 등에 손을 대고 장치를 당겨 희생자를 젖가슴 쪽으로 조금씩 밀어 붙이면, 눌리는 사람은 온갖 비명을 지를 수밖에 없었다. 그는 돈 내기를 거부한 사람 가운데 상당수를 이런 방식으로 죽였다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 207–204년",
+        "yearStartBce": 207,
+        "yearEndBce": 204,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-8-001-003",
@@ -438,7 +676,21 @@
       "korean": "그의 나머지 통치도 이와 같은 한통속이었다. 크레테 해적들의 해상 약탈에 몫을 댔고, 펠로폰네소스 전역에 신전 약탈자·노상강도·살인자를 거느렸다. 그들의 범죄 수익을 나눠 가지는 대신 스파르타를 활동 거점이자 피난처로 내주었다. 이 무렵 보이오티아에서 라케다이몬으로 온 나그네들이 나비스의 마부 한 명을 꾀어 함께 떠나게 했다. 그는 참주의 마구간에서 가장 훌륭하다고 여겨진 흰말 한 필을 끌고 갔다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 207–204년",
+        "yearStartBce": 207,
+        "yearEndBce": 204,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-8-004-006",
@@ -459,7 +711,21 @@
       "korean": "그 마부가 설득되어 일을 저지르자 나비스의 부하들은 메갈레 폴리스까지 뒤쫓아 갔다. 따라잡은 뒤 아무도 권리를 주장하지 않자 말과 마부를 곧바로 끌고 갔고, 이어 나그네들에게까지 손을 댔다. 보이오티아인들은 처음에는 자기들을 관청으로 데려가라고 요구했다. 아무도 듣지 않자 나그네 한 사람이 ‘도와주시오!’라고 외쳤다. 현지인들이 달려와 그들을 관청으로 데려가라고 증언하며 요구하자, 나비스의 부하들은 사람들을 놓아주고 물러갈 수밖에 없었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 207–204년",
+        "yearStartBce": 207,
+        "yearEndBce": 204,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-8-007",
@@ -478,7 +744,21 @@
       "korean": "오래전부터 고발할 구실과 싸움을 일으킬 그럴듯한 명분을 찾던 나비스는 이 일을 붙들고 즉시 프로아고라스와 몇몇 다른 사람의 가축을 몰아갔다. 이것이 전쟁의 발단이 되었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 207–204년",
+        "yearStartBce": 207,
+        "yearEndBce": 204,
+        "certainty": "range",
+        "scope": "overview",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-9-001-005",
@@ -511,6 +791,20 @@
       ],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 204년",
+        "yearStartBce": 204,
+        "yearEndBce": 204,
+        "certainty": "exact",
+        "scope": "context",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-13/09-gerrha-hattenia-tylos.webp",
         "alt": "메마른 하테니아 해안에 탑을 갖춘 취락과 대상로가 이어지고, 게라 항구와 해상의 튈로스섬으로 셀레우코스 함대가 향하는 초고각 재구성",
@@ -545,7 +839,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-13-10-008-011",
@@ -572,7 +880,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     }
   ]
 }

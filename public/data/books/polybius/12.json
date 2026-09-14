@@ -10,7 +10,7 @@
   "bookLabel": "제12권",
   "sourceKind": "fragment",
   "preservationLabel": "부분 보존",
-  "periodLabel": "기원전 216–146년 · 부분 보존",
+  "periodLabel": "역사 서술·사료 비평 · 단일 사건 연도 없음",
   "chapterCount": 52,
   "passageCount": 130,
   "translationCount": 130,
@@ -100,6 +100,21 @@
       ],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-12/01-byzacium-fertile-coast.webp",
         "alt": "소시르티스 해안에서 경작지와 과수원, 목초지와 가축 떼가 내륙으로 이어지는 뷔자키온 지역의 초고각 재구성",
@@ -131,7 +146,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-2-005-008",
@@ -153,7 +183,22 @@
       "korean": "‘열매가 익으면 거두어, 노예가 먹을 것은 거친 밀가루와 함께 찧어 항아리에 채워 두고 자유민이 먹을 것은 씨를 빼낸 뒤 같은 방식으로 저장한다. 맛은 무화과와 대추야자 열매와 비슷하나 향은 더 좋다. 물에 담가 으깨면 술도 되는데, 맛이 달고 즐길 만하며 좋은 벌꿀술과 비슷하다. 이것은 물을 타지 않고 마신다. 열흘 넘게 보관할 수 없으므로 쓸 만큼씩 조금씩 만든다. 이 열매로 식초도 만든다.’",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-3-001-004",
@@ -175,7 +220,22 @@
       "korean": "누구나 그 땅의 비옥함에는 감탄할 것이다. 반면 티마이오스는 리비아의 사정을 조사하지 않았을 뿐 아니라 어린아이처럼 경솔하고 전혀 판단력이 없으며, 리비아 전체가 모래투성이이고 메마른 불모지라는 옛 전승에 아직도 매여 있다고 해야 할 것이다. 동물에 관해서도 사정은 같다. 그곳에는 말·소·양·염소가 너무나 많아서, 나머지 온 세계를 다 찾아도 그만한 수를 볼 수 있을지 모르겠다. 리비아의 많은 종족은 재배한 곡물을 먹지 않고 가축에게서 먹을 것을 얻으며 가축과 함께 살아가기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-3-005-008",
@@ -206,7 +266,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-3-009-010",
@@ -231,7 +306,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4-001-003",
@@ -253,6 +343,21 @@
       "notes": [],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-12/04-corsica-herding-terrain.webp",
         "alt": "숲과 절벽이 뒤얽힌 고대 코르시카 해안에서 흩어져 풀을 뜯던 가축들이 목동의 뿔나팔 소리를 따라 산등성이로 모이는 고각 재구성",
@@ -279,7 +384,22 @@
       "korean": "그러다가 상륙한 사람들을 본 목동이 나팔을 불면 짐승들은 한꺼번에 쏜살같이 나팔 쪽으로 달려간다. 그 때문에 야생 짐승처럼 보이는 것이다. 티마이오스는 이를 제대로 조사하지 않고 곁다리로 다루어 멋대로 써 버렸다. 나팔 소리에 복종하는 일은 놀랍지도 않다. 이탈리아에서도 돼지를 치는 사람들이 방목할 때 그렇게 다룬다. 그리스의 돼지치기처럼 짐승의 뒤를 바싹 따르지 않고, 앞에서 일정한 간격으로 뿔나팔을 분다. 그러면 돼지들이 뒤따르며 그 소리로 달려간다. 제 나팔 소리에 대한 습관이 너무 강해 처음 듣는 사람은 놀라며 좀처럼 믿지 못한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4-008-010",
@@ -305,7 +425,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4-011-013",
@@ -326,7 +461,22 @@
       "korean": "그래서 무리가 섞였을 때 수고와 번거로움 없이 가려내려고 각기 다른 뿔나팔 소리를 쓰는 방법을 고안했다. 한 목동이 나팔을 불며 이쪽으로 가고 다른 목동이 반대쪽으로 갈라져 가면, 돼지들은 저절로 나뉘어 제 나팔을 대단한 기세로 따른다. 억지로 막거나 어떤 방법으로도 그 돌진을 저지할 수 없을 정도다. 그리스에서는 숲속에서 열매를 쫓던 돼지 떼가 서로 마주치면, 일꾼이 더 많고 기회를 잡은 쪽이 이웃의 돼지까지 제 무리에 둘러싸 몰고 간다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4-014",
@@ -345,7 +495,22 @@
       "korean": "때로는 도둑이 숨어 기다렸다가 돼지를 몰고 가 버려도, 목동은 어떻게 잃었는지조차 알아채지 못한다. 열매가 막 떨어지기 시작하면 그것을 차지하려 다투느라 돼지들이 목동에게서 멀리 떨어지기 때문이다. 이 이야기는 여기까지 하겠다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4a-001-003",
@@ -371,7 +536,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4a-004-006",
@@ -397,7 +577,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4b-001-003",
@@ -423,7 +618,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4c-001-005",
@@ -451,7 +661,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4d-001-004",
@@ -473,7 +698,22 @@
       "korean": "티마이오스는 바로 이 분야에 가장 능한 체하지만, 내가 보기에는 진실에서 가장 멀리 떨어져 있다. 다른 사람을 통해 진실을 정확히 조사하지 못할 뿐 아니라, 자기가 직접 보았고 몸소 찾아간 곳에 대해서조차 건전한 설명을 하나도 내놓지 못하기 때문이다. 그가 시켈리아의 사정을 말하면서 얼마나 모르고 있는지를 보이면 이것도 분명해질 것이다. 자기가 태어나 자랐고 그중에서도 가장 이름난 곳들에 관해 무지하여 진실을 놓친 사실이 드러난다면, 그가 거짓을 말한다는 점을 밝히는 데 더 많은 말도 필요 없을 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-4d-005-008",
@@ -500,7 +740,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-5-001-004",
@@ -522,7 +777,22 @@
       "korean": "나는 로크로이시에 여러 번 배를 대었고 그들에게 긴요한 도움도 주었다. 내가 힘쓴 덕분에 그들은 조약에 따라 로마에 해상 병력을 보내야 했던 이베리아 원정과 달마티아 원정에서 모두 면제되었다. 그리하여 상당한 고생과 위험과 비용을 덜게 된 그들은 온갖 존중과 호의로 내게 보답했다. 그러므로 나는 로크로이인을 헐뜯기보다 칭찬해야 할 처지다. 그런데도 그 식민의 기원에 관해서는 티마이오스의 설명보다 아리스토텔레스가 전한 이야기가 더 참되다고 말하고 기록하기를 주저하지 않았다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-5-005-007",
@@ -548,7 +818,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-5-008-011",
@@ -570,7 +855,22 @@
       "korean": "그 가문의 여자 몇 명이 식민단과 함께 떠났고, 그 후손이 지금도 귀족으로 인정받으며 ‘백 가문 사람들’이라 불린다는 것이다. 그들이 ‘잔을 든 처녀’라고 부르는 직분에 관해서도 이런 전승이 있었다. 그들이 이탈리아의 그 지역을 차지하고 있던 시켈인을 몰아냈을 때, 시켈인의 가장 이름나고 귀한 집안 아들이 제사 행렬 앞에서 잔을 들었다. 로크로이인은 자기들에게 고유한 관습이 없었으므로 여러 시켈 풍습을 받아들였고 이것도 그대로 지켰다. 다만 귀족 신분이 여자 쪽에서 이어진다는 이유로 잔을 드는 이를 자기들 가운데 남자아이로 정하지 않고 처녀로 바꾸었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-6-001-005",
@@ -598,7 +898,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-6-006",
@@ -617,7 +932,22 @@
       "korean": "이것이 로크로이에서 전해지는 이야기다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-6a-001-004",
@@ -639,7 +969,22 @@
       "korean": "이 사실들을 헤아리면 티마이오스보다 아리스토텔레스의 말을 더 믿을 수 있다. 더구나 티마이오스가 뒤이어 내놓은 주장은 완전히 터무니없다. 라케다이몬인과 함께 싸운 자들의 노예가 주인의 벗들에게 주인이 품던 호의를 이어 가려 했을 리 없다는 그의 생각은 어리석다. 노예였던 사람들이 뜻밖에 좋은 운을 얻고 시간이 흐르면, 주인의 우호 관계뿐 아니라 손님 관계와 친족 관계까지 제 것으로 삼아 되살리려 한다. 자연스러운 혈연보다 그런 관계에 더 애를 쓰기도 한다. 과거 자기들의 낮은 신분과 오명을 지우고, 해방 노예가 아니라 주인의 후손으로 보이려는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-6b-001-002",
@@ -659,7 +1004,22 @@
       "korean": "로크로이인에게는 특히 그렇게 되었을 법하다. 자신들의 사정을 아는 사람들에게서 멀리 이주했고 시간이라는 조력자까지 얻었으니, 제 치부를 다시 떠올리게 할 일을 일부러 할 만큼 어리석지는 않았을 것이다. 오히려 그것을 덮을 일을 했을 것이다. 그래서 도시의 이름도 여자들에게서 따 왔다고 내세우고 여자 쪽 친족 관계를 자기 것으로 주장했으며, 조상 대대로 여자들을 통해 이어진 우정과 동맹도 새로이 했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-6b-003-006",
@@ -681,7 +1041,22 @@
       "korean": "아테나이인이 그들의 땅을 약탈했다는 사실도 아리스토텔레스의 이야기가 거짓이라는 증거가 되지 않는다. 로크리스에서 출발해 이탈리아에 정착한 이들이 설령 열 번이라도 노예 출신이었다 해도, 앞서 말한 까닭으로 라케다이몬과의 우정을 자기들 것으로 내세웠을 법하다. 그렇다면 혈통보다 정치적 선택을 살핀 아테나이인이 그들 모두를 적대하는 일도 당연하다. ‘그렇지만 라케다이몬인은 한창 나이의 남자들을 아이를 낳게 하려고 고향으로 돌려보내면서, 어찌 로크리스인에게는 같은 일을 허락하지 않았겠는가?’라고 묻는다. 그러나 이런 사정은 개연성만 놓고 보아도, 실제 사실을 놓고 보면 더더욱 크게 다르다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-6b-007-010",
@@ -708,7 +1083,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-7-001-003",
@@ -729,7 +1119,22 @@
       "korean": "티마이오스는 거짓된 이야기를 많이 기록한다. 이런 문제를 전혀 모르는 사람 같지는 않지만 논쟁욕 때문에 눈이 가린다. 일단 누군가를 비난하거나 반대로 칭찬하기로 마음먹으면 모든 것을 잊고 마땅한 한계를 훨씬 벗어난다. 아리스토텔레스가 무엇을 근거로 로크로이인에 관해 그렇게 설명했는지는 여기까지 말해 두겠다. 이제 티마이오스와 그의 저술 전체, 더 넓게는 역사를 다루는 사람이 지켜야 할 바를 말하려는데, 그에 대해서는 다음과 같이 답할 수 있다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-7-004-006",
@@ -750,7 +1155,22 @@
       "korean": "두 사람 모두 개연성 있는 논리를 따라 논의를 펼쳤고 아리스토텔레스의 설명에 더 많은 개연성이 있다는 점은 앞서 한 말로 누구나 인정하리라 생각한다. 하지만 이 문제에서는 어느 쪽이 참이라고 단정적으로 가를 수 없다. 설령 티마이오스 쪽이 더 개연성 있다고 해 보자. 그렇다고 역사서에서 개연성이 조금 떨어지는 말을 한 사람의 낱말과 표현을 하나하나 붙들어 거의 사형 심판이라도 하듯 해야 하는가? 결코 그렇지 않다. 무지 때문에 잘못 쓴 사람은 호의로 바로잡고 용서해야 하지만, 일부러 그렇게 한 사람은 가차 없이 고발해야 한다고 우리는 말했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-8-001-004",
@@ -777,7 +1197,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-8-005-006",
@@ -797,7 +1232,22 @@
       "korean": "이런 말은 법정에서 함부로 독설을 내뱉는 사기꾼이나 경박한 자가 했다 해도 가까스로 참아 줄 만할 뿐, 절도 있는 사람의 말로는 보이지 않는다. 공적인 사건을 기록하고 역사의 참된 수호자가 되려는 사람이라면 마음속으로조차 이런 생각을 하지 않을 것이며, 하물며 글로 쓸 엄두는 내지 않을 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-9-001-003",
@@ -818,7 +1268,22 @@
       "korean": "이제 티마이오스 자신의 의도도 살펴보고, 같은 식민단을 두고 그가 내린 판단들을 나란히 놓아 비교해 보자. 그러면 누가 그런 비난을 받아 마땅한지 알 수 있을 것이다. 그는 같은 책에서 이번에는 개연성만으로 반박하지 않고, 자기가 실제로 그리스의 로크리스인에게 가서 식민의 기원을 조사했다고 말한다. 그들이 먼저 식민으로 떠난 사람들과 맺고 지금까지 보존한 성문 조약을 보여 주었는데, 그 첫머리에 ‘부모가 자식에게 하듯’이라고 적혀 있었다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-9-004-006",
@@ -839,7 +1304,22 @@
       "korean": "또 양쪽 사람이 서로의 도시에서 시민권을 누리게 한 결의도 있었다고 한다. 그리스 로크리스인은 아리스토텔레스의 식민 설명을 끝까지 듣고 그 저자의 뻔뻔함에 놀랐다고 한다. 티마이오스는 다시 이탈리아의 로크로이인에게 가서, 그들의 법과 관습 또한 노예들의 악행이 아니라 자유민의 식민에 걸맞다는 것을 확인했다고 말한다. 그곳에는 노예상·간통자·도망 노예에게 형벌이 정해져 있었는데, 자기들이 그런 자들의 후손임을 알고 있었다면 그런 법은 하나도 존재하지 않았으리라는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-10-001-004",
@@ -866,7 +1346,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-10-005-006",
@@ -886,7 +1381,22 @@
       "korean": "그렇다면 조약을 발견한 도시 이름도, 조약문이 새겨진 장소도, 비문을 보여 준 관리들과 대화를 나눈 사람들의 이름도 왜 밝히지 않았는지 놀랍다. 어느 누구에게도 의문의 여지를 남기지 않고, 장소와 도시를 특정하여 이의를 제기하는 사람이 사실을 확인할 수 있게 했어야 한다. 그런데 이 모든 것을 빼놓았으니 자기가 일부러 거짓말했다는 사실을 스스로 알고 있었음이 분명하다. 티마이오스라면 이런 자료 하나를 붙잡았을 때 아무것도 놓치지 않고, 속담처럼 두 손으로 꽉 움켜쥐었을 것임은 다음 사실에서 명백하다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-10-007-009",
@@ -912,7 +1422,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-11-001-003",
@@ -938,7 +1463,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-11-004-008",
@@ -966,7 +1506,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-12-001-002",
@@ -986,7 +1541,22 @@
       "korean": "티마이오스는 자와 비교한다. 길이가 짧거나 폭이 좁더라도 곧다는 자의 고유한 성질을 지니면 여전히 자라고 불러야 한다. 그러나 직선과의 관계를 잃으면 무엇이든 될 수 있어도 자라고 불러서는 안 된다. 마찬가지로 저술도 문체나 구성, 혹은 다른 어떤 고유한 요소에서 잘못을 범하더라도 진실을 붙들고 있으면 역사라는 이름을 받아들일 수 있다. 그러나 진실에서 벗어나면 더는 역사라고 부르면 안 된다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-12-003-006",
@@ -1008,7 +1578,22 @@
       "korean": "나도 진실이 이런 저술의 으뜸 원칙이어야 한다는 데 동의한다. 내 저술에서도 언젠가 이렇게 말했다. 살아 있는 몸에서 눈을 빼면 온몸이 쓸모없어지듯, 역사에서 진실을 빼면 남는 것은 아무 쓸모 없는 이야기에 지나지 않는다. — 그러나 거짓에는 두 종류, 곧 무지에서 나온 거짓과 의도에서 나온 거짓이 있다고 말했다. 진실을 몰라 빗나간 사람은 용서하되 일부러 거짓을 말한 사람과는 화해하지 말아야 한다. — 이 점에 동의한다면 무지에서 나온 거짓과 의도적인 거짓 사이에는 큰 차이가 있다. 전자는 용서하고 호의로 바로잡을 수 있지만 후자는 마땅히 가차 없는 고발을 받아야 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-12-007",
@@ -1027,7 +1612,22 @@
       "korean": "바로 그 두 번째 잘못에 가장 깊이 빠진 사람이 티마이오스임을 알 수 있다. 그가 실제로 그런 사람인지 이제 살펴보자. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-12a-001-003",
@@ -1053,7 +1653,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "티마이오스의 지리·기원 전승·역사 서술을 비판하는 논설이다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-12b-001-002",
@@ -1078,7 +1693,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 323년",
+        "yearStartBce": 323,
+        "yearEndBce": 323,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-12b-003",
@@ -1102,7 +1731,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 323년",
+        "yearStartBce": 323,
+        "yearEndBce": 323,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-13-001-003",
@@ -1128,7 +1771,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 300–274년경",
+        "yearStartBce": 300,
+        "yearEndBce": 274,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-13-004-008",
@@ -1151,7 +1808,21 @@
       "korean": "내가 무엇을 근거로 그렇게 판단하는가? 첫째, 데모카레스는 데모스테네스의 조카로서 좋은 집안에서 태어나 훌륭한 교육을 받았다. 둘째, 아테나이인은 그를 장군직뿐 아니라 다른 여러 명예에도 뽑았다. 그런 추문과 씨름하던 사람에게는 어느 하나도 따라오지 않았을 영예들이다. 따라서 티마이오스는 데모카레스를 비난한다기보다, 그런 사람을 앞세워 조국과 개인의 삶을 맡긴 아테나이인을 비난하는 셈이다. 그러나 그 비방은 사실이 아니다. 티마이오스의 말처럼 희극 작가 아르케디코스만 데모카레스를 두고 그런 말을 했을 리가 없다. 데모카레스가 거리낌 없이 공격하여 안티파트로스 자신과 그의 후계자·벗들에게까지 상처를 줄 말을 많이 했으니, 안티파트로스의 벗들도 얼마든지 그런 비난을 했을 것이다. 정적들도 많았고, 그 가운데 팔레론의 데메트리오스도 있었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 300–274년경",
+        "yearStartBce": 300,
+        "yearEndBce": 274,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-13-009-011",
@@ -1177,7 +1848,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 300–274년경",
+        "yearStartBce": 300,
+        "yearEndBce": 274,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-13-012",
@@ -1201,7 +1886,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 300–274년경",
+        "yearStartBce": 300,
+        "yearEndBce": 274,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-14-001-004",
@@ -1223,7 +1922,21 @@
       "korean": "— 없다. 그러므로 나는 티마이오스의 독설보다 데모카레스의 조국이 보여 준 증언을 더 확실하게 여기며, 그의 삶이 그런 혐의 어느 것에도 해당하지 않는다고 자신 있게 판단한다. 설령 데모카레스에게 실제로 그런 불행한 일이 있었다 해도, 티마이오스가 그것을 역사서에 넣어야만 했던 계기나 사건은 무엇인가? 분별 있는 사람은 적에게 보복하기로 했을 때에도 상대가 어떤 벌을 받아 마땅한가보다 자기가 어떤 행동을 해야 품위에 맞는가를 먼저 살핀다. 욕설도 마찬가지다. 적이 무슨 말을 들어 마땅한가가 아니라 우리가 무슨 말을 해야 마땅한가를 가장 먼저 헤아려야 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 300–274년경",
+        "yearStartBce": 300,
+        "yearEndBce": 274,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-14-005-007",
@@ -1244,7 +1957,21 @@
       "korean": "모든 것을 자기 분노와 경쟁심으로 재는 사람이 한 말은 전부 의심할 수밖에 없고, 정도를 넘은 말은 하나도 믿기 어렵다. 그러므로 우리는 티마이오스가 데모카레스에게 한 말을 배척해도 마땅하다. 반면 그는 타고난 독설 때문에 욕설에서 명백히 도리를 벗어났으니, 누구에게서도 용서나 신뢰를 받을 수 없다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 300–274년경",
+        "yearStartBce": 300,
+        "yearEndBce": 274,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-15-001-004",
@@ -1271,7 +1998,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 316–289년경",
+        "yearStartBce": 316,
+        "yearEndBce": 289,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-15-005-008",
@@ -1298,7 +2039,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 316–289년경",
+        "yearStartBce": 316,
+        "yearEndBce": 289,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-15-009-012",
@@ -1320,7 +2075,21 @@
       "korean": "역사가라면 후대 사람들에게 그 인물을 비방하고 고발할 근거만 설명할 것이 아니라 칭찬할 만한 면도 함께 전해야 한다. 그것이 역사의 고유한 임무다. 그러나 티마이오스는 자기 독설에 눈이 가려, 결점은 적의를 품고 부풀려 알리면서 성취는 모조리 빠뜨렸다. 일어난 일을 기록하는 역사에서 사실을 빼놓는 것도 거짓말 못지않다는 것을 몰랐던 것이다. 우리는 티마이오스에게 보복하려고 말을 더 보태지는 않았지만, 우리의 목적에 속하는 사실을 빠뜨리지도 않았다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 316–289년경",
+        "yearStartBce": 316,
+        "yearEndBce": 289,
+        "certainty": "approximate",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-16-001-004",
@@ -1342,7 +2111,21 @@
       "korean": "두 젊은이가 한 노예의 소유권을 놓고 다투었다. 한 사람은 그 소년을 더 오래 데리고 있었다. 그러나 다른 사람이 이틀 먼저 시골로 가서 주인이 없는 틈에 노예를 강제로 자기 집으로 끌고 갔다. 이를 안 본래의 소유자가 그 집으로 가서 노예를 붙잡아 관청으로 데려간 뒤, 보증인을 세우고 자기가 계속 데리고 있어야 한다고 주장했다. 잘레우코스의 법은 다툼이 있는 물건을 재판 때까지, 그것을 빼앗아 오는 행위가 이루어진 쪽이 보유하도록 명한다는 것이었다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "연대 미상",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "unknown",
+        "scope": "undated",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-16-005-008",
@@ -1369,7 +2152,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "연대 미상",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "unknown",
+        "scope": "undated",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-16-009-012",
@@ -1396,7 +2193,21 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "연대 미상",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "unknown",
+        "scope": "undated",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-16-013-014",
@@ -1416,7 +2227,21 @@
       "korean": "— 코스모폴리스는 아흔 살에서 얼마 모자라지 않았기 때문이다 — 자기는 합리적으로 보아 생의 대부분이 아직 남았다는 것이었다. 젊은이는 이런 재치 있는 말로 상황의 엄숙함을 풀었지만, 관리들은 코스모폴리스의 해석에 따라 소유권 이전 문제를 판정했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "연대 미상",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "unknown",
+        "scope": "undated",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-17-001-003",
@@ -1442,7 +2267,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-17-004-006",
@@ -1464,6 +2304,21 @@
       "notes": [],
       "translationStatus": "first-pass",
       "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      },
       "illustration": {
         "src": "images/polybius/book-12/17-issus-spatial-critique.webp",
         "alt": "바다와 아마노스 산기슭 사이의 좁은 이소스 평원을 피나로스강과 여러 급류 골짜기가 가로지르고 양군이 깊게 압축 배치된 초고각 재구성",
@@ -1492,7 +2347,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-18-001-003",
@@ -1513,7 +2383,22 @@
       "korean": "강이 진영 바로 곁을 흐르는데 그 많은 병력을 어떻게 팔랑크스 앞에 배치했는지 이해하기 어렵다. 칼리스테네스 자신에 따르면 기병이 3만 명, 용병도 3만 명이었다. 이들에게 얼마나 넓은 공간이 필요했는지는 쉽게 계산할 수 있다. 실전에서 기병은 아무리 깊게 세워도 여덟 줄이며, 방향을 돌리고 기동할 수 있게 각 기병대 사이에는 그 정면 너비만큼의 간격이 있어야 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-18-004-007",
@@ -1535,7 +2420,22 @@
       "korean": "이렇게 계산하면 한 스타디온에 800명, 10스타디온에 8천 명, 4스타디온에 3천2백 명이 들어간다. 따라서 14스타디온의 공간은 1만1천2백 명만으로 가득 찬다. 기병 3만 명을 모두 배치하면 기병대 자체가 거의 세 겹의 전열로 포개져야 한다. 그렇다면 그 많은 용병은 어디에 배치했는가? 설마 기병 뒤였는가? 칼리스테네스는 그렇지 않다고 한다. 진격할 때 용병이 마케도니아인과 맞부딪쳤다고 쓰기 때문이다. 그러므로 바다 쪽 절반은 기병 전열이, 산 쪽 절반은 용병 전열이 차지했다고 이해할 수밖에 없다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-18-008-011",
@@ -1557,7 +2457,22 @@
       "korean": "그렇게 보면 기병 전열이 얼마나 깊어야 했는지, 강이 진영에서 얼마나 떨어져 있어야 했는지도 쉽게 계산된다. 이어서 적이 가까워지자 전열 중앙에 있던 다레이오스 자신이 날개에 있던 용병들을 자기 쪽으로 불렀다고 한다. 이것이 무슨 말인지 알 수 없다. 용병과 기병이 맞닿는 지점은 전장의 한가운데일 수밖에 없다. 그렇다면 다레이오스는 이미 용병들 사이에 있었는데, 어디서 어느 쪽으로 무슨 까닭에 용병을 불렀다는 것인가? 끝으로 오른쪽 날개 기병이 진격하여 알렉산드로스군을 공격하자, 그들이 용감히 받아치고 역공하여 격렬한 싸움을 벌였다고 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-18-012",
@@ -1576,7 +2491,22 @@
       "korean": "그 사이에 강이 있었다는 사실, 그것도 자기가 바로 앞에서 설명한 것과 같은 강이었다는 사실을 잊어버린 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-19-001-003",
@@ -1597,7 +2527,22 @@
       "korean": "알렉산드로스군에 관한 설명도 이와 비슷하다. 칼리스테네스는 알렉산드로스가 보병 4만 명과 기병 4천5백 명을 이끌고 아시아로 건너갔고, 킬리키아에 들어가려 할 때 마케도니아에서 보병 5천 명과 기병 8백 명이 더 왔다고 한다. 그동안 필요한 곳에 파견한 병력을 넉넉히 잡아 보병 3천 명과 기병 3백 명을 빼더라도, 보병 4만2천 명과 기병 5천 명이 남는다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-19-004-006",
@@ -1618,7 +2563,22 @@
       "korean": "이 수를 전제로 하자. 칼리스테네스는 알렉산드로스가 이미 협곡을 통과하여 다레이오스에게서 100스타디온 떨어진 곳에서 그가 킬리키아에 왔다는 소식을 들었다고 한다. 그래서 방향을 돌려 다시 협곡을 지나 행군했는데, 팔랑크스를 선두에 두고 그 뒤에 기병, 맨 뒤에 치중대를 놓았다. 넓은 곳에 처음 나오자마자 모두에게 무장을 갖추라고 명하고 팔랑크스를 차례로 옆에 붙여 전개했다. 처음에는 서른두 줄 깊이, 다음에는 열여섯 줄, 마지막으로 적에게 가까워졌을 때에는 여덟 줄 깊이로 만들었다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-19-007-009",
@@ -1639,7 +2599,22 @@
       "korean": "이 설명은 앞의 오류보다 더 터무니없다. 행군 간격으로 한 사람이 여섯 피트씩 차지하고 전열 깊이가 열여섯 줄이라면, 한 스타디온에 1천6백 명, 10스타디온에 1만6천 명, 20스타디온에 그 두 배가 들어간다. 따라서 알렉산드로스가 병력을 열여섯 줄 깊이로 만들었을 때에는 전장 너비가 반드시 20스타디온은 되어야 하고, 그래도 모든 기병과 보병 1만 명이 남는다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-20-001-004",
@@ -1666,7 +2641,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-20-005-007",
@@ -1687,7 +2677,22 @@
       "korean": "물론 그는 적이 나타날 때 즉시 맞설 준비를 하려 했다고 답할지 모른다. 그러나 정면으로 넓게 풀어져 서로 떨어진 팔랑크스보다 준비가 덜 된 대형이 어디 있는가? 숲이 많고 굴곡진 지형에서 넓게 흩어진 군대를 하나의 직선 위에 다시 모아 전투 대형으로 만드는 것보다, 행군 대형에서 곧바로 전개하는 편이 얼마나 쉬운가? 두 줄 또는 네 줄의 종대로 질서 있게 행군하는 편이 훨씬 나았다. 그런 대형이 지나갈 길은 찾기 어렵지 않고, 선행 정찰대 덕분에 적이 오는 것을 훨씬 전에 알 수 있으므로 신속하게 전투 대형으로 바꾸기도 쉽다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-20-008",
@@ -1706,7 +2711,22 @@
       "korean": "그런데 칼리스테네스의 알렉산드로스는 평지에서 전군을 넓은 정면으로 행군시키면서도 기병을 앞세우지 않고 보병과 나란히 세웠다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-21-001-005",
@@ -1729,7 +2749,22 @@
       "korean": "가장 큰 문제는 따로 있다. 적에게 이미 가까워진 알렉산드로스가 팔랑크스를 여덟 줄 깊이로 만들었다고 한다. 그렇다면 팔랑크스의 전선 길이는 반드시 40스타디온에 이르러야 한다. 시인이 노래한 것처럼 방패가 서로 맞닿도록 바싹 밀집했다 해도 20스타디온의 공간이 필요하다. 그런데 칼리스테네스 자신은 전체 지형의 너비가 14스타디온에도 못 미친다고 한다. 그중 일부는 바다 쪽에 있는 오른쪽 날개 절반이 차지했고, 산기슭을 점거한 적에게 노출되지 않도록 전체 전열도 산에서 상당히 떨어져 있었다고 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-21-006-010",
@@ -1752,7 +2787,22 @@
       "korean": "그가 산기슭의 적을 막으려고 굽힌 별동 전열을 어떻게 만들었는지도 우리는 안다. 여기서도 우리는 칼리스테네스가 잡은 수보다 많은 보병 1만 명을 아예 계산에서 빼 주었다. 그러므로 그의 설명 자체를 따르면 팔랑크스 전선에 남는 최대 너비는 11스타디온이다. 그 안에 보병 3만2천 명을 방패가 맞닿도록 세우려면 약 서른 줄 깊이가 되어야 한다. 그런데 그는 여덟 줄로 싸웠다고 한다. 이런 오류에는 변명의 여지가 없다. 한 사람에게 필요한 간격, 전체 지형의 크기, 병사의 수가 모두 확정되어 있다면 불가능하다는 사실은 그 자체로 증명되며 거짓을 변명할 길도 없다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-22-001-004",
@@ -1774,7 +2824,22 @@
       "korean": "이와 함께 따라오는 불합리를 몇 가지 빼고 전부 말하자면 너무 길다. 칼리스테네스는 알렉산드로스가 다레이오스 자신과 직접 맞붙도록 전열을 조정하려 애썼다고 한다. 처음에는 다레이오스도 알렉산드로스와 맞서려 했으나 나중에 생각을 바꾸었다고 한다. 그러나 두 사람이 상대가 자기 군대의 어느 자리에 있는지 어떻게 알아보았는지, 다레이오스가 나중에는 어디로 옮겼는지 전혀 설명하지 않는다. 또 가파르고 가시덤불이 우거진 강둑 위로 팔랑크스 전열이 어떻게 올라갔는가? 이 또한 이치에 맞지 않는다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-22-005-007",
@@ -1795,7 +2860,22 @@
       "korean": "그런 불합리를 알렉산드로스의 탓으로 돌릴 수는 없다. 그가 어려서부터 군사 경험과 훈련을 쌓았다는 사실은 모두가 인정하기 때문이다. 책임은 경험이 없어 이런 일에서 가능한 것과 불가능한 것조차 가리지 못한 저자에게 돌려야 한다. 에포로스와 칼리스테네스에 관해서는 이만 말하겠다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "기원전 333년",
+        "yearStartBce": 333,
+        "yearEndBce": 333,
+        "certainty": "exact",
+        "scope": "background",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "이수스 전투의 전술과 칼리스테네스의 설명을 비판한다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-23-001-006",
@@ -1819,7 +2899,22 @@
       "korean": "티마이오스는 에포로스를 극심하게 공격하지만 정작 두 가지 잘못을 저지른다. 자기가 빠진 잘못을 두고 남을 모질게 비난한다는 것이 하나이고, 정신 전체가 타락하여 저술 속에 그런 판단을 늘어놓고 독자들에게 그런 견해를 심는다는 것이 다른 하나다. 칼리스테네스가 정당한 벌을 받고 죽었다고 해야 한다면 티마이오스는 무슨 일을 당해야 하겠는가? 신의 분노를 사도 칼리스테네스보다 그가 훨씬 마땅하다. 칼리스테네스는 알렉산드로스를 신으로 높이려 했지만, 티마이오스는 티몰레온을 가장 이름난 신들보다 더 위대하게 만든다. 칼리스테네스가 높인 사람은 모두가 인간의 척도를 넘어선 위대한 정신을 지녔다고 인정하는 인물이다. 그러나 티마이오스가 높인 티몰레온은 위대한 일을 했다고 여겨지기는커녕 그런 일을 시도조차 하지 않았다. 그의 생애는 오직 한 줄, 곧 조국에서 쉬라쿠사이까지 간 길을 그었을 뿐이며, 온 세계의 크기에 견주면 그조차 대단한 거리가 아니다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-23-007-008",
@@ -1844,7 +2939,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-24-001-004",
@@ -1866,7 +2976,22 @@
       "korean": "티마이오스가 무엇을 택해 쓰는지를 보면 의문이 생긴다. 그는 시인과 저술가가 글에서 필요 이상으로 자주 다루는 소재를 통해 자기 본성을 드러낸다고 말한다. 어떤 시인이 시 속에서 자주 잔치를 나누어 주는 장면을 쓰면 탐식가임을 내보이는 것이고, 아리스토텔레스가 저술에서 여러 번 음식 양념을 말하면 맛있는 음식에 빠진 식탐가라는 것이다. 참주 디오뉘시오스가 침상을 꾸미고 직물의 특징과 무늬를 거듭 자세히 묘사한 경우도 마찬가지다. 그렇다면 같은 잣대를 티마이오스에게도 적용하여 그의 취향을 불쾌하게 여겨야 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-24-005-006",
@@ -1891,7 +3016,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25-001-004",
@@ -1918,7 +3058,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25-005-007",
@@ -1939,7 +3094,22 @@
       "korean": "그는 이 주장을 위해 상당히 많은 말을 늘어놓았다. — 티마이오스를 두고 어떤 이름과 표현을 써야 하겠는가? 그가 이웃 사람들에게 사용한 가장 모진 말은 무엇이든 그에게 돌려주어도 될 듯하다. 그가 남과 반목하기 좋아하고 거짓말하며 무모한 사람이라는 점은 앞서 한 말로 거의 충분히 보였다. 이제 그가 철학과 거리가 멀고 전체적으로 교양 없는 역사가라는 점도 이어지는 말에서 분명해질 것이다. 그는 제21권 맨 끝의 티몰레온 권고 연설에서 이렇게 말한다. 천하의 땅은 세 부분으로 나뉘며 하나는 아시아, 하나는 리비아, 하나는 유럽이라 불린다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25-008-009",
@@ -1964,7 +3134,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25a-001-003",
@@ -1985,7 +3170,22 @@
       "korean": "메갈로폴리스 출신 폴리비오스는 티마이오스에 관해 이렇게 말한다. 속담처럼 아무리 큰 항아리라도 한 방울만 맛보면 안에 든 것이 무엇인지 충분히 알 수 있다. 지금 문제도 같은 방식으로 판단해야 한다. 저술에서 한두 가지 거짓이 발견되고 그것이 의도적으로 쓴 것이라면, 그런 저자가 말하는 나머지 어느 것도 더는 확실하거나 믿을 만할 수 없음이 분명하다. 그래도 그를 더 열심히 옹호하는 사람들을 설득하려면, 민회 연설·군대 격려 연설·사절의 연설을 비롯한 온갖 연설을 티마이오스가 선택하고 연습하여 쓰는 방식을 말해야 한다. 연설은 거의 사건의 핵심과 같아서 역사 전체를 하나로 잇기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25a-004-005",
@@ -2005,7 +3205,22 @@
       "korean": "티마이오스가 역사서에 이런 연설을 진실과 다르게 넣었고, 그것도 일부러 했다는 사실을 그의 책을 읽은 누가 모르겠는가? 그는 실제로 한 말도, 실제 말한 방식도 기록하지 않았다. 자기가 보기에 마땅히 했어야 할 말을 먼저 정해 놓고, 연설과 그에 딸린 사건을 하나하나 늘어놓는다. 마치 수사학 교실에서 주어진 논제로 연습하며 실제 발언을 설명하는 것이 아니라 자기 능력을 과시하는 사람과 같다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25b-001-003",
@@ -2026,7 +3241,22 @@
       "korean": "역사의 고유한 임무는 첫째, 실제로 행해진 연설이 어떤 것이든 그대로 알아내는 것이고, 둘째, 말이나 행동이 실패하거나 성공한 원인을 찾는 것이다. 일어난 사실만 앙상하게 말하면 흥미는 줄지 몰라도 아무 도움도 되지 않는다. 원인을 덧붙여야 역사의 활용이 결실을 맺는다. 과거와 비슷한 일을 자기 시대의 상황에 적용하면 앞으로 닥칠 일을 미리 내다볼 실마리와 예측을 얻는다. 그래서 때로는 경계하고, 때로는 앞선 사례를 본받아 더 용감하게 당면한 일에 나설 수 있다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25b-004",
@@ -2045,7 +3275,22 @@
       "korean": "실제 연설과 사건의 원인은 침묵한 채 그 대신 거짓된 논증과 장황한 연설을 늘어놓는 사람은 역사의 고유한 성질을 없애 버린다. 티마이오스가 누구보다 그렇게 했으며, 그의 책들이 그런 글로 가득하다는 것을 우리는 모두 안다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25c-001-003",
@@ -2066,7 +3311,22 @@
       "korean": "우리가 설명한 것과 같은 사람이 어떻게 일부에게 그토록 인정과 신뢰를 얻었는지 의문을 품을 수도 있다. 그 까닭은 티마이오스의 저술에 남을 꾸짖고 욕하는 말이 넘치기 때문이다. 사람들은 그의 저술과 그 자신의 판단을 보고 평가한 것이 아니라, 다른 사람을 고발하는 모습을 보고 평가했다. 내가 보기에 그는 이 분야에 남다른 호기심과 타고난 재능을 쏟았다. 자연학자 스트라톤에게도 비슷한 일이 일어났다. 남의 학설을 분석하여 거짓임을 밝힐 때에는 놀라운 사람이지만, 자기 생각을 내놓고 독창적인 이론을 설명할 때에는 전문가의 눈에 평소의 자신보다 훨씬 어리석고 둔한 사람으로 보인다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25c-004-005",
@@ -2086,7 +3346,22 @@
       "korean": "저술가에게 일어나는 일은 우리 삶 전체에서 일어나는 일과 아주 닮았다고 나는 생각한다. 남을 꾸짖기는 쉽지만 자신을 잘못 없는 사람으로 만들기는 어렵다. 그리고 남을 가장 쉽게 꾸짖는 사람들이 정작 자기 삶에서는 가장 많은 잘못을 저지르는 모습을 거의 언제나 볼 수 있다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25d-001-004",
@@ -2113,7 +3388,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25d-005-006",
@@ -2133,7 +3423,22 @@
       "korean": "그러나 이들을 실제 상황으로 데려가 환자를 맡기면, 의학서 한 권 읽지 않은 사람만큼이나 쓸모에서 멀다는 사실이 드러난다. 말솜씨만 믿고 몸을 맡긴 환자 가운데에는 처음에는 아무 중병도 없었는데 여러 번 목숨이 위태로워진 사람도 있다. 그들은 정말 책으로 배를 모는 선장과 같다. 그런데도 그들은 위엄을 부리며 도시를 돌아다니고 이름을 내세워 군중을 모은다. 그러고는 현장에서 자기 솜씨를 실제로 입증한 사람들을 듣는 이 앞에서 극도의 난처함과 멸시로 몰아넣는다. 말의 그럴듯함이 현장의 검증을 이기는 일이 흔하기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25d-007",
@@ -2152,7 +3457,22 @@
       "korean": "각 분야에서 참된 숙련을 갖춘 세 번째 부류는 드물 뿐 아니라, 대중의 판단력이 나쁜 탓에 수다와 뻔뻔함에 가려지는 일도 많다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25e-001-003",
@@ -2173,7 +3493,22 @@
       "korean": "실제 사건을 다루는 역사도 마찬가지로 세 부분이다. 첫째는 기록을 널리 조사하고 거기서 얻은 자료를 대조하는 일, 둘째는 도시와 장소를 직접 보고 강·항구를 비롯해 육지와 바다의 특징과 거리를 살피는 일, 셋째는 정치 활동에 참여하는 일이다. 역사에 이미 쌓인 명성 때문에 많은 사람이 이 분야를 바라지만, 글을 쓰는 사람 대부분은 뻔뻔함·무모함·경박함 말고는 그 과업에 걸맞은 자질을 전혀 가져오지 않는다. 약장수처럼 명성을 떠들며 그때그때 사람의 환심을 살 말을 하여 이것으로 생계를 꾸린다. 그들에 관해서는 더 말할 가치가 없다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25e-004-005",
@@ -2193,7 +3528,22 @@
       "korean": "역사에 제대로 접근한다고 여겨지는 사람 가운데에도, 이론 의사처럼 도서관에서 오래 지내며 기록에서 얻은 폭넓은 지식을 쌓고는 그 과업을 맡기에 충분하다고 스스로 믿는 이들이 있다. 바깥 사람이 보기에도 그들은 역사 서술의 한 부분에는 충분히 준비된 듯하다. 옛 기록을 조사하면 고대인의 견해, 여러 정세·장소·민족·정체·사건에 관해 예전에 품었던 생각을 알 수 있다. 각 집단이 지난 시대에 어떤 상황과 운명을 겪었는지 이해하는 데에도 유용하다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25e-006-007",
@@ -2213,7 +3563,22 @@
       "korean": "각각의 과거를 진실하게 조사한다면 지난 일은 앞으로 닥칠 일에 알맞게 주의를 기울이도록 우리를 이끈다. 그러나 그 능력 하나만을 바탕으로 뒤이어 일어난 사건도 잘 쓸 수 있다고 믿는 것은, 티마이오스가 실제로 품은 생각인데, 완전히 어리석다. 옛 화가들의 작품을 구경한 사람이 자기도 유능한 화가이며 회화 기술의 대가라고 여기는 것과 같다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25f-001-002",
@@ -2233,7 +3598,22 @@
       "korean": "내 말은 이어지는 사례, 곧 에포로스가 역사서 몇몇 대목에서 겪은 일을 보면 더욱 분명해진다. 전쟁을 서술할 때 그는 해전에 대해서는 어느 정도 이해가 있었던 듯하지만 지상전에는 전혀 경험이 없었다. 퀴프로스와 크니도스 부근 해전을 읽어 보면, 페르시아왕의 장군들이 살라미스의 에우아고라스와 싸운 전투와 다시 라케다이몬인과 싸운 전투에서 저자의 능력과 경험에 감탄하게 된다. 비슷한 상황에 쓸 만한 교훈도 많이 얻을 수 있다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25f-003-005",
@@ -2254,7 +3634,22 @@
       "korean": "그러나 테바이인과 라케다이몬인이 벌인 레욱트라 전투나, 같은 두 나라가 다시 맞서 에파메이논다스가 죽은 만티네이아 전투를 그가 서술할 때에는 다르다. 세부에 주의를 기울여 위기 속의 병력 배치와 대형 전환을 살펴보면 우스꽝스럽고, 그런 일은 전혀 경험하지도 보지도 못한 사람임이 드러난다. 레욱트라 전투는 단순했고 군대 한 부분에서 결판났으므로 저자의 무경험이 그다지 뚜렷하게 드러나지 않는다. 만티네이아 전투 설명은 겉보기에는 다채롭고 전략적인 듯하지만 근거가 없으며 저자 자신도 전혀 이해하지 못했다. 실제 지형을 놓고 그가 말한 움직임을 재어 보면 이것이 분명해진다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25f-006-007",
@@ -2274,7 +3669,22 @@
       "korean": "테오폼포스, 특히 지금 논하는 티마이오스에게도 똑같은 일이 생긴다. 이런 문제를 큰 줄거리만으로 다룰 때에는 무지가 눈에 띄지 않는다. 그러나 세부 하나라도 묘사하고 설명하려 들면 에포로스와 조금도 다르지 않은 모습이 드러난다. —",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25g-001-003",
@@ -2295,7 +3705,22 @@
       "korean": "군사 활동을 전혀 경험하지 않은 사람은 전쟁에서 일어나는 일을 제대로 쓸 수 없다. 정치의 여러 사정과 상황을 겪어 보지 않은 사람도 정치를 제대로 쓸 수 없다. 책만 아는 사람들이 경험을 담지도 못하고 아무것도 생생하게 쓰지 못하면 저술은 독자에게 실제로 쓸모가 없어진다. 역사에서 우리에게 도움을 주는 요소를 빼면 나머지는 매력도 효용도 전혀 없다. 그런 사람들이 도시와 장소의 세부를 쓰려 할 때에도 직접 살핀 경험이 없으므로 똑같은 일이 생길 수밖에 없다. 중요한 것을 많이 빠뜨리고 가치 없는 것을 장황하게 말한다. 직접 보지 못한 티마이오스에게 특히 자주 생기는 일이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25g-004",
@@ -2319,7 +3744,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25h-001-003",
@@ -2345,7 +3785,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25h-004-005",
@@ -2365,7 +3820,22 @@
       "korean": "그들에게는 사건의 생생함이 없다. 그것은 저자가 몸소 겪어야만 생기기 때문이다. 사건을 직접 통과하지 않은 사람은 독자에게 참된 열망을 불러일으키지 못한다. 그래서 우리보다 앞선 역사가들은 글에 그런 생생함이 있어야 한다고 생각했다. 정치 문제를 말할 때에는 저자가 반드시 정치 활동을 해 보고 그 분야에서 일어나는 일을 경험했다고 덧붙였고, 군사 문제를 말할 때에는 군복무를 하며 위험을 겪었다고 밝혔다. 생활 문제를 말할 때에도 자식을 길러 보고 아내와 함께 살아 보았다고 했다. 삶의 다른 영역도 마찬가지였다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25h-006",
@@ -2384,7 +3854,22 @@
       "korean": "이런 자질은 사건을 몸소 통과하며 역사에서 그 부분을 자기 것으로 만든 저자에게서만 발견될 법하다. 모든 일의 당사자와 실행자가 되기는 어려울지 모르나, 가장 크고 보편적인 일만큼은 반드시 직접 겪어야 한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25i-001-004",
@@ -2406,7 +3891,22 @@
       "korean": "그 일이 불가능하지 않다는 증거로는 시인 호메로스만으로 충분하다. 그의 작품에서는 그런 생생함을 풍부하게 볼 수 있다. 그러므로 기록을 널리 조사하는 일은 역사의 세 부분 가운데 하나이되 가치에서도 세 번째 자리에 놓인다고 누구나 마땅히 인정할 것이다. 지금 한 말이 참이라는 사실은 티마이오스가 쓴 정책 연설·격려 연설·사절 연설에서 무엇보다 분명해진다. 모든 가능한 논거를 다 펼칠 수 있는 상황은 드물다. 대부분의 상황은 짧은 말과 가능한 논거 가운데 일부만을 허용한다. 같은 상황에서도 지금 사람과 옛사람이 쓸 논거가 다르고, 아이톨리아인·펠로폰네소스인·아테나이인에게 통하는 논거도 서로 다르다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25i-005-006",
@@ -2426,7 +3926,22 @@
       "korean": "그런데 티마이오스처럼 모든 주제에서 재치를 뽐내며 누구에게나 가능한 모든 논거를 무익하고 때에 맞지 않게 장황히 늘어놓는 것은 완전히 거짓되고 철없는 수사학 교실의 습관이다. 그런 태도 때문에 실제로 많은 사람이 실패하고 멸시받았다. 언제나 상황에 맞고 때에 알맞은 논거를 고르는 것이 반드시 필요하다. 상황에 따라 가능한 논거 가운데 몇 개를 어떤 종류로 써야 할지가 계속 달라지므로, 독자에게 해가 아니라 도움을 주려면 다른 종류의 열의와 훈련이 필요하다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25i-007-008",
@@ -2446,7 +3961,22 @@
       "korean": "모든 일에서 정확한 때를 규칙으로 가르치기는 어렵지만, 몸소 겪고 숙련하며 얻은 관찰로 어느 정도 짐작하는 일은 가능하다. 지금 문제에서는 특히 다음 방법으로 그 뜻을 파악할 수 있다. 역사가가 의논하는 이들의 처지와 충동과 마음가짐을 밝히고, 이어 실제로 한 말을 기록한 뒤, 발언자가 성공하거나 실패한 원인을 설명한다면 우리는 사건을 참되게 이해할 수 있다. 그리고 사례를 구별하면서도 비슷한 상황에 옮겨 적용하여, 눈앞의 과제에 언제나 알맞게 대응할 수 있다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25i-009",
@@ -2465,7 +3995,22 @@
       "korean": "그러나 원인을 밝히기는 어렵고 책 속에서 장광설을 지어내기는 쉽다. 때에 맞는 몇 마디를 골라 말하고 그 방법을 가르치는 일은 소수만 할 수 있지만, 누구나 접하는 상투적인 말을 쓸데없이 많이 늘어놓는 일은 흔하다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25k-001-003",
@@ -2486,7 +4031,22 @@
       "korean": "티마이오스의 무지와 고의적인 거짓말을 판단한 것처럼, 이 문제에 관한 판단도 굳히기 위해 그가 직접 썼다고 모두가 인정하는 연설 가운데 몇 구절을 이름과 함께 제시하겠다. — 옛 겔론 이후 시켈리아에서 권력을 잡은 이들 가운데 헤르모크라테스·티몰레온·에페이로스의 퓌로스는 누구보다 실무에 능한 인물이었다. 그런 사람에게 철없고 수사학 교실 같은 연설을 붙여서는 더더욱 안 된다. 그러나 티마이오스는 제21권에서 에우뤼메돈이 시켈리아에 와서 도시들을 쉬라쿠사이와의 전쟁으로 이끌던 때, 전쟁에 지친 겔라인이 카마리나인에게 사람을 보내 휴전을 청했다고 쓴다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25k-004-007",
@@ -2508,7 +4068,22 @@
       "korean": "카마리나인이 기꺼이 받아들이자 양쪽은 각자의 동맹시에 사절을 보내, 겔라에 모여 화해와 공동의 이익을 논의할 믿을 만한 사람들을 보내 달라고 요청했다. 대표들이 와서 회의를 시작하자 티마이오스는 헤르모크라테스가 다음과 같은 연설을 했다고 꾸민다. 헤르모크라테스는 먼저 휴전을 맺은 겔라인과 카마리나인을 칭찬하고, 둘째로 화해 논의의 계기를 만든 것을 칭찬한다. 셋째로는 전쟁과 평화의 차이를 분명히 아는 시민 지도자들이 논의하게 하고 대중에게 맡기지 않은 선견을 칭찬한다. 그러나 실무적인 논거 두세 가지를 말한 뒤에는 다시 그 대표들에게 정신을 차리고 전쟁과 평화가 얼마나 다른지 배우라고 한다. 바로 조금 전, 그런 사정을 잘 아는 회의체에서 논의하고 대중에게 맡기지 않은 점을 감사한다고 말해 놓고서다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-25k-008-011",
@@ -2535,7 +4110,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26-001-003",
@@ -2556,7 +4146,22 @@
       "korean": "— 하지 않을 말을 그가 했겠는가? 먼저 대표들에게, 잠든 사람을 새벽에 깨우는 것은 전쟁 때에는 나팔이고 평화 때에는 새라고 상기시켜야 한다고 생각한다. 다음에는 헤라클레스가 자기 뜻을 보여 주려고 올륌피아 경기를 세우고 휴전을 마련했으며, 그가 싸운 모든 사람에게는 필요와 명령에 따라 해를 입혔을 뿐 누구에게도 자진하여 악을 일으키지 않았다고 말한다. 이어 호메로스가 제우스를 등장시켜 아레스에게 불쾌해하며 이렇게 말한다고 한다. ‘올륌포스에 사는 신들 가운데 네가 내게 가장 밉다. 너는 언제나 다툼과 전쟁과 싸움을 좋아한다.’",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26-004-006",
@@ -2577,7 +4182,22 @@
       "korean": "마찬가지로 영웅들 가운데 가장 지혜로운 이도 ‘동족도 법도 화로도 없는 자는 끔찍한 내전을 사랑하는 자다’라고 말한다. 에우리피데스도 시인과 같은 뜻으로 이렇게 노래한다고 한다. ‘깊은 부를 지닌 평화여, 복된 신들 가운데 가장 아름다운 이여, 나는 그대를 갈망하는데 어찌 이리 늦는가. 그대의 아름다운 때와 춤이 어여쁜 노래와 화관을 사랑하는 잔치를 보기 전에 늙음이 나를 덮칠까 두렵다.’ 또 전쟁은 질병과, 평화는 건강과 아주 닮았다고 말한다. 평화는 병든 사람까지 회복시키지만 전쟁은 건강한 사람까지 죽인다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26-007-009",
@@ -2598,7 +4218,22 @@
       "korean": "평화 때에는 자연의 순서대로 젊은이가 노인을 묻지만 전쟁 때에는 반대다. 무엇보다 전쟁 중에는 성벽 안까지도 안전하지 않지만 평화 때에는 나라의 국경까지 안전하다. 그 밖에도 이런 말을 더 늘어놓는다. 수사학 학교와 책 속의 잡다한 지식을 막 배우기 시작한 애송이가 인물의 처지에 맞는 교훈적 연설을 지어내려 했다면 다른 어떤 말투와 논거를 썼을지 궁금하다. 티마이오스가 헤르모크라테스에게 붙인 바로 이런 말들을 썼을 듯하기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26a-001-002",
@@ -2623,7 +4258,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26a-003-004",
@@ -2648,7 +4298,22 @@
         }
       ],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26b-001-003",
@@ -2669,7 +4334,22 @@
       "korean": "겔론은 그리스인에게 보병 2만 명과 갑판을 갖춘 군선 2백 척을 보내 돕되, 육군이나 해군 가운데 한쪽의 지휘권을 자기에게 넘기라고 제안했다. 이때 코린토스에 모인 그리스 지도자들이 겔론의 사절에게 아주 실무적인 답을 주었다고 한다. 겔론에게 군대를 이끌고 원군으로 오라고 하되, 지휘권은 상황의 필요가 가장 뛰어난 사람에게 맡길 것이라고 답했다. 쉬라쿠사이의 도움에 매달리지 않고 자기 힘을 믿으며, 원하는 사람은 누구든 용맹을 겨루고 탁월함의 월계관을 다투자고 부른 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26b-004-005",
@@ -2689,7 +4369,22 @@
       "korean": "그런데도 티마이오스는 앞서 말한 일 하나하나에 엄청난 말을 늘어놓는다. 시켈리아를 그리스 전체보다 더 웅대하게, 그곳의 사건을 나머지 온 세계의 사건보다 더 빛나고 아름답게 만들며, 지혜로운 사람 가운데에는 시켈리아인을 가장 지혜롭게, 실무가 가운데에는 쉬라쿠사이인을 가장 지도자답고 신적인 사람으로 만들려고 온 힘을 쓴다. 수사학 학교와 산책로에서 기상천외한 논제를 다루며 테르시테스를 찬양하거나 페넬로페를 비난하는 애송이에게조차 더 과장할 여지를 남기지 않을 정도다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26c-001-002",
@@ -2709,7 +4404,22 @@
       "korean": "그 결과 지나친 역설 때문에 자기가 옹호하려는 인물과 사건을 남과 비교하는 데 그치지 않고 조롱거리로 만든다. 그는 거의, 아카데메이아에서 손에 잡히는 논리라면 무엇이든 구사하도록 훈련받은 사람들과 같은 잘못에 빠진다. 그들 가운데 일부는 명백히 알 수 있는 것과 알 수 없는 것을 두고 상대를 막다른 의문에 몰아넣으려고 온갖 역설과 그럴듯한 말을 풍부하게 내놓는다. 아테나이에 있는 사람이 에페소스에서 삶는 달걀 냄새를 맡을 수 있는지 의심하게 만들고, 아카데메이아에서 이 문제를 논하는 바로 그때 실제로 깨어 있는 것이 아니라 집에 누워 꿈속에서 말하고 있는 것은 아닌지 망설이게 할 정도다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26c-003-004",
@@ -2729,7 +4439,22 @@
       "korean": "지나친 역설 때문에 그들은 학파 전체를 비난받게 만들었고, 제대로 제기한 의문까지 사람들이 믿지 않게 했다. 자기들이 빗나간 것만으로 끝나지 않고 젊은이에게도 그런 열망을 심었다. 철학하는 사람에게 도움을 주는 윤리와 실무의 논의는 조금도 생각하지 않고, 쓸모없고 기괴한 궤변으로 허영을 부리며 삶을 허비하게 했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26d-001-003",
@@ -2750,7 +4475,22 @@
       "korean": "역사에서는 티마이오스와 그 추종자들에게 똑같은 일이 일어났다. 그는 역설을 좋아하고 자기 주장을 관철하려 다투는 사람이다. 말로 대중을 압도했고, 진실만 말하는 듯한 외양으로 사람들의 주의를 억지로 끌었으며, 일부를 자기 편으로 불러들여 증명까지 갖추어 설득하는 듯 보였다. 식민·도시 창건·혈연 관계에 관한 판단으로 특히 그런 평판을 만들었다. 세밀한 말과 남을 반박할 때의 독설로 엄청난 정확성의 외양을 만들어, 다른 역사가들은 모두 사건과 함께 잠들어 버렸고 온 세계를 되는대로 다룬 반면 자신만 세부를 조사하고 각 이야기를 정확히 가려낸 듯 보인다. 그 내용 가운데에는 옳은 말도 많지만 거짓도 많다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26d-004-005",
@@ -2770,7 +4510,22 @@
       "korean": "그의 초기 저술, 곧 앞서 말한 주제들을 다룬 책과 오래 함께 지낸 사람들은 그가 내건 엄청난 주장에 완전히 설득된다. 그런 뒤 누군가가 티마이오스가 남에게 가장 모질게 굴던 바로 그 잘못에 자기도 빠졌음을 보여 주면, 우리가 방금 로크로이 문제와 그 뒤 사례에서 그의 오류를 입증했듯이 하면, 그들은 시비를 걸고 다투며 생각을 바꾸지 않는다. 그의 책을 가장 열심히 파고든 사람들이 독서에서 얻어 가는 유익이라고는 거의 이것뿐이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-26d-006",
@@ -2789,7 +4544,22 @@
       "korean": "그의 민회 연설과 장황한 연설 전반을 좇는 사람들은 방금 말한 까닭으로 철없고 수사학 교실 냄새가 나며 진실과 완전히 멀어진다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-27a-001-004",
@@ -2811,7 +4581,22 @@
       "korean": "결국 실제 사건을 다루는 티마이오스의 역사는 온갖 잘못으로 이루어졌고, 우리는 그 대부분을 살펴보았다. 이제 그 잘못의 원인을 말하겠다. 많은 사람에게 그다지 그럴듯해 보이지 않을지 모르지만, 티마이오스를 비판하는 설명 가운데 가장 참된 것으로 드러날 원인이다. 그는 각 분야의 실무 능력과 폭넓은 조사의 습관을 갖추고 전반적으로 부지런히 역사 집필에 임한 듯 보인다. 그러나 어떤 문제에서는 이름난 역사가 가운데 그보다 경험 없고 게으른 사람도 없었던 것으로 드러난다. 다음을 보면 내 말이 분명해질 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-27-001-003",
@@ -2832,7 +4617,22 @@
       "korean": "우리가 모든 것을 알아보고 조사하는 데 쓰도록 자연이 준 도구는 둘, 곧 청각과 시각이다. 헤라클레이토스의 말처럼 ‘눈은 귀보다 더 정확한 증인’이므로 시각은 청각보다 훨씬 더 진실하다. 그런데 티마이오스는 조사하는 두 길 가운데 더 즐겁지만 못한 길을 택했다. 눈으로 보는 길에서는 완전히 물러나 귀로 듣는 길만 자기 것으로 삼았다. 듣는 길도 기록을 통하는 것과 사람을 심문하는 것으로 나뉘는데, 앞에서 밝혔듯이 그는 증언을 캐묻는 일도 게을리했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-27-004-006",
@@ -2853,7 +4653,22 @@
       "korean": "그가 왜 이런 선택을 했는지는 쉽게 알 수 있다. 책에서 조사하는 일에는 위험도 고생도 없다. 기록이 많은 도시나 도서관 가까운 곳을 구하기만 하면 된다. 그런 다음 누워서 찾는 것을 조사하고 앞선 저자들의 무지를 서로 비교하면 되며 아무 고생도 하지 않는다. 그러나 현장 조사는 큰 수고와 비용이 필요하다. 그만큼 역사에 크게 이바지하며, 실은 역사의 가장 중요한 부분이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-27-007-011",
@@ -2876,7 +4691,22 @@
       "korean": "역사를 쓰는 사람들의 말만 보아도 이것이 분명하다. 에포로스는 역사가가 모든 사건 현장에 있을 수 있다면 그 경험이 다른 무엇보다 훨씬 뛰어날 것이라고 말한다. 테오폼포스는 가장 많은 위험을 몸소 겪은 사람이 전쟁을 가장 잘 쓰고, 정치적 투쟁에 가장 많이 참여한 사람이 연설을 가장 능숙하게 쓴다고 한다. 의술과 항해술도 마찬가지다. 시인 호메로스는 이 점을 더욱 생생하게 말했다. 실무에 뛰어든 사람이 어떠해야 하는지를 오뒷세우스라는 인물로 보여 주며 대략 이렇게 노래한다. ‘무사여, 수없이 떠돌고 나아가 많은 사람의 도시를 보며 그 마음을 안 사내를 내게 들려주소서. 그는 바다에서 마음속으로 많은 고통을 겪고, 사람들의 전쟁과 괴로운 파도를 경험했다.’",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-28-001-006",
@@ -2900,7 +4730,22 @@
       "korean": "내가 보기에는 역사라는 과업도 그런 사람을 요구한다. 플라톤은 철학자가 왕이 되거나 왕이 철학을 해야 인간의 일이 제대로 풀릴 것이라고 말했다. 나도 행동하는 사람들이 지금처럼 곁일로서가 아니라 역사 쓰기를 가장 필요하고 훌륭한 임무 가운데 하나로 여기고 평생 흐트러짐 없이 힘쓰거나, 역사를 쓰려는 사람들이 사건 자체에서 얻는 숙련을 역사에 반드시 필요하다고 여길 때 비로소 역사 서술이 제대로 될 것이라고 말하겠다. 그전에는 역사가들의 무지가 끝나지 않을 것이다. 티마이오스는 이 어느 쪽도 조금도 생각하지 않았다. 타지의 한 장소에서 평생을 보내고, 전쟁과 정치의 실행 경험도 여행하며 직접 보는 체험도 일부러 거부하다시피 했다. 그런데 어떻게 역사가들의 우두머리라는 평판을 얻게 되었는지 모르겠다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-28-007-010",
@@ -2922,7 +4767,22 @@
       "korean": "티마이오스 자신이 그런 사람임을 인정했다는 사실은 쉽게 보일 수 있다. 그는 제6권 서문에서 논증 연설이 역사보다 더 뛰어난 천성과 노력과 준비를 요구한다고 생각하는 사람들이 있다고 말한다. 그 견해가 먼저 에포로스에게 제기되었지만 에포로스가 충분히 답하지 못했다며, 자기가 역사와 논증 연설을 나란히 비교하려 한다. 이것부터 가장 터무니없다. 먼저 앞선 저자의 말을 거짓으로 꾸몄기 때문이다. 에포로스는 저술 전체에서 표현·구성·논거의 착상 모두 뛰어났고, 특히 논지에서 잠시 벗어나 자기 판단을 격언처럼 말하거나 어떤 대목을 마무리하는 논평에서는 탁월했다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-28-011-012",
@@ -2942,7 +4802,22 @@
       "korean": "실제로 어느 대목에서는 역사 서술과 연설문 작성을 비교하여 대단히 유려하고 설득력 있게 말했다. 그런데 티마이오스는 에포로스를 따르는 사람으로 보이기 싫어서 그의 말을 거짓으로 꾸몄을 뿐 아니라 나머지 사람까지 함께 업신여겼다. 남이 제대로 다룬 문제를 길고 모호하며 모든 면에서 더 나쁘게 설명하면서, 살아 있는 누구도 이를 알아채지 못하리라고 생각한 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-28b-001-003",
@@ -2963,7 +4838,22 @@
       "korean": "그러면서 역사의 위상을 높이려 한 티마이오스는 먼저 역사와 논증 연설의 차이가 실제로 지어 놓은 건물과 무대 그림 속 장소와 배치의 차이만큼 크다고 한다. 둘째로 역사에 필요한 자료를 모으는 일 하나가 논증 연설을 만드는 전체 작업보다 더 어렵다고 말한다. 자기는 퀴르노스인의 기록을 모으고 리귀리아인·켈트인·이베리아인의 관습을 조사하느라 엄청난 비용과 고생을 치렀으며, 스스로도 미리 예상하지 못했고 다른 사람이 말해 주었어도 믿지 못했을 정도였다는 것이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-28b-004-006",
@@ -2984,7 +4874,22 @@
       "korean": "누군가는 이 저자에게 묻고 싶을 것이다. 도시에 앉아 기록을 모으고 리귀리아인과 켈트인의 관습을 조사하는 일과, 가능한 한 많은 민족과 장소를 직접 보려고 애쓰는 일 가운데 어느 쪽에 더 많은 비용과 고생이 드는가? 전투·공성전·해전을 현장에 있었던 사람에게 캐묻는 일과, 위험과 거기에서 일어나는 일을 실제 현장에서 겪어 보는 일 가운데 어느 쪽인가? 실제 건물과 무대에 그린 건물의 차이, 역사와 논증 연설의 차이도 크다. 그러나 온갖 저술에서 직접 실행하고 몸소 겪어 얻은 판단과, 전해 듣거나 남의 설명을 옮겨 쓴 것 사이의 차이는 그보다 훨씬 크다고 나는 생각한다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-28b-007-009",
@@ -3005,7 +4910,22 @@
       "korean": "티마이오스는 직접 경험에 완전히 무지했기 때문에, 역사가가 해야 할 일 가운데 가장 작고 쉬운 것, 곧 기록을 모으고 각각의 일을 아는 사람에게 묻는 것을 가장 크고 어려운 일로 여겼다. 하지만 이 부분에서도 경험 없는 사람은 크게 잘못 알아들을 수밖에 없다. 전투나 공성전이나 해전을 어떻게 제대로 캐묻겠는가? 앞서 말한 일을 이해하지 못하면서 설명하는 사람의 세부를 어떻게 알아듣겠는가? 사건을 설명할 때에는 묻는 사람도 말하는 사람 못지않게 기여한다. 사건에 따라붙는 정황을 일깨우는 질문이 증언자를 각 세부로 이끌기 때문이다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     },
     {
       "id": "polybius-12-28b-010",
@@ -3024,7 +4944,22 @@
       "korean": "경험 없는 사람은 현장에 있었던 이를 제대로 심문할 수도 없고, 함께 있었더라도 일어난 일을 알아보지 못한다. 몸은 그 자리에 있어도 어떤 의미에서는 없는 사람과 같다.",
       "notes": [],
       "translationStatus": "first-pass",
-      "parallelRefs": []
+      "parallelRefs": [],
+      "chronology": {
+        "label": "단일 연도 없음",
+        "yearStartBce": null,
+        "yearEndBce": null,
+        "certainty": "not-applicable",
+        "scope": "atemporal",
+        "basis": "editorial",
+        "sourceIds": [
+          "attalus-polybius",
+          "polybius-greek-context",
+          "polybius-shuckburgh"
+        ],
+        "note": "역사 서술법과 과거 사례를 논하는 부분이다. 논설 전체를 한 사건 연도에 고정하지 않는다.",
+        "resolution": "chapter"
+      }
     }
   ]
 }

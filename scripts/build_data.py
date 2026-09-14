@@ -12,6 +12,8 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
 
+from chronology_supplement import compile_supplement
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_MANIFEST = ROOT / "sources" / "manifest.json"
@@ -61,11 +63,11 @@ TIMELINE = [
     },
     {
         "id": "166-146",
-        "yearStartBce": 166,
-        "yearEndBce": 146,
-        "label": "기원전 166–146년",
+        "yearStartBce": 167,
+        "yearEndBce": 144,
+        "label": "기원전 167–144년",
         "primary": ["periochae:46-52", "polybius:30-39"],
-        "description": "리비우스 요약과 부분 보존된 폴리비오스",
+        "description": "리비우스 요약과 부분 보존된 폴리비오스 · 146년 이후 정리·후속 사건 포함",
     },
 ]
 
@@ -103,6 +105,12 @@ PREFERRED_CHILDREN = {
 }
 
 CHRONOLOGY = json.loads(CHRONOLOGY_FILE.read_text(encoding="utf-8"))
+CHRONOLOGY_SUPPLEMENT = json.loads(
+    (ROOT / "sources" / "chronology-supplement.json").read_text(encoding="utf-8")
+)
+CHRONOLOGY["sources"].update(CHRONOLOGY_SUPPLEMENT["sources"])
+CHRONOLOGY["rules"].extend(compile_supplement(CHRONOLOGY_SUPPLEMENT))
+CHRONOLOGY["method"] += " " + CHRONOLOGY_SUPPLEMENT["method"]
 ILLUSTRATIONS = (
     json.loads(ILLUSTRATIONS_FILE.read_text(encoding="utf-8"))
     if ILLUSTRATIONS_FILE.exists()
@@ -110,15 +118,21 @@ ILLUSTRATIONS = (
 )
 
 
-def chronology_location(value: str) -> tuple[int, int] | None:
+def chronology_location(value: str) -> tuple[int, str, int, str] | None:
     chapter, separator, section = value.partition(".")
-    if not separator or not section.isdigit():
+    # Preserve the TEI's anomalous citation label (13.10.d5) in the corpus;
+    # only normalize its sort position for the chapter-bound chronology.
+    if section == "d5":
+        section = "5d"
+    section_match = re.fullmatch(r"(\d+)([a-z]*)", section)
+    if not separator or not section_match:
         return None
     if chapter in {"per", "pr"}:
-        return 0, int(section)
-    if not chapter.isdigit():
+        return 0, "", int(section_match[1]), section_match[2]
+    chapter_match = re.fullmatch(r"(\d+)([a-z]*)", chapter)
+    if not chapter_match:
         return None
-    return int(chapter), int(section)
+    return int(chapter_match[1]), chapter_match[2], int(section_match[1]), section_match[2]
 
 
 def passage_chronology(
@@ -132,7 +146,7 @@ def passage_chronology(
     ranged_rules = [rule for rule in rules if "end" in rule]
     point_rules = sorted(
         (rule for rule in rules if "end" not in rule),
-        key=lambda rule: chronology_location(rule["start"]) or (-1, -1),
+        key=lambda rule: chronology_location(rule["start"]) or (-1, "", -1, ""),
     )
     hits = []
     for location in locations:
@@ -152,17 +166,20 @@ def passage_chronology(
         applicable = [
             rule
             for rule in point_rules
-            if (chronology_location(rule["start"]) or (10**9, 10**9)) <= current
+            if (chronology_location(rule["start"]) or (10**9, "", 10**9, "")) <= current
         ]
         if applicable:
             hits.append(applicable[-1])
-    if not hits:
+    if len(hits) != len(locations) or not hits:
         return None
 
-    year_start = max(rule["yearStartBce"] for rule in hits)
-    year_end = min(rule["yearEndBce"] for rule in hits)
+    dated_hits = [rule for rule in hits if rule["yearStartBce"] is not None]
+    year_start = max((rule["yearStartBce"] for rule in dated_hits), default=None)
+    year_end = min((rule["yearEndBce"] for rule in dated_hits), default=None)
     approximate = any(rule["certainty"] == "approximate" for rule in hits)
-    if year_start == year_end:
+    if year_start is None:
+        label = "연대 미상" if any(rule["scope"] == "undated" for rule in hits) else "단일 연도 없음"
+    elif year_start == year_end:
         label = f"기원전 {year_start}년"
     else:
         label = f"기원전 {year_start}–{year_end}년"
@@ -170,6 +187,9 @@ def passage_chronology(
         label += "경"
 
     scopes = list(dict.fromkeys(rule["scope"] for rule in hits))
+    notes = list(dict.fromkeys(rule["note"] for rule in hits if rule.get("note")))
+    if dated_hits and len(dated_hits) != len(hits):
+        notes.append("이 문단에는 날짜가 있는 서술과 단일 연도로 묶을 수 없는 설명이 함께 있다.")
     sources = list(
         dict.fromkeys(
             source_id
@@ -183,13 +203,17 @@ def passage_chronology(
         "yearStartBce": year_start,
         "yearEndBce": year_end,
         "certainty": (
-            "approximate"
+            ("unknown" if "undated" in scopes else "not-applicable")
+            if not dated_hits
+            else "approximate"
             if approximate
             else "exact" if year_start == year_end else "range"
         ),
         "scope": scopes[0] if len(scopes) == 1 else "mixed",
         "basis": "editorial",
         "sourceIds": sources,
+        **({"note": " ".join(notes)} if notes else {}),
+        **({"resolution": "chapter"} if any(rule.get("resolution") == "chapter" for rule in hits) else {}),
     }
 
 
@@ -271,6 +295,9 @@ def load_translations(source_id: str, book: int) -> dict[str, Any]:
 
 
 def period_label(source_id: str, book: int) -> str:
+    detailed = CHRONOLOGY_SUPPLEMENT.get("bookPeriods", {}).get(source_id, {}).get(str(book))
+    if detailed:
+        return detailed
     if source_id == "livy":
         if book <= 5:
             return "건국 전승–기원전 390년"
@@ -722,7 +749,7 @@ def validate_sources(source_manifest: dict[str, Any]) -> None:
 
 def validate_chronology() -> None:
     errors = []
-    valid_scopes = {"narrative", "background", "overview", "composition"}
+    valid_scopes = {"narrative", "background", "overview", "composition", "context", "atemporal", "undated"}
     grouped: dict[tuple[str, int], list[tuple[tuple[int, int], tuple[int, int]]]] = {}
     point_grouped: dict[tuple[str, int], list[tuple[int, int]]] = {}
     for rule in CHRONOLOGY["rules"]:
@@ -735,12 +762,18 @@ def validate_chronology() -> None:
             )
             errors.append(f"Bad chronology location: {key} {location}")
             continue
-        if rule["yearStartBce"] < rule["yearEndBce"]:
+        year_start, year_end = rule["yearStartBce"], rule["yearEndBce"]
+        if year_start is None or year_end is None:
+            if year_start is not None or year_end is not None or rule.get("scope") not in {"atemporal", "undated"}:
+                errors.append(f"Unclassified missing chronology year: {key} {rule['start']}")
+        elif not isinstance(year_start, int) or not isinstance(year_end, int) or year_end <= 0:
+            errors.append(f"Invalid BCE year: {key} {rule['start']}")
+        elif year_start < year_end:
             location = (
                 f"{rule['start']}–{rule['end']}" if "end" in rule else rule["start"]
             )
             errors.append(f"Reversed BCE range: {key} {location}")
-        if rule.get("certainty") not in {"exact", "range", "approximate"}:
+        if rule.get("certainty") not in {"exact", "range", "approximate", "unknown", "not-applicable"}:
             errors.append(f"Unknown chronology certainty: {key} {rule['start']}")
         source_ids = rule.get("sources", [rule.get("source")])
         if not source_ids or any(not source_id for source_id in source_ids):
@@ -804,8 +837,8 @@ def validate_corpus(corpus: dict[str, list[dict[str, Any]]]) -> dict[str, Any]:
                     errors.append(f"Bad translation status: {passage['id']}")
                 if bool(passage["korean"]) != (passage["translationStatus"] != "untranslated"):
                     errors.append(f"Translation text/status mismatch: {passage['id']}")
-                if source_id == "livy" and not passage.get("chronology"):
-                    errors.append(f"Missing Livy chronology: {passage['id']}")
+                if not passage.get("chronology"):
+                    errors.append(f"Missing chronology classification: {passage['id']}")
                 for note in passage["notes"]:
                     if not isinstance(note, dict) or not note.get("text"):
                         errors.append(f"Malformed note: {passage['id']}")
