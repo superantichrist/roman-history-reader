@@ -8,7 +8,8 @@
   "scripts": {
     "dev": "vinext dev",
     "build:data": "python scripts/build_data.py",
-    "build": "node scripts/build.mjs",
+    "build": "npm run build:epub && node scripts/build.mjs",
+    "build:epub": "python scripts/build_epub.py",
     "build:pages": "npm run build && python scripts/prepare_pages.py",
     "start": "wrangler dev --config dist/server/wrangler.json",
     "lint": "oxlint app lib/reader-navigation.ts lib/reader-clipboard.ts components/reader-library.tsx lib/bookmark-store.ts lib/use-bookmarks.ts && tsc --noEmit",

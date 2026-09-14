@@ -1,6 +1,6 @@
 'use client';
 
-import { Bookmark, BookMarked, Trash2, X } from 'lucide-react';
+import { Bookmark, BookMarked, Download, Trash2, X } from 'lucide-react';
 import { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Button } from '@/components/ui/button';
@@ -30,6 +30,7 @@ export function ReaderLibrary({ site, bookmarks, current, open, onOpenChange }: 
   open: boolean; onOpenChange: (open: boolean) => void;
 }) {
   const [filter, setFilter] = useState<ReaderSite | 'all'>('all');
+  const currentSite = READER_SITES.find((item) => item.id === site)!;
   const entries = bookmarks.entries.filter((entry) => filter === 'all' || entry.target.site === filter);
   return (
     <>
@@ -49,6 +50,13 @@ export function ReaderLibrary({ site, bookmarks, current, open, onOpenChange }: 
                   aria-current={item.id === site ? 'page' : undefined}>{item.title}</a>
               ))}
             </nav>
+            <div className="library-download">
+              <a href={'https://superantichrist.github.io' + currentSite.path + 'downloads/reader.epub'}
+                download={currentSite.id + '-korean.epub'} type="application/epub+zip">
+                <Download /><span>{currentSite.title} 한국어 EPUB 내려받기</span>
+              </a>
+              <p>원문 제외 · 각주와 출전 · 사이트 원문 대조 링크 포함</p>
+            </div>
             {current && <div className="bookmark-current">
               <div><span>현재 읽는 곳</span><strong>{current.title} · {current.reference}</strong></div>
               <BookmarkToggle draft={current} bookmarks={bookmarks} showLabel />

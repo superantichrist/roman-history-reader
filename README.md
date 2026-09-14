@@ -1,5 +1,7 @@
 # 로마사 원전 읽기 · ROMA FONTES
 
+[한국어 전용 EPUB 내려받기](https://superantichrist.github.io/roman-history-reader/downloads/reader.epub) · [EPUB 수록·검증 안내](EPUB.md)
+
 리비우스의 라틴어 본문, 소실권의 `Periochae`, 폴리비오스의 고대 그리스어 본문을 하나의 연대 지도에서 읽는 정적 웹 독서판입니다.
 
 - 리비우스 《로마사》 보존 본문: 1–10권, 21–45권

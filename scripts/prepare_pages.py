@@ -36,6 +36,8 @@ def main():
         CLIENT_ROOT / "data" / "books" / "periochae" / "11.json",
         CLIENT_ROOT / "data" / "books" / "polybius" / "01.json",
         CLIENT_ROOT / "og.png",
+        CLIENT_ROOT / "downloads" / "reader.epub",
+        CLIENT_ROOT / "downloads" / "epub-manifest.json",
     ]
     missing = [str(path) for path in required if not path.is_file()]
     if missing:

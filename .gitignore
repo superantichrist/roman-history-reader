@@ -41,3 +41,7 @@ next-env.d.ts
 __pycache__/
 *.py[cod]
 *.tsbuildinfo
+
+# Rebuilt and audited from public JSON on every Pages build
+/public/downloads/reader.epub
+/public/downloads/epub-manifest.json

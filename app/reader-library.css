@@ -18,6 +18,14 @@
   text-decoration: none; text-align: center; font-size: 0.875rem; overflow-wrap: anywhere;
 }
 .reader-site-links a[aria-current='page'] { border-color: var(--bronze); background: var(--accent); }
+.library-download { margin-top: 0.8rem; }
+.library-download a {
+  display: flex; align-items: center; gap: 0.45rem; min-height: 40px;
+  color: var(--foreground); font-size: 0.875rem; text-decoration: underline; text-underline-offset: 3px;
+}
+.library-download svg { width: 17px; height: 17px; flex: none; }
+.library-download p { margin: 0.1rem 0 0; color: var(--muted-foreground); font-size: 0.75rem; line-height: 1.5; }
+.library-download a:focus-visible { outline: 2px solid var(--bronze); outline-offset: 3px; }
 .bookmark-current { display: flex; align-items: center; justify-content: space-between; gap: 0.7rem; margin-top: 1rem; }
 .bookmark-current > div { display: grid; min-width: 0; gap: 0.3rem; }
 .bookmark-current span { color: var(--muted-foreground); font-size: 0.75rem; }
