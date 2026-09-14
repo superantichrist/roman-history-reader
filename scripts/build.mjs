@@ -1,3 +1,5 @@
+process.env.NEXT_PUBLIC_BASE_PATH ??= '/roman-history-reader';
+
 // Vinext's successful process.exit(0) can race native worker teardown on
 // Windows (UV_HANDLE_CLOSING). Let successful builds drain naturally there;
 // preserve nonzero exits so compilation and prerender errors still fail CI.

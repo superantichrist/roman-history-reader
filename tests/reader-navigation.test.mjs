@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
+import { bookmarkUrl, normalizeTarget } from '../lib/bookmark-store.ts';
 import {
   collectSearchResults, findReadingIndex, normalizeSearch, parseSavedPosition,
   readingUrl, resolveReadingTarget, swipeDirection,
@@ -13,6 +14,15 @@ const books = fs.readdirSync(root).flatMap((source) =>
   fs.readdirSync(path.join(root, source)).filter((name) => name.endsWith('.json'))
     .map((name) => JSON.parse(fs.readFileSync(path.join(root, source, name), 'utf8'))));
 const polybius = books.find((book) => book.sourceId === 'polybius' && book.book === 1);
+
+test('every published Roman paragraph supports a valid bookmark and exact return location', () => {
+  for (const book of books) for (const passage of book.passages) {
+    const target = {site: 'roman', source: book.sourceId, book: book.book, chapter: passage.chapter, section: passage.sectionStart};
+    assert.ok(normalizeTarget(target), passage.id);
+    const params = Object.fromEntries(new URL(bookmarkUrl(target)).searchParams);
+    assert.equal(resolveReadingTarget(book.passages, params).passage?.id, passage.id);
+  }
+});
 
 test('every published passage can be reopened from its source/book/chapter/section permalink', () => {
   let count = 0;

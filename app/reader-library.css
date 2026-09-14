@@ -1,0 +1,65 @@
+
+/* One library, shared by the four readers on the same public origin. */
+.library-trigger { flex: none; gap: 0.4rem; }
+.library-trigger svg { width: 16px; height: 16px; }
+.library-sheet {
+  display: grid !important; grid-template-rows: auto auto minmax(0, 1fr);
+  width: min(96vw, 640px) !important; max-width: none !important;
+  padding: 0 !important; gap: 0 !important; z-index: 110 !important;
+  color: var(--foreground); background: var(--background) !important;
+}
+.library-sheet [data-slot='sheet-header'] { padding: 1.5rem 3rem 1rem 1.25rem; }
+.library-sheet [data-slot='sheet-description'] { margin-top: 0.4rem; font-size: 0.875rem; line-height: 1.6; }
+.library-tools { padding: 0 1.25rem 1rem; border-bottom: 1px solid var(--border); }
+.reader-site-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.35rem; }
+.reader-site-links a {
+  display: grid; place-items: center; min-height: 42px; padding: 0.4rem 0.2rem;
+  border: 1px solid var(--border); border-radius: 5px; color: var(--foreground);
+  text-decoration: none; text-align: center; font-size: 0.875rem; overflow-wrap: anywhere;
+}
+.reader-site-links a[aria-current='page'] { border-color: var(--bronze); background: var(--accent); }
+.bookmark-current { display: flex; align-items: center; justify-content: space-between; gap: 0.7rem; margin-top: 1rem; }
+.bookmark-current > div { display: grid; min-width: 0; gap: 0.3rem; }
+.bookmark-current span { color: var(--muted-foreground); font-size: 0.75rem; }
+.bookmark-current strong { font-size: 0.875rem; overflow-wrap: anywhere; }
+.bookmark-current .bookmark-toggle { flex: none; border: 1px solid var(--border); }
+.bookmark-filters { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 1rem 0 0; padding: 0; border: 0; min-width: 0; }
+.bookmark-filters button {
+  padding: 0.4rem 0.55rem; min-height: 36px; border: 1px solid var(--border);
+  border-radius: 5px; background: transparent; color: var(--foreground); font-size: 0.875rem;
+}
+.bookmark-filters button[aria-pressed='true'] { background: var(--foreground); color: var(--background); }
+.bookmark-list { overflow-y: auto; min-height: 0; padding: 0 1.25rem 2rem; overscroll-behavior: contain; }
+.bookmark-count, .bookmark-empty, .bookmark-warning, .bookmark-storage-note { font-size: 0.875rem; line-height: 1.7; }
+.bookmark-count { margin: 1rem 0; color: var(--muted-foreground); }
+.bookmark-empty { margin: 1.5rem 0; }
+.bookmark-warning { padding: 0.75rem; border: 1px solid var(--destructive); color: var(--destructive); }
+.bookmark-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.5rem; border-top: 1px solid var(--border); }
+.bookmark-entry > a { min-width: 0; padding: 1rem 0; color: var(--foreground); text-decoration: none; }
+.bookmark-entry > a > span { display: block; color: var(--muted-foreground); font-size: 0.75rem; }
+.bookmark-entry strong { display: block; margin-top: 0.25rem; color: var(--bronze); font-size: 0.875rem; }
+.bookmark-entry p { margin: 0.55rem 0 0; font-size: 1rem; line-height: 1.75; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.bookmark-entry > button { margin-top: 0.9rem; min-width: 36px; min-height: 36px; }
+.bookmark-storage-note { margin-top: 1.5rem; color: var(--muted-foreground); font-size: 0.75rem; }
+.bookmark-feedback {
+  position: fixed; bottom: calc(80px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%);
+  z-index: 130; display: flex; align-items: center; gap: 0.6rem; width: max-content; max-width: calc(100vw - 24px);
+  padding: 0.7rem 0.85rem; border: 1px solid var(--border); border-radius: 7px;
+  color: var(--foreground); background: var(--background); box-shadow: 0 5px 24px #0002; font-size: 0.875rem;
+}
+.bookmark-feedback output { min-width: 0; }
+.bookmark-feedback button { flex: none; padding: 0.25rem; border: 0; background: transparent; color: var(--bronze); white-space: nowrap; }
+.bookmark-feedback svg { width: 18px; height: 18px; }
+.passage-meta .bookmark-toggle { opacity: 1; color: var(--bronze); min-width: 36px; min-height: 36px; }
+.passage-meta .bookmark-toggle svg { width: 17px; height: 17px; }
+.passage-tools { display: flex; align-items: center; gap: 0.35rem; }
+.passage-tools > button { flex: none; }
+@media (max-width: 760px) {
+  .library-trigger { width: 36px; min-height: 36px; padding-inline: 0 !important; }
+  .library-trigger > span { display: none; }
+  .library-sheet { width: 100vw !important; }
+  .library-sheet [data-slot='sheet-header'] { padding-inline: 1rem 3rem; }
+  .library-tools, .bookmark-list { padding-inline: 1rem; }
+  .bookmark-current { align-items: flex-start; flex-wrap: wrap; }
+}
+@media print { .bookmark-toggle, .library-trigger, .bookmark-feedback { display: none !important; } }

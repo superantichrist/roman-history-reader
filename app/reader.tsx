@@ -17,6 +17,9 @@ import {
   X,
 } from 'lucide-react';
 import Image from 'next/image';
+import { BookmarkToggle, ReaderLibrary } from '../components/reader-library';
+import { useBookmarks } from '../lib/use-bookmarks';
+import type { BookmarkDraft } from '../lib/bookmark-store';
 import { tryWriteClipboard } from '../lib/reader-clipboard';
 import {
   useCallback,
@@ -183,6 +186,14 @@ const SOURCE_LABELS: Record<SourceId, { short: string; label: string }> = {
   polybius: { short: 'POL', label: '폴리비오스' },
 };
 
+function passageBookmark(passage: Passage): BookmarkDraft {
+  const titles = { livy: '리비우스 · 로마사', periochae: '리비우스 · 페리오카이', polybius: '폴리비오스 · 역사' };
+  return {
+    target: { site: 'roman', source: passage.sourceId, book: passage.book, chapter: passage.chapter, section: passage.sectionStart },
+    title: titles[passage.sourceId], reference: passage.ref, excerpt: passage.korean || passage.original,
+  };
+}
+
 const STATUS_EXPLANATIONS: Record<BookData['sourceKind'], string> = {
   full: '해당 저작의 본문이 직접 전하는 서술입니다.',
   epitome:
@@ -299,6 +310,8 @@ export function RomanHistoryReader({
   const [viewMode, setViewMode] = useState<ViewMode>('parallel');
   const [loading, setLoading] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [libraryOpen, setLibraryOpen] = useState(false);
+  const bookmarks = useBookmarks();
   const [sourcesOpen, setSourcesOpen] = useState(false);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [copyFallback, setCopyFallback] = useState('');
@@ -519,7 +532,7 @@ export function RomanHistoryReader({
         if (!loading && !loadError) scrollToPassage(lastSavedPosition.current?.passageId);
         return;
       }
-      if (restoringPosition.current || loading || loadError || menuOpen || sourcesOpen || searchOpen || copyFallback) return;
+      if (restoringPosition.current || loading || loadError || menuOpen || sourcesOpen || searchOpen || libraryOpen || copyFallback) return;
       const top = Math.max(...['.site-header', '.source-strip', '.reader-toolbar'].map((selector) => document.querySelector(selector)?.getBoundingClientRect().bottom ?? 0));
       // Read just inside the restored passage, beyond its 10px scroll margin.
       // Fractional CSS pixels at browser zoom must not select the previous row.
@@ -546,7 +559,7 @@ export function RomanHistoryReader({
       window.removeEventListener('pagehide', updatePosition);
       observer.disconnect();
     };
-  }, [book, loading, loadError, menuOpen, sourcesOpen, searchOpen, copyFallback, saveReadingPosition, scrollToPassage]);
+  }, [book, loading, loadError, menuOpen, sourcesOpen, searchOpen, libraryOpen, copyFallback, saveReadingPosition, scrollToPassage]);
 
   const chooseFilter = (nextFilter: SourceFilter) => {
     setFilter(nextFilter);
@@ -732,6 +745,8 @@ export function RomanHistoryReader({
         </form>
 
         <div className="header-actions">
+          <ReaderLibrary site="roman" bookmarks={bookmarks} current={activeRow ? passageBookmark(activeRow) : undefined}
+            open={libraryOpen} onOpenChange={setLibraryOpen} />
           <button type="button" className="source-button" aria-label="판본" onClick={() => setSourcesOpen(true)}>
             <LibraryBig /> <span>판본</span>
           </button>
@@ -904,6 +919,8 @@ export function RomanHistoryReader({
                       )}
                     </div>
                     <span>읽기 단락 {passage.paragraph}</span>
+                    <div className="passage-tools">
+                    <BookmarkToggle draft={passageBookmark(passage)} bookmarks={bookmarks} />
                     <button
                       type="button"
                       onClick={() => void copyPassage(passage)}
@@ -912,6 +929,7 @@ export function RomanHistoryReader({
                       {copiedId === passage.id ? <Check /> : <Clipboard />}
                       {copiedId === passage.id ? '복사됨' : '원문 포함 복사'}
                     </button>
+                    </div>
                   </header>
 
                   <div className="passage-columns">

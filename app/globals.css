@@ -1,4 +1,5 @@
 @import 'tailwindcss';
+@import './reader-library.css';
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 
