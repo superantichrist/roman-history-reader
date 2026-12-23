@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE_MANIFEST = ROOT / "sources" / "manifest.json"
 CHRONOLOGY_FILE = ROOT / "sources" / "chronology.json"
 ILLUSTRATIONS_FILE = ROOT / "sources" / "illustrations.json"
-CHAPTER_TITLES_FILE = ROOT / "sources" / "chapter-titles.json"
+READING_GUIDES_FILE = ROOT / "sources" / "reading-guides.json"
 RAW = ROOT / "sources" / "raw"
 TRANSLATIONS = ROOT / "translations" / "ko"
 OUTPUT = ROOT / "public" / "data"
@@ -119,7 +119,7 @@ ILLUSTRATIONS = (
 )
 
 
-CHAPTER_TITLES = json.loads(CHAPTER_TITLES_FILE.read_text(encoding="utf-8"))["books"]
+READING_GUIDES = json.loads(READING_GUIDES_FILE.read_text(encoding="utf-8"))["passages"]
 
 
 def chronology_location(value: str) -> tuple[int, str, int, str] | None:
@@ -416,6 +416,9 @@ def make_passage(
     illustration = ILLUSTRATIONS.get(passage_id)
     if illustration is not None:
         passage["illustration"] = illustration
+    guide = READING_GUIDES.get(passage_id)
+    if guide is not None:
+        passage["guide"] = guide
     return passage
 
 
@@ -725,9 +728,6 @@ def build_book(
             if chapter not in seen:
                 seen.add(chapter)
                 chapters.append(chapter)
-    titles = CHAPTER_TITLES.get(f"{source_id}:{book}")
-    if titles is not None and (list(titles) != chapters or not all(titles.values())):
-        raise ValueError(f"Chapter titles must cover every chapter in order: {source_id} {book}")
     return {
         **meta,
         "sourceId": source_id,
@@ -740,7 +740,6 @@ def build_book(
         "passageCount": len(passages),
         "translationCount": sum(bool(passage["korean"]) for passage in passages),
         "chapters": chapters,
-        **({"chapterTitles": titles} if titles else {}),
         "passages": passages,
     }
 
@@ -869,6 +868,9 @@ def validate_corpus(corpus: dict[str, list[dict[str, Any]]]) -> dict[str, Any]:
                             ROOT / "public" / source_path.lstrip("/")
                         ).is_file():
                             errors.append(f"Missing illustration file: {passage['id']}")
+    unknown_guides = sorted(set(READING_GUIDES) - ids)
+    if unknown_guides:
+        errors.append("Unknown reading guide IDs: " + ", ".join(unknown_guides))
     unknown_illustrations = sorted(set(ILLUSTRATIONS) - ids)
     if unknown_illustrations:
         errors.append(
@@ -909,12 +911,6 @@ def build_artifacts() -> tuple[dict[Path, Any], dict[str, Any]]:
         "polybius": parse_polybius(),
     }
     stats = validate_corpus(corpus)
-
-    unknown_titles = set(CHAPTER_TITLES) - {
-        f"{source_id}:{book['book']}" for source_id, books in corpus.items() for book in books
-    }
-    if unknown_titles:
-        raise ValueError(f"Chapter titles for unknown books: {sorted(unknown_titles)}")
 
     artifacts: dict[Path, Any] = {}
 

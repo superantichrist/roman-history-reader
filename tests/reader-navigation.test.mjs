@@ -150,9 +150,18 @@ test('inline notes never change the translation and every anchored note gets one
   assert.equal(two.filter((part) => part.noteIndex !== undefined).length, 2);
 });
 
-test('Polybius book 2 has an editorial title for each chapter', () => {
-  const second = books.find((book) => book.sourceId === 'polybius' && book.book === 2);
-  assert.deepEqual(Object.keys(second.chapterTitles), second.chapters);
+test('chapters carry no spoiler titles, and reading guides only name people in their own passage', () => {
+  const guided = [];
+  for (const book of books) {
+    assert.equal(book.chapterTitles, undefined);
+    for (const passage of book.passages) if (passage.guide) {
+      guided.push(passage.id);
+      for (const block of passage.guide.blocks) if (block.kind === 'chain') {
+        for (const item of block.items) if (item.name) assert.ok(passage.korean.includes(item.name), `${passage.id}: ${item.name}`);
+      }
+    }
+  }
+  assert.deepEqual(guided, ['polybius-02-2-001-004', 'polybius-02-2-005-011']);
 });
 
 test('damaged reading settings fall back to the defaults', () => {

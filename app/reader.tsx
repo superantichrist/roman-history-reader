@@ -81,6 +81,13 @@ type PassageChronology = {
   resolution?: 'chapter';
 };
 
+type GuideBlock =
+  | { kind: 'chain'; title: string; items: Array<
+      | { name: string; detail: string; side?: string; tone?: 'support' | 'attack' }
+      | { arrow: 'right' | 'left'; tone: 'support' | 'attack' | 'neutral'; label: string }> }
+  | { kind: 'steps'; title: string; steps: string[] }
+  | { kind: 'debate'; title: string; sides: Array<{ name: string; text: string }>; result: string; remark?: string };
+
 type Passage = {
   id: string;
   sourceId: SourceId;
@@ -103,6 +110,7 @@ type Passage = {
   parallelRefs: string[];
   chronology?: PassageChronology | null;
   illustration?: PassageIllustration;
+  guide?: { blocks: GuideBlock[]; supplement?: string };
 };
 
 type Volume = {
@@ -141,7 +149,6 @@ type BookData = Omit<Volume, 'path'> & {
   language: string;
   languageLabel: string;
   chapters: string[];
-  chapterTitles?: Record<string, string>;
   passages: Passage[];
 };
 
@@ -374,6 +381,41 @@ function KoreanText({ passage, firstNote }: { passage: Passage; firstNote: numbe
   );
 }
 
+/** Editorial help kept visibly apart from the author's words. */
+function ReadingGuide({ guide }: { guide: NonNullable<Passage['guide']> }) {
+  return (
+    <details className="reading-guide" open>
+      <summary>풀이 <small>번역문이 아닌 편집자의 정리입니다</small></summary>
+      {guide.blocks.map((block) => (
+        <section key={block.title}>
+          <h3>{block.title}</h3>
+          {block.kind === 'chain' && (
+            <div className="guide-chain">
+              {block.items.map((item) => 'name' in item ? (
+                <div className="guide-person" key={item.name} data-tone={item.tone}>
+                  {item.side && <em>{item.side}</em>}
+                  <strong>{item.name}</strong>
+                  <span>{item.detail}</span>
+                </div>
+              ) : (
+                <div className="guide-arrow" key={item.label} data-direction={item.arrow} data-tone={item.tone}><span>{item.label}</span><i aria-hidden="true" /></div>
+              ))}
+            </div>
+          )}
+          {block.kind === 'steps' && <ol>{block.steps.map((step) => <li key={step}>{step}</li>)}</ol>}
+          {block.kind === 'debate' && (
+            <div className="guide-debate">
+              {block.sides.map((side) => <div key={side.name}><strong>{side.name}</strong><p>{side.text}</p></div>)}
+              <p><strong>결론</strong> {block.result}{block.remark && <small>{block.remark}</small>}</p>
+            </div>
+          )}
+        </section>
+      ))}
+      {guide.supplement && <p className="guide-supplement"><strong>본문에 없는 보충</strong> {guide.supplement}</p>}
+    </details>
+  );
+}
+
 function ChapterList({ book, active, onSelect }: { book: BookData; active: string; onSelect: (chapter: string) => void }) {
   const listRef = useRef<HTMLElement>(null);
   useEffect(() => {
@@ -392,11 +434,10 @@ function ChapterList({ book, active, onSelect }: { book: BookData; active: strin
     return () => window.cancelAnimationFrame(frame);
   }, [active, book]);
   return (
-    <nav className="chapter-list" ref={listRef} aria-label={`제${book.book}권의 장`} data-titled={Boolean(book.chapterTitles)}>
+    <nav className="chapter-list" ref={listRef} aria-label={`제${book.book}권의 장`}>
       {book.chapters.map((chapter) => (
-        <button type="button" key={chapter} aria-current={chapter === active ? 'location' : undefined} aria-label={`${chapterName(chapter)} ${book.chapterTitles?.[chapter] ?? ''}`.trim()} onClick={() => onSelect(chapter)}>
-          <span>{book.chapterTitles ? chapter : chapterName(chapter)}</span>
-          {book.chapterTitles && <strong>{book.chapterTitles[chapter]}</strong>}
+        <button type="button" key={chapter} aria-current={chapter === active ? 'location' : undefined} onClick={() => onSelect(chapter)}>
+          {chapterName(chapter)}
         </button>
       ))}
     </nav>
@@ -866,10 +907,6 @@ export function RomanHistoryReader({
     setMenuOpen(true);
   };
 
-  const editorialTitles = book.chapterTitles && (
-    <p className="method-note">장 제목은 원문에 없습니다. 찾아 읽기 쉽도록 편집자가 붙였습니다.</p>
-  );
-
   const searchForm = (scope: SourceFilter, focus = false) => (
     <form className="header-search" aria-label="전체 본문 검색" onSubmit={(event) => { event.preventDefault(); void runSearch(scope); }}>
       <Search aria-hidden="true" />
@@ -954,7 +991,6 @@ export function RomanHistoryReader({
             <h2>{currentCollection.workTitleKo} 제{book.book}권</h2>
           </div>
           <ChapterList book={book} active={activeChapter} onSelect={goToChapter} />
-          {editorialTitles}
           <button type="button" className="timeline-link" onClick={() => openContents('timeline')}><History /> 연대로 사료 찾기</button>
         </aside>
 
@@ -991,7 +1027,7 @@ export function RomanHistoryReader({
                   <select aria-label="장 선택" value={activeChapter || book.chapters[0]} disabled={loading} onChange={(event) => goToChapter(event.target.value)}>
                     {book.chapters.map((chapter) => (
                       <option key={chapter} value={chapter}>
-                        {chapterName(chapter)}{book.chapterTitles ? ` · ${book.chapterTitles[chapter]}` : ''}
+                        {chapterName(chapter)}
                       </option>
                     ))}
                   </select>
@@ -1048,7 +1084,7 @@ export function RomanHistoryReader({
 
           <aside className={`preservation-note ${book.sourceKind}`}>
             <FileWarning aria-hidden="true" />
-            <p><strong>{book.preservationLabel}</strong>{STATUS_EXPLANATIONS[book.sourceKind]}{book.sourceId === 'periochae' && ' 절 번호는 이 독서판에서 라틴어 문장을 나눈 번호입니다.'}{book.chapterTitles && ' 장 제목은 원문에 없으며 편집자가 붙였습니다.'}</p>
+            <p><strong>{book.preservationLabel}</strong>{STATUS_EXPLANATIONS[book.sourceKind]}{book.sourceId === 'periochae' && ' 절 번호는 이 독서판에서 라틴어 문장을 나눈 번호입니다.'}</p>
           </aside>
 
           {book.passages.length === 0 ? (
@@ -1077,7 +1113,7 @@ export function RomanHistoryReader({
                 >
                   {(startsChapter || dated) && (
                     <header className="passage-head">
-                      {startsChapter && <h2>{chapterName(passage.chapter)}{book.chapterTitles && <small>{book.chapterTitles[passage.chapter]}</small>}</h2>}
+                      {startsChapter && <h2>{chapterName(passage.chapter)}</h2>}
                       {dated && <button type="button" className="chronology-badge" data-scope={passage.chronology!.scope} aria-expanded={infoOpen} onClick={toggleInfo}>{chronologyName(passage.chronology!)}</button>}
                     </header>
                   )}
@@ -1119,6 +1155,7 @@ export function RomanHistoryReader({
                       )}
                     </div>
                   </div>
+                  {passage.guide && <ReadingGuide guide={passage.guide} />}
                   {passage.illustration && (
                     <figure className="passage-illustration">
                       <Image
@@ -1173,7 +1210,7 @@ export function RomanHistoryReader({
                 <button type="button" key={id} data-active={contentsTab === id} aria-pressed={contentsTab === id} onClick={() => setContentsTab(id)}>{label}</button>
               ))}
             </fieldset>
-            {contentsTab === 'chapters' && <>{editorialTitles}<ChapterList book={book} active={activeChapter} onSelect={goToChapter} /></>}
+            {contentsTab === 'chapters' && <ChapterList book={book} active={activeChapter} onSelect={goToChapter} />}
             {contentsTab === 'timeline' && <>
               {timeline}
               <p className="method-note">소실된 리비우스는 요약과 병행 사료로 읽되, 어느 텍스트도 리비우스의 복원문으로 꾸미지 않습니다.</p>
