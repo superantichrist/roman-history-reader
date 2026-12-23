@@ -5,6 +5,7 @@
 import {
   ArrowLeft,
   ArrowRight,
+  BookMarked,
   BookOpen,
   Check,
   ChevronLeft,
@@ -1317,6 +1318,7 @@ export function RomanHistoryReader({
         <button type="button" disabled={!previousVolume || loading} onClick={() => previousVolume && void loadBook(book.sourceId, previousVolume.book)}><ArrowLeft /> 이전</button>
         <button type="button" onClick={() => openContents('chapters')}><BookOpen /> 목차</button>
         <button type="button" onClick={() => setSearchOpen(true)}><Search /> 검색</button>
+        <button type="button" aria-haspopup="dialog" onClick={() => setLibraryOpen(true)}><BookMarked /> 서재</button>
         <button type="button" disabled={!nextVolume || loading} onClick={() => nextVolume && void loadBook(book.sourceId, nextVolume.book)}>다음 <ArrowRight /></button>
       </div>
     </div>
