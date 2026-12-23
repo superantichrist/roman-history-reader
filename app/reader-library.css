@@ -24,11 +24,11 @@
   color: var(--foreground); font-size: 0.875rem; text-decoration: underline; text-underline-offset: 3px;
 }
 .library-download svg { width: 17px; height: 17px; flex: none; }
-.library-download p { margin: 0.1rem 0 0; color: var(--muted-foreground); font-size: 0.75rem; line-height: 1.5; }
+.library-download p { margin: 0.1rem 0 0; color: var(--muted-foreground); font-size: 0.8125rem; line-height: 1.5; }
 .library-download a:focus-visible { outline: 2px solid var(--bronze); outline-offset: 3px; }
 .bookmark-current { display: flex; align-items: center; justify-content: space-between; gap: 0.7rem; margin-top: 1rem; }
 .bookmark-current > div { display: grid; min-width: 0; gap: 0.3rem; }
-.bookmark-current span { color: var(--muted-foreground); font-size: 0.75rem; }
+.bookmark-current span { color: var(--muted-foreground); font-size: 0.8125rem; }
 .bookmark-current strong { font-size: 0.875rem; overflow-wrap: anywhere; }
 .bookmark-current .bookmark-toggle { flex: none; border: 1px solid var(--border); }
 .bookmark-filters { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 1rem 0 0; padding: 0; border: 0; min-width: 0; }
@@ -41,14 +41,14 @@
 .bookmark-count, .bookmark-empty, .bookmark-warning, .bookmark-storage-note { font-size: 0.875rem; line-height: 1.7; }
 .bookmark-count { margin: 1rem 0; color: var(--muted-foreground); }
 .bookmark-empty { margin: 1.5rem 0; }
-.bookmark-warning { padding: 0.75rem; border: 1px solid var(--destructive); color: var(--destructive); }
+.bookmark-warning { padding: 0.8125rem; border: 1px solid var(--destructive); color: var(--destructive); }
 .bookmark-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.5rem; border-top: 1px solid var(--border); }
 .bookmark-entry > a { min-width: 0; padding: 1rem 0; color: var(--foreground); text-decoration: none; }
-.bookmark-entry > a > span { display: block; color: var(--muted-foreground); font-size: 0.75rem; }
+.bookmark-entry > a > span { display: block; color: var(--muted-foreground); font-size: 0.8125rem; }
 .bookmark-entry strong { display: block; margin-top: 0.25rem; color: var(--bronze); font-size: 0.875rem; }
 .bookmark-entry p { margin: 0.55rem 0 0; font-size: 1rem; line-height: 1.75; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .bookmark-entry > button { margin-top: 0.9rem; min-width: 36px; min-height: 36px; }
-.bookmark-storage-note { margin-top: 1.5rem; color: var(--muted-foreground); font-size: 0.75rem; }
+.bookmark-storage-note { margin-top: 1.5rem; color: var(--muted-foreground); font-size: 0.8125rem; }
 .bookmark-feedback {
   position: fixed; bottom: calc(80px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%);
   z-index: 130; display: flex; align-items: center; gap: 0.6rem; width: max-content; max-width: calc(100vw - 24px);
@@ -58,8 +58,6 @@
 .bookmark-feedback output { min-width: 0; }
 .bookmark-feedback button { flex: none; padding: 0.25rem; border: 0; background: transparent; color: var(--bronze); white-space: nowrap; }
 .bookmark-feedback svg { width: 18px; height: 18px; }
-.passage-meta .bookmark-toggle { opacity: 1; color: var(--bronze); min-width: 36px; min-height: 36px; }
-.passage-meta .bookmark-toggle svg { width: 17px; height: 17px; }
 .passage-tools { display: flex; align-items: center; gap: 0.35rem; }
 .passage-tools > button { flex: none; }
 @media (max-width: 760px) {

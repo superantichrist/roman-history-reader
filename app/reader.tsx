@@ -11,19 +11,29 @@ import {
   ChevronRight,
   Clipboard,
   FileWarning,
+  History,
   LibraryBig,
   Menu,
+  Minus,
+  Plus,
   Search,
+  Settings2,
   X,
 } from 'lucide-react';
 import Image from 'next/image';
 import { BookmarkToggle, ReaderLibrary } from '../components/reader-library';
+import { Popover, PopoverContent, PopoverTitle, PopoverTrigger } from '../components/ui/popover';
 import { useBookmarks } from '../lib/use-bookmarks';
 import type { BookmarkDraft } from '../lib/bookmark-store';
 import { tryWriteClipboard } from '../lib/reader-clipboard';
+import { splitAtNotes } from '../lib/reader-notes';
+import { highlightExcerpt, findMatches, matchesSearch, normalizeSearch, searchTerms } from '../lib/reader-search';
+import { applySettings, DEFAULT_SETTINGS, parseSettings, SETTINGS_KEY, TEXT_SCALES, type ReaderSettings } from '../lib/reader-settings';
 import {
+  Fragment,
   useCallback,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
@@ -34,7 +44,6 @@ import {
   collectSearchResults,
   findReadingIndex,
   isSourceId,
-  normalizeSearch,
   parseSavedPosition,
   readingUrl,
   resolveReadingTarget,
@@ -46,10 +55,12 @@ import {
 
 type SourceFilter = 'all' | SourceId;
 type ViewMode = 'parallel' | 'original' | 'korean';
+type ContentsTab = 'chapters' | 'volumes' | 'timeline';
 
 type TranslationNote = {
   label?: string;
   text: string;
+  anchor?: string;
 };
 
 type PassageIllustration = {
@@ -130,6 +141,7 @@ type BookData = Omit<Volume, 'path'> & {
   language: string;
   languageLabel: string;
   chapters: string[];
+  chapterTitles?: Record<string, string>;
   passages: Passage[];
 };
 
@@ -143,7 +155,7 @@ type SearchRow = Pick<
   | 'sectionEnd'
   | 'original'
   | 'korean'
->;
+> & { normalized?: string };
 
 type TimelineItem = {
   id: string;
@@ -194,6 +206,26 @@ function passageBookmark(passage: Passage): BookmarkDraft {
     target: { site: 'roman', source: passage.sourceId, book: passage.book, chapter: passage.chapter, section: passage.sectionStart },
     title: titles[passage.sourceId], reference: passage.ref, excerpt: passage.korean || passage.original,
   };
+}
+
+const SOURCE_FILTERS: SourceFilter[] = ['all', 'livy', 'periochae', 'polybius'];
+const VIEW_MODES: Array<[ViewMode, string]> = [['parallel', '나란히'], ['original', '원문'], ['korean', '직역']];
+
+function filterLabel(id: SourceFilter) {
+  return id === 'all' ? '전체' : SOURCE_LABELS[id].label;
+}
+
+function chapterName(chapter: string) {
+  return chapter === 'pr' ? '서문' : chapter === 'per' ? '요약' : `제${chapter}장`;
+}
+
+function sectionName(passage: Passage) {
+  if (passage.chapterEnd) return `${passage.chapter}.${passage.sectionStart}–${passage.chapterEnd}.${passage.sectionEnd}`;
+  return passage.sectionStart === passage.sectionEnd ? passage.sectionStart : `${passage.sectionStart}–${passage.sectionEnd}`;
+}
+
+function chronologyName(chronology: PassageChronology) {
+  return chronology.scope === 'narrative' ? chronology.label : `${CHRONOLOGY_SCOPE[chronology.scope]} · ${chronology.label}`;
 }
 
 const STATUS_EXPLANATIONS: Record<BookData['sourceKind'], string> = {
@@ -275,6 +307,7 @@ function ReaderDialog({ label, className, onClose, children }: {
     const previousOverflow = document.body.style.overflow;
     const previousScrollY = window.scrollY;
     dialog.showModal();
+    dialog.querySelector<HTMLElement>('[data-autofocus]')?.focus();
     document.body.style.overflow = 'hidden';
     return () => {
       dialog.close();
@@ -302,6 +335,89 @@ function ReaderDialog({ label, className, onClose, children }: {
   );
 }
 
+function NoteMarker({ number, note }: { number: number; note: TranslationNote }) {
+  return (
+    <Popover>
+      <PopoverTrigger className="note-marker" aria-label={`각주 ${number}: ${note.label ?? '설명'}`}>{number}</PopoverTrigger>
+      <PopoverContent className="note-popover" sideOffset={8}>
+        {note.label && <PopoverTitle className="note-title">{note.label}</PopoverTitle>}
+        <p>{note.text}</p>
+      </PopoverContent>
+    </Popover>
+  );
+}
+
+/** Notes with an anchor open beside their word; the others follow the passage. */
+function KoreanText({ passage, firstNote }: { passage: Passage; firstNote: number }) {
+  const parts = splitAtNotes(passage.korean, passage.notes);
+  const anchored = new Set(parts.map((part) => part.noteIndex));
+  return (
+    <>
+      <p>
+        {parts.map((part) => part.noteIndex === undefined ? part.text : (
+          <Fragment key={part.start}>
+            {part.text}
+            <span className="note-word"><span>{part.word}</span><NoteMarker number={firstNote + part.noteIndex} note={passage.notes[part.noteIndex]} />{part.particle}</span>
+          </Fragment>
+        ))}
+      </p>
+      {passage.notes.length > 0 && (
+        <ol className="translation-notes" aria-label="번역 각주" data-all-anchored={passage.notes.every((_, index) => anchored.has(index))}>
+          {passage.notes.map((note, index) => (
+            <li key={`${passage.id}-note-${index}`} data-anchored={anchored.has(index)}>
+              <span>{firstNote + index}. {note.label}</span>{note.text}
+            </li>
+          ))}
+        </ol>
+      )}
+    </>
+  );
+}
+
+function ChapterList({ book, active, onSelect }: { book: BookData; active: string; onSelect: (chapter: string) => void }) {
+  const listRef = useRef<HTMLElement>(null);
+  useEffect(() => {
+    // Follow the reader inside the list or its drawer; never move the page.
+    const frame = window.requestAnimationFrame(() => {
+      const list = listRef.current;
+      const scroller = list?.closest('dialog') ?? list;
+      const current = list?.querySelector<HTMLElement>('[aria-current]');
+      if (!scroller || !current) return;
+      const outer = scroller.getBoundingClientRect();
+      const inner = current.getBoundingClientRect();
+      if (inner.top < outer.top + 40 || inner.bottom > outer.bottom - 40) {
+        scroller.scrollTop += inner.top - outer.top - outer.height / 3;
+      }
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [active, book]);
+  return (
+    <nav className="chapter-list" ref={listRef} aria-label={`제${book.book}권의 장`} data-titled={Boolean(book.chapterTitles)}>
+      {book.chapters.map((chapter) => (
+        <button type="button" key={chapter} aria-current={chapter === active ? 'location' : undefined} aria-label={`${chapterName(chapter)} ${book.chapterTitles?.[chapter] ?? ''}`.trim()} onClick={() => onSelect(chapter)}>
+          <span>{book.chapterTitles ? chapter : chapterName(chapter)}</span>
+          {book.chapterTitles && <strong>{book.chapterTitles[chapter]}</strong>}
+        </button>
+      ))}
+    </nav>
+  );
+}
+
+function Choices<T extends string>({ label, value, options, onChange, disabled }: {
+  label: string; value: T; options: Array<[T, string]>; onChange: (value: T) => void; disabled?: boolean;
+}) {
+  return (
+    <fieldset className="setting-row">
+      <legend>{label}</legend>
+      <div className="view-switch">
+        {options.map(([id, name]) => (
+          <button type="button" key={id} data-active={value === id} aria-pressed={value === id} disabled={disabled} onClick={() => onChange(id)}>{name}</button>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
+
 export function RomanHistoryReader({
   initialBook,
   manifest,
@@ -320,6 +436,9 @@ export function RomanHistoryReader({
   const [viewMode, setViewMode] = useState<ViewMode>('parallel');
   const [loading, setLoading] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [contentsTab, setContentsTab] = useState<ContentsTab>('chapters');
+  const [settings, setSettings] = useState<ReaderSettings>(DEFAULT_SETTINGS);
+  const [openPassage, setOpenPassage] = useState<string | null>(null);
   const [libraryOpen, setLibraryOpen] = useState(false);
   const bookmarks = useBookmarks();
   const [sourcesOpen, setSourcesOpen] = useState(false);
@@ -331,6 +450,7 @@ export function RomanHistoryReader({
   const [loadError, setLoadError] = useState<ReadingPosition | null>(null);
   const [searchQuery, setSearchQuery] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
+  const [searchScope, setSearchScope] = useState<SourceFilter>('all');
   const [searching, setSearching] = useState(false);
   const [searchError, setSearchError] = useState('');
   const [searchTotal, setSearchTotal] = useState(0);
@@ -385,6 +505,17 @@ export function RomanHistoryReader({
     100,
     (activePassage / Math.max(1, book.passageCount)) * 100,
   );
+  // Numbers run through the whole book, so a note is easy to refer to.
+  const firstNotes = useMemo(() => {
+    let next = 1;
+    return book.passages.map((passage) => {
+      const first = next;
+      next += passage.notes.length;
+      return first;
+    });
+  }, [book]);
+  const resultTerms = useMemo(() => searchTerms(submittedQuery), [submittedQuery]);
+  const otherSpellings = resultTerms.flatMap((spellings) => spellings.slice(1));
   const activeRow = book.passages[Math.max(0, activePassage - 1)];
 
   const findVolume = useCallback(
@@ -477,6 +608,9 @@ export function RomanHistoryReader({
     if (['parallel', 'original', 'korean'].includes(savedMode)) {
       setViewMode(savedMode);
     }
+    const savedSettings = parseSettings(readPreference(SETTINGS_KEY));
+    setSettings(savedSettings);
+    applySettings(savedSettings);
     const previousRestoration = window.history.scrollRestoration;
     window.history.scrollRestoration = 'manual';
     const restore = (useSaved: boolean) => {
@@ -508,8 +642,16 @@ export function RomanHistoryReader({
   }, [cancelPendingWork, findVolume, initialBook, loadBook]);
 
   useEffect(() => {
+    if (settings.theme !== 'system') return;
+    const query = window.matchMedia('(prefers-color-scheme: dark)');
+    const update = () => applySettings(settings);
+    query.addEventListener('change', update);
+    return () => query.removeEventListener('change', update);
+  }, [settings]);
+
+  useEffect(() => {
     const shell = document.querySelector<HTMLElement>('.reader-shell')!;
-    const sizes = [['.site-header', '--header-height'], ['.source-strip', '--source-height'], ['.reader-toolbar', '--toolbar-height']] as const;
+    const sizes = [['.site-header', '--header-height'], ['.reader-toolbar', '--toolbar-height']] as const;
     const measure = () => sizes.forEach(([selector, property]) => {
       const element = document.querySelector(selector);
       if (element) shell.style.setProperty(property, `${element.getBoundingClientRect().height}px`);
@@ -520,12 +662,17 @@ export function RomanHistoryReader({
     return () => observer.disconnect();
   }, []);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!scrollTarget) return;
-    let frame = window.requestAnimationFrame(() => {
+    const moveToTarget = () => {
       const target = scrollTarget.id ? document.getElementById(`passage-${scrollTarget.id}`) : null;
       if (target) target.scrollIntoView({ block: 'start', behavior: 'instant' });
       else window.scrollTo({ top: 0, behavior: 'instant' });
+    };
+    // Move before painting, then once more after popovers and fonts settle.
+    moveToTarget();
+    let frame = window.requestAnimationFrame(() => {
+      moveToTarget();
       frame = window.requestAnimationFrame(() => { restoringPosition.current = false; });
     });
     return () => window.cancelAnimationFrame(frame);
@@ -543,7 +690,7 @@ export function RomanHistoryReader({
         return;
       }
       if (restoringPosition.current || loading || loadError || menuOpen || sourcesOpen || searchOpen || libraryOpen || copyFallback) return;
-      const top = Math.max(...['.site-header', '.source-strip', '.reader-toolbar'].map((selector) => document.querySelector(selector)?.getBoundingClientRect().bottom ?? 0));
+      const top = Math.max(...['.site-header', '.reader-toolbar'].map((selector) => document.querySelector(selector)?.getBoundingClientRect().bottom ?? 0));
       // Read just inside the restored passage, beyond its 10px scroll margin.
       // Fractional CSS pixels at browser zoom must not select the previous row.
       const readingLine = Math.min(window.innerHeight - 32, top + 14);
@@ -586,6 +733,14 @@ export function RomanHistoryReader({
     writePreference('roma-fontes-view', nextMode);
   };
 
+  const changeSettings = (change: Partial<ReaderSettings>) => {
+    const next = { ...settings, ...change };
+    if (next.size !== settings.size || next.font !== settings.font) scrollToPassage(activeRow?.id);
+    setSettings(next);
+    applySettings(next);
+    writePreference(SETTINGS_KEY, JSON.stringify(next));
+  };
+
   const copyPassage = async (passage: Passage) => {
     const url = new URL(window.location.href);
     url.searchParams.set('source', passage.sourceId);
@@ -612,10 +767,11 @@ export function RomanHistoryReader({
     }
   };
 
-  const runSearch = async () => {
+  const runSearch = async (scope: SourceFilter) => {
     const request = ++searchRequest.current;
     const query = normalizeSearch(searchQuery);
     setSubmittedQuery(searchQuery.trim());
+    setSearchScope(scope);
     setSearchOpen(true);
     setSearchResults([]);
     setSearchTotal(0);
@@ -628,7 +784,8 @@ export function RomanHistoryReader({
     setSearchError('');
     try {
       const ids: SourceId[] =
-        filter === 'all' ? ['livy', 'periochae', 'polybius'] : [filter];
+        scope === 'all' ? ['livy', 'periochae', 'polybius'] : [scope];
+      const terms = searchTerms(searchQuery);
       const rows = await Promise.all(
         ids.map(async (sourceId) => {
           let index = searchCache.current.get(sourceId);
@@ -642,11 +799,13 @@ export function RomanHistoryReader({
             index = (await response.json()) as SearchRow[];
             searchCache.current.set(sourceId, index);
           }
-          return index
-            .filter((row) =>
-              normalizeSearch(`${row.original} ${row.korean} ${row.ref}`).includes(query),
-            )
-            .map((row) => ({ ...row, sourceId }));
+          const found = index.filter((row) => {
+            row.normalized ??= normalizeSearch(`${row.original} ${row.korean} ${row.ref}`);
+            return matchesSearch(row.normalized, terms);
+          });
+          // Passages with the words exactly as typed come first.
+          const exact = found.filter((row) => row.normalized!.includes(query));
+          return [...exact, ...found.filter((row) => !row.normalized!.includes(query))].map((row) => ({ ...row, sourceId }));
         }),
       );
       if (request !== searchRequest.current) return;
@@ -664,6 +823,7 @@ export function RomanHistoryReader({
   const goToChapter = (chapter: string) => {
     const { passage, section } = resolveReadingTarget(book.passages, { chapter });
     if (!passage) return;
+    setMenuOpen(false);
     setActivePassage(passage.paragraph);
     setActiveChapter(chapter);
     saveReadingPosition({ sourceId: book.sourceId, book: book.book, passageId: passage.id, chapter, section }, 'push');
@@ -682,7 +842,7 @@ export function RomanHistoryReader({
 
   const onTouchStart = (event: TouchEvent<HTMLElement>) => {
     const target = event.target as HTMLElement;
-    if (loading || event.touches.length !== 1 || target.closest('button, a, input, select, textarea, .mobile-timeline, .reader-toolbar') || window.getSelection()?.toString()) {
+    if (loading || event.touches.length !== 1 || target.closest('button, a, input, select, textarea, .reader-toolbar, [data-slot="popover-content"]') || window.getSelection()?.toString()) {
       touchStart.current = null;
       return;
     }
@@ -700,10 +860,29 @@ export function RomanHistoryReader({
     if (target) void loadBook(book.sourceId, target.book);
   };
 
-  const openContents = () => {
+  const openContents = (tab: ContentsTab) => {
+    setContentsTab(tab);
     setTocFilter(filter);
     setMenuOpen(true);
   };
+
+  const editorialTitles = book.chapterTitles && (
+    <p className="method-note">장 제목은 원문에 없습니다. 찾아 읽기 쉽도록 편집자가 붙였습니다.</p>
+  );
+
+  const searchForm = (scope: SourceFilter, focus = false) => (
+    <form className="header-search" aria-label="전체 본문 검색" onSubmit={(event) => { event.preventDefault(); void runSearch(scope); }}>
+      <Search aria-hidden="true" />
+      <input
+        value={searchQuery}
+        onChange={(event) => setSearchQuery(event.target.value)}
+        placeholder="라틴어·그리스어·한국어 검색"
+        aria-label="전체 본문 검색"
+        data-autofocus={focus || undefined}
+      />
+      <button type="submit">검색</button>
+    </form>
+  );
 
   const timeline = (
     <nav className="timeline-list" aria-label="연대별 사료 지도">
@@ -743,16 +922,7 @@ export function RomanHistoryReader({
           </span>
         </a>
 
-        <form className="header-search" aria-label="전체 본문 검색" onSubmit={(event) => { event.preventDefault(); void runSearch(); }}>
-          <Search aria-hidden="true" />
-          <input
-            value={searchQuery}
-            onChange={(event) => setSearchQuery(event.target.value)}
-            placeholder="라틴어·그리스어·한국어 검색"
-            aria-label="전체 본문 검색"
-          />
-          <button type="submit">검색</button>
-        </form>
+        {searchForm(filter)}
 
         <div className="header-actions">
           <ReaderLibrary site="roman" bookmarks={bookmarks} current={activeRow ? passageBookmark(activeRow) : undefined}
@@ -760,28 +930,16 @@ export function RomanHistoryReader({
           <button type="button" className="source-button" aria-label="판본" onClick={() => setSourcesOpen(true)}>
             <LibraryBig /> <span>판본</span>
           </button>
-          <button type="button" className="menu-button" aria-label="목차" onClick={openContents}>
+          <button type="button" className="menu-button" aria-label="목차" onClick={() => openContents('volumes')}>
             <Menu /> <span>목차</span>
           </button>
         </div>
       </header>
 
       <nav className="source-strip" aria-label="저작 선택">
-        {(
-          [
-            ['all', '전체'],
-            ['livy', '리비우스'],
-            ['periochae', '페리오카이'],
-            ['polybius', '폴리비오스'],
-          ] as Array<[SourceFilter, string]>
-        ).map(([id, label]) => (
-          <button
-            type="button"
-            key={id}
-            data-active={filter === id}
-            onClick={() => chooseFilter(id)}
-          >
-            {label}
+        {SOURCE_FILTERS.map((id) => (
+          <button type="button" key={id} data-active={filter === id} aria-pressed={filter === id} onClick={() => chooseFilter(id)}>
+            {filterLabel(id)}
           </button>
         ))}
         <span className="corpus-count">
@@ -790,15 +948,14 @@ export function RomanHistoryReader({
       </nav>
 
       <div className="reader-layout">
-        <aside className="desktop-timeline">
+        <aside className="desktop-chapters">
           <div className="aside-heading">
-            <span>ANNALES</span>
-            <h2>연대와 사료</h2>
+            <span>CAPITVLA</span>
+            <h2>{currentCollection.workTitleKo} 제{book.book}권</h2>
           </div>
-          {timeline}
-          <p className="method-note">
-            소실된 리비우스는 요약과 병행 사료로 읽되, 어느 텍스트도 리비우스의 복원문으로 꾸미지 않습니다.
-          </p>
+          <ChapterList book={book} active={activeChapter} onSelect={goToChapter} />
+          {editorialTitles}
+          <button type="button" className="timeline-link" onClick={() => openContents('timeline')}><History /> 연대로 사료 찾기</button>
         </aside>
 
         <main
@@ -809,8 +966,6 @@ export function RomanHistoryReader({
           onTouchEnd={onTouchEnd}
           onTouchCancel={() => { touchStart.current = null; }}
         >
-          <div className="mobile-timeline">{timeline}</div>
-
           <section className="reader-toolbar" aria-label="읽기 설정">
             <div className="location-selects">
               <label className="volume-select">
@@ -825,7 +980,7 @@ export function RomanHistoryReader({
                 >
                   {visibleVolumes.map((volume) => (
                     <option key={volumeKey(volume.sourceId, volume.book)} value={volumeKey(volume.sourceId, volume.book)}>
-                      {SOURCE_LABELS[volume.sourceId].label} · 제{volume.book}권 · {volume.preservationLabel}
+                      {SOURCE_LABELS[volume.sourceId].label} 제{volume.book}권 · {volume.preservationLabel}
                     </option>
                   ))}
                 </select>
@@ -836,7 +991,7 @@ export function RomanHistoryReader({
                   <select aria-label="장 선택" value={activeChapter || book.chapters[0]} disabled={loading} onChange={(event) => goToChapter(event.target.value)}>
                     {book.chapters.map((chapter) => (
                       <option key={chapter} value={chapter}>
-                        {chapter === 'pr' ? '서문' : chapter === 'per' ? '요약' : `제${chapter}장`}
+                        {chapterName(chapter)}{book.chapterTitles ? ` · ${book.chapterTitles[chapter]}` : ''}
                       </option>
                     ))}
                   </select>
@@ -844,26 +999,32 @@ export function RomanHistoryReader({
               )}
             </div>
 
-            <div className="view-switch" aria-label="표시 방식">
-              {(
-                [
-                  ['parallel', '나란히'],
-                  ['original', '원문'],
-                  ['korean', '직역'],
-                ] as Array<[ViewMode, string]>
-              ).map(([mode, label]) => (
-                <button
-                  type="button"
-                  key={mode}
-                  data-active={viewMode === mode}
-                  aria-pressed={viewMode === mode}
-                  disabled={loading}
-                  onClick={() => changeView(mode)}
-                >
+            <fieldset className="view-switch toolbar-views" aria-label="표시 방식">
+              {VIEW_MODES.map(([mode, label]) => (
+                <button type="button" key={mode} data-active={viewMode === mode} aria-pressed={viewMode === mode} disabled={loading} onClick={() => changeView(mode)}>
                   {label}
                 </button>
               ))}
-            </div>
+            </fieldset>
+            <Popover>
+              <PopoverTrigger className="settings-button" aria-label="읽기 설정"><Settings2 /><span>읽기 설정</span></PopoverTrigger>
+              <PopoverContent className="settings-popover" align="end" sideOffset={10}>
+                <PopoverTitle className="note-title">읽기 설정</PopoverTitle>
+                <div className="mobile-views">
+                  <Choices label="표시 방식" value={viewMode} options={VIEW_MODES} onChange={changeView} disabled={loading} />
+                </div>
+                <fieldset className="setting-row">
+                  <legend>글자 크기</legend>
+                  <div className="size-control">
+                    <button type="button" aria-label="글자 작게" disabled={settings.size === 0} onClick={() => changeSettings({ size: settings.size - 1 })}><Minus /></button>
+                    <output>{Math.round(TEXT_SCALES[settings.size] * 100)}%</output>
+                    <button type="button" aria-label="글자 크게" disabled={settings.size === TEXT_SCALES.length - 1} onClick={() => changeSettings({ size: settings.size + 1 })}><Plus /></button>
+                  </div>
+                </fieldset>
+                <Choices label="한국어 글꼴" value={settings.font} options={[['sans', '고딕'], ['serif', '명조']]} onChange={(font) => changeSettings({ font })} />
+                <Choices label="화면 밝기" value={settings.theme} options={[['light', '밝게'], ['dark', '어둡게'], ['system', '기기 따름']]} onChange={(theme) => changeSettings({ theme })} />
+              </PopoverContent>
+            </Popover>
           </section>
 
           {loading && <output className="reader-notice">본문을 불러오는 중…</output>}
@@ -887,7 +1048,7 @@ export function RomanHistoryReader({
 
           <aside className={`preservation-note ${book.sourceKind}`}>
             <FileWarning aria-hidden="true" />
-            <p><strong>{book.preservationLabel}</strong>{STATUS_EXPLANATIONS[book.sourceKind]}{book.sourceId === 'periochae' && ' 절 번호는 이 독서판에서 라틴어 문장을 나눈 번호입니다.'}</p>
+            <p><strong>{book.preservationLabel}</strong>{STATUS_EXPLANATIONS[book.sourceKind]}{book.sourceId === 'periochae' && ' 절 번호는 이 독서판에서 라틴어 문장을 나눈 번호입니다.'}{book.chapterTitles && ' 장 제목은 원문에 없으며 편집자가 붙였습니다.'}</p>
           </aside>
 
           {book.passages.length === 0 ? (
@@ -898,7 +1059,13 @@ export function RomanHistoryReader({
             </section>
           ) : (
             <div className="passage-list" data-view={viewMode}>
-              {book.passages.map((passage) => (
+              {book.passages.map((passage, index) => {
+                const previous = book.passages[index - 1];
+                const startsChapter = !(previous?.chapterRefs ?? [previous?.chapter]).includes(passage.chapter);
+                const dated = passage.chronology && passage.chronology.label !== previous?.chronology?.label;
+                const infoOpen = openPassage === passage.id;
+                const toggleInfo = () => setOpenPassage(infoOpen ? null : passage.id);
+                return (
                 <article
                   className="passage"
                   id={`passage-${passage.id}`}
@@ -906,44 +1073,36 @@ export function RomanHistoryReader({
                   data-passage
                   data-passage-id={passage.id}
                   data-paragraph={passage.paragraph}
+                  data-starts-chapter={startsChapter}
                 >
-                  <header className="passage-meta">
-                    <div className="passage-source">
-                      <a
-                        href={`?source=${passage.sourceId}&book=${passage.book}&chapter=${encodeURIComponent(passage.chapter)}&section=${encodeURIComponent(passage.sectionStart)}`}
-                        aria-label={`${passage.ref} 영구 링크`}
-                      >
-                        {passage.ref}
-                      </a>
-                      {passage.chronology && (
-                        <details className="chronology-details">
-                          <summary
-                            className="chronology-badge"
-                            data-scope={passage.chronology.scope}
-                            title="연대의 성격과 근거 설명 열기"
-                            aria-label={`편집 연대 ${passage.chronology.label}, ${CHRONOLOGY_SCOPE[passage.chronology.scope]}, 근거 설명`}
-                          >
-                          {passage.chronology.scope === 'narrative'
-                            ? passage.chronology.label
-                            : `${CHRONOLOGY_SCOPE[passage.chronology.scope]} · ${passage.chronology.label}`}
-                          </summary>
-                          <p className="chronology-explanation">{chronologyTitle(passage.chronology)}</p>
-                        </details>
-                      )}
-                    </div>
-                    <span>읽기 단락 {passage.paragraph}</span>
+                  {(startsChapter || dated) && (
+                    <header className="passage-head">
+                      {startsChapter && <h2>{chapterName(passage.chapter)}{book.chapterTitles && <small>{book.chapterTitles[passage.chapter]}</small>}</h2>}
+                      {dated && <button type="button" className="chronology-badge" data-scope={passage.chronology!.scope} aria-expanded={infoOpen} onClick={toggleInfo}>{chronologyName(passage.chronology!)}</button>}
+                    </header>
+                  )}
+                  <div className="passage-margin">
+                    <button type="button" className="section-number" aria-expanded={infoOpen} aria-label={`${passage.ref} 출전·연대·북마크·복사`} title="출전, 연대, 북마크, 복사" onClick={toggleInfo}>{sectionName(passage)}</button>
                     <div className="passage-tools">
-                    <BookmarkToggle draft={passageBookmark(passage)} bookmarks={bookmarks} />
-                    <button
-                      type="button"
-                      onClick={() => void copyPassage(passage)}
-                      aria-label={`${passage.ref} 원문과 직역 복사`}
-                    >
-                      {copiedId === passage.id ? <Check /> : <Clipboard />}
-                      {copiedId === passage.id ? '복사됨' : '원문 포함 복사'}
-                    </button>
+                      <BookmarkToggle draft={passageBookmark(passage)} bookmarks={bookmarks} />
+                      <button type="button" className="copy-button" onClick={() => void copyPassage(passage)} title="원문 포함 복사" aria-label={`${passage.ref} 원문과 직역 복사`}>
+                        {copiedId === passage.id ? <Check /> : <Clipboard />}
+                      </button>
                     </div>
-                  </header>
+                  </div>
+                  {infoOpen && (
+                    <section className="passage-info" aria-label={`${passage.ref} 정보`}>
+                      <div>
+                        <a href={`?source=${passage.sourceId}&book=${passage.book}&chapter=${encodeURIComponent(passage.chapter)}&section=${encodeURIComponent(passage.sectionStart)}`} aria-label={`${passage.ref} 영구 링크`}>{passage.ref}</a>
+                        <span>읽기 단락 {passage.paragraph}</span>
+                        <BookmarkToggle draft={passageBookmark(passage)} bookmarks={bookmarks} />
+                        <button type="button" onClick={() => void copyPassage(passage)}>
+                          {copiedId === passage.id ? <Check /> : <Clipboard />}{copiedId === passage.id ? '복사됨' : '원문 포함 복사'}
+                        </button>
+                      </div>
+                      {passage.chronology && <p><strong>{chronologyName(passage.chronology)}</strong> {chronologyTitle(passage.chronology)}</p>}
+                    </section>
+                  )}
 
                   <div className="passage-columns">
                     <div className="original-column" lang={book.language}>
@@ -952,22 +1111,11 @@ export function RomanHistoryReader({
                     </div>
                     <div className="korean-column" lang="ko">
                       <span className="column-label">한국어 직역</span>
-                      {passage.korean ? (
-                        <p>{passage.korean}</p>
-                      ) : (
+                      {passage.korean ? <KoreanText passage={passage} firstNote={firstNotes[index]} /> : (
                         <p className="translation-pending">
                           직역 준비 중
                           <small>원문은 먼저 전권 공개했으며, 한국어는 직접 옮겨 순차적으로 덧붙입니다.</small>
                         </p>
-                      )}
-                      {passage.notes.length > 0 && (
-                        <ol className="translation-notes" aria-label="번역 각주">
-                          {passage.notes.map((note, index) => (
-                            <li key={`${passage.id}-note-${index}`}>
-                              <span>{note.label ?? index + 1}</span>{note.text}
-                            </li>
-                          ))}
-                        </ol>
                       )}
                     </div>
                   </div>
@@ -989,7 +1137,8 @@ export function RomanHistoryReader({
                     </figure>
                   )}
                 </article>
-              ))}
+                );
+              })}
             </div>
           )}
 
@@ -1019,10 +1168,21 @@ export function RomanHistoryReader({
       {menuOpen && (
           <ReaderDialog className="drawer toc-drawer" label="전체 목차" onClose={() => setMenuOpen(false)}>
             <header><div><span>INDEX LIBRORUM</span><h2>전체 목차</h2></div><button type="button" onClick={() => setMenuOpen(false)} aria-label="닫기"><X /></button></header>
+            <fieldset className="view-switch contents-tabs" aria-label="목차 종류">
+              {([['chapters', `제${book.book}권의 장`], ['volumes', '모든 권'], ['timeline', '연대']] as Array<[ContentsTab, string]>).map(([id, label]) => (
+                <button type="button" key={id} data-active={contentsTab === id} aria-pressed={contentsTab === id} onClick={() => setContentsTab(id)}>{label}</button>
+              ))}
+            </fieldset>
+            {contentsTab === 'chapters' && <>{editorialTitles}<ChapterList book={book} active={activeChapter} onSelect={goToChapter} /></>}
+            {contentsTab === 'timeline' && <>
+              {timeline}
+              <p className="method-note">소실된 리비우스는 요약과 병행 사료로 읽되, 어느 텍스트도 리비우스의 복원문으로 꾸미지 않습니다.</p>
+            </>}
+            {contentsTab === 'volumes' && <>
             <div className="drawer-filters">
-              {(['all', 'livy', 'periochae', 'polybius'] as SourceFilter[]).map((id) => (
+              {SOURCE_FILTERS.map((id) => (
                 <button type="button" key={id} data-active={tocFilter === id} aria-pressed={tocFilter === id} onClick={() => setTocFilter(id)}>
-                  {id === 'all' ? '전체' : SOURCE_LABELS[id].label}
+                  {filterLabel(id)}
                 </button>
               ))}
             </div>
@@ -1041,6 +1201,7 @@ export function RomanHistoryReader({
                 </button>
               ))}
             </div>
+            </>}
           </ReaderDialog>
       )}
 
@@ -1077,19 +1238,32 @@ export function RomanHistoryReader({
       {searchOpen && (
           <ReaderDialog className="search-dialog" label="검색 결과" onClose={() => setSearchOpen(false)}>
             <header>
-              <div><span>QUAERE</span><h2>“{submittedQuery}” 검색</h2></div>
+              <div><span>QUAERE</span><h2>{submittedQuery ? `“${submittedQuery}” 검색` : '검색'}</h2></div>
               <button type="button" onClick={() => setSearchOpen(false)} aria-label="닫기"><X /></button>
             </header>
-            <output className="search-summary">{searching ? '색인을 불러오는 중…' : searchError || `${searchTotal.toLocaleString()}개 결과${searchTotal > searchResults.length ? ` 중 ${searchResults.length}개 표시 · 저작을 선택하면 범위를 좁힐 수 있습니다.` : ''}`}</output>
+            {searchForm(searchScope, !submittedQuery)}
+            <div className="drawer-filters">
+              {SOURCE_FILTERS.map((id) => (
+                <button type="button" key={id} data-active={searchScope === id} aria-pressed={searchScope === id} onClick={() => { if (submittedQuery) void runSearch(id); else setSearchScope(id); }}>{filterLabel(id)}</button>
+              ))}
+            </div>
+            <output className="search-summary">{searching ? '색인을 불러오는 중…' : searchError || !submittedQuery ? searchError || '여러 낱말을 띄어 쓰면 모두 들어 있는 단락을 찾습니다.' : `${searchTotal.toLocaleString()}개 결과${searchTotal > searchResults.length ? ` 중 ${searchResults.length}개 표시 · 저작을 선택하면 범위를 좁힐 수 있습니다.` : ''}${otherSpellings.length ? ` · 다른 표기(${otherSpellings.join(', ')})도 함께 찾았습니다.` : ''}`}</output>
             <div className="search-results">
-              {!searching && searchResults.map((result) => (
+              {!searching && searchResults.map((result) => {
+                const useOriginal = !result.korean || (!findMatches(result.korean, resultTerms).length && findMatches(result.original, resultTerms).length > 0);
+                return (
                 <button type="button" key={`${result.sourceId}-${result.id}`} onClick={() => moveFromSearch(result)}>
                   <span>{SOURCE_LABELS[result.sourceId].label} · {result.ref}</span>
-                  <p>{result.korean || result.original}</p>
+                  <p lang={useOriginal ? collections.get(result.sourceId)!.language : 'ko'}>
+                    {highlightExcerpt(useOriginal ? result.original : result.korean, resultTerms).map((part) => part.match
+                      ? <mark key={part.start}>{part.text}</mark>
+                      : <Fragment key={part.start}>{part.text}</Fragment>)}
+                  </p>
                   <ArrowRight />
                 </button>
-              ))}
-              {!searching && !searchError && searchResults.length === 0 && <p className="empty-search">검색 결과가 없습니다.</p>}
+                );
+              })}
+              {!searching && !searchError && submittedQuery && searchResults.length === 0 && <p className="empty-search">검색 결과가 없습니다.</p>}
             </div>
           </ReaderDialog>
       )}
@@ -1102,7 +1276,8 @@ export function RomanHistoryReader({
 
       <div className="mobile-book-nav" aria-label="모바일 앞뒤 권">
         <button type="button" disabled={!previousVolume || loading} onClick={() => previousVolume && void loadBook(book.sourceId, previousVolume.book)}><ArrowLeft /> 이전</button>
-        <button type="button" onClick={openContents}><BookOpen /> 목차</button>
+        <button type="button" onClick={() => openContents('chapters')}><BookOpen /> 목차</button>
+        <button type="button" onClick={() => setSearchOpen(true)}><Search /> 검색</button>
         <button type="button" disabled={!nextVolume || loading} onClick={() => nextVolume && void loadBook(book.sourceId, nextVolume.book)}>다음 <ArrowRight /></button>
       </div>
     </div>

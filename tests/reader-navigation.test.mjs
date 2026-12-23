@@ -5,9 +5,12 @@ import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import { bookmarkUrl, normalizeTarget } from '../lib/bookmark-store.ts';
 import {
-  collectSearchResults, findReadingIndex, normalizeSearch, parseSavedPosition,
+  collectSearchResults, findReadingIndex, parseSavedPosition,
   readingUrl, resolveReadingTarget, swipeDirection,
 } from '../lib/reader-navigation.ts';
+import { findMatches, highlightExcerpt, matchesSearch, normalizeSearch, searchTerms } from '../lib/reader-search.ts';
+import { splitAtNotes } from '../lib/reader-notes.ts';
+import { DEFAULT_SETTINGS, parseSettings } from '../lib/reader-settings.ts';
 
 const root = fileURLToPath(new URL('../public/data/books/', import.meta.url));
 const books = fs.readdirSync(root).flatMap((source) =>
@@ -108,4 +111,51 @@ test('reading URLs preserve the project path and drop obsolete anchors or empty 
   assert.equal(url.pathname, '/roman-history-reader/');
   assert.equal(url.searchParams.has('chapter'), false);
   assert.equal(url.hash, '');
+});
+
+test('every search word must match, in any order and in common Korean spellings', () => {
+  const text = normalizeSearch('가이사타이의 왕들과 인수브레스족, 폴리비오스와 시켈리아');
+  assert.ok(matchesSearch(text, searchTerms('인수브레스 가이사타이')));
+  assert.ok(matchesSearch(text, searchTerms('폴리비우스')));
+  assert.ok(matchesSearch(text, searchTerms('시칠리아 폴리비우스')));
+  assert.ok(!matchesSearch(text, searchTerms('인수브레스 한니발')));
+  assert.ok(!matchesSearch(text, searchTerms('  ')));
+});
+
+test('highlights keep the original letters, including polytonic Greek and combining marks', () => {
+  const greek = 'πρὸς τοὺς Ῥωμαίους ὑπὸ τῶν';
+  const [[start, end]] = findMatches(greek, searchTerms('ρωμαιουσ'));
+  assert.equal(greek.slice(start, end), 'Ῥωμαίους');
+  const decomposed = greek.normalize('NFD');
+  const [range] = findMatches(decomposed, searchTerms('υπο'));
+  assert.equal(decomposed.slice(...range), 'ὑπὸ'.normalize('NFD'));
+  const long = `${'가나다 '.repeat(80)}텔라몬 부근${' 라마바'.repeat(80)}`;
+  const parts = highlightExcerpt(long, searchTerms('텔라몬'));
+  assert.deepEqual(parts.filter((part) => part.match).map((part) => part.text), ['텔라몬']);
+  assert.ok(parts.map((part) => part.text).join('').length < 220);
+});
+
+test('inline notes never change the translation and every anchored note gets one marker', () => {
+  let anchored = 0;
+  for (const book of books) for (const passage of book.passages) {
+    const parts = splitAtNotes(passage.korean, passage.notes);
+    assert.equal(parts.map((part) => part.text + (part.word ?? '') + (part.particle ?? '')).join(''), passage.korean, passage.id);
+    const expected = passage.notes.filter((note) => note.anchor).length;
+    assert.equal(parts.filter((part) => part.noteIndex !== undefined).length, expected, passage.id);
+    anchored += expected;
+  }
+  assert.equal(anchored, 25);
+  const two = splitAtNotes('가나 다라마 바', [{ text: '1', anchor: '다' }, { text: '2', anchor: '라' }]);
+  assert.equal(two.map((part) => part.text + (part.word ?? '') + (part.particle ?? '')).join(''), '가나 다라마 바');
+  assert.equal(two.filter((part) => part.noteIndex !== undefined).length, 2);
+});
+
+test('Polybius book 2 has an editorial title for each chapter', () => {
+  const second = books.find((book) => book.sourceId === 'polybius' && book.book === 2);
+  assert.deepEqual(Object.keys(second.chapterTitles), second.chapters);
+});
+
+test('damaged reading settings fall back to the defaults', () => {
+  for (const raw of [null, '{', '42', '{"size":99,"font":"x","theme":"y"}']) assert.deepEqual(parseSettings(raw), DEFAULT_SETTINGS);
+  assert.deepEqual(parseSettings('{"size":3,"font":"serif","theme":"dark"}'), { size: 3, font: 'serif', theme: 'dark' });
 });

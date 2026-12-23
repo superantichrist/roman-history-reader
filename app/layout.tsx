@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { SETTINGS_BOOT_SCRIPT } from '../lib/reader-settings';
 import './globals.css';
 
 const publicUrl = 'https://superantichrist.github.io/roman-history-reader/';
@@ -34,5 +35,10 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="ko"><body>{children}</body></html>;
+  return (
+    <html lang="ko" suppressHydrationWarning>
+      <head><script dangerouslySetInnerHTML={{ __html: SETTINGS_BOOT_SCRIPT }} /></head>
+      <body>{children}</body>
+    </html>
+  );
 }

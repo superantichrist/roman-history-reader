@@ -79,7 +79,7 @@ export function ReaderLibrary({ site, bookmarks, current, open, onOpenChange }: 
             </p>}
             {!bookmarks.ready && <p>북마크를 불러오는 중…</p>}
             {bookmarks.ready && !bookmarks.error && entries.length === 0 && <p className="bookmark-empty">
-              {filter === 'all' ? '저장한 북마크가 없습니다. 문단 옆의 책갈피 버튼으로 저장하세요.' : '이 작품에 저장한 북마크가 없습니다.'}
+              {filter === 'all' ? '저장한 북마크가 없습니다. 문단의 절 번호를 누르면 책갈피 버튼이 나옵니다.' : '이 작품에 저장한 북마크가 없습니다.'}
             </p>}
             {entries.map((entry) => (
               <article className="bookmark-entry" key={entry.id}>

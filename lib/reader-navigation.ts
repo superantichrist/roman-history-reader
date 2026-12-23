@@ -87,10 +87,6 @@ export function swipeDirection(dx: number, dy: number, elapsedMs: number) {
   return dx < 0 ? 1 : -1;
 }
 
-export function normalizeSearch(value: string) {
-  return value.normalize('NFD').replace(/\p{M}/gu, '').normalize('NFC').toLocaleLowerCase().replace(/ς/g, 'σ').replace(/\s+/g, ' ').trim();
-}
-
 export function collectSearchResults<T>(groups: T[][], limit = 80) {
   const results: T[] = [];
   for (let index = 0; results.length < limit; index += 1) {
