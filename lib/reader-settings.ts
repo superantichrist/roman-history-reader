@@ -5,9 +5,10 @@ export type ReaderSettings = {
   size: number;
   font: 'sans' | 'serif';
   theme: 'light' | 'dark' | 'system';
+  guides: 'open' | 'closed';
 };
 
-export const DEFAULT_SETTINGS: ReaderSettings = { size: 1, font: 'sans', theme: 'light' };
+export const DEFAULT_SETTINGS: ReaderSettings = { size: 1, font: 'sans', theme: 'light', guides: 'open' };
 
 export function parseSettings(raw: string | null): ReaderSettings {
   try {
@@ -17,6 +18,7 @@ export function parseSettings(raw: string | null): ReaderSettings {
       size: Number.isInteger(value.size) && value.size >= 0 && value.size < TEXT_SCALES.length ? value.size : DEFAULT_SETTINGS.size,
       font: value.font === 'serif' ? 'serif' : 'sans',
       theme: value.theme === 'dark' || value.theme === 'system' ? value.theme : 'light',
+      guides: value.guides === 'closed' ? 'closed' : 'open',
     };
   } catch {
     return DEFAULT_SETTINGS;

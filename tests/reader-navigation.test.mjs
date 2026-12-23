@@ -150,21 +150,28 @@ test('inline notes never change the translation and every anchored note gets one
   assert.equal(two.filter((part) => part.noteIndex !== undefined).length, 2);
 });
 
-test('chapters carry no spoiler titles, and reading guides only name people in their own passage', () => {
-  const guided = [];
+test('chapters carry no spoiler titles, and reading guides only name people already met in the text', () => {
+  let guided = 0;
   for (const book of books) {
     assert.equal(book.chapterTitles, undefined);
-    for (const passage of book.passages) if (passage.guide) {
-      guided.push(passage.id);
-      for (const block of passage.guide.blocks) if (block.kind === 'chain') {
-        for (const item of block.items) if (item.name) assert.ok(passage.korean.includes(item.name), `${passage.id}: ${item.name}`);
+    let read = '';
+    for (const passage of book.passages) {
+      read += ` ${passage.korean}`;
+      if (!passage.guide) continue;
+      guided += 1;
+      assert.ok(passage.guide.blocks.length > 0, passage.id);
+      for (const block of passage.guide.blocks) {
+        assert.ok((block.items ?? block.steps ?? block.sides).length > 0, passage.id);
+        for (const item of block.items ?? []) if (item.name) assert.ok(read.includes(item.name), `${passage.id}: ${item.name}`);
       }
     }
   }
-  assert.deepEqual(guided, ['polybius-02-2-001-004', 'polybius-02-2-005-011']);
+  assert.equal(guided, 163);
+  const book2 = books.find((book) => book.sourceId === 'polybius' && book.book === 2);
+  assert.equal(new Set(book2.passages.filter((p) => p.guide).map((p) => p.chapter)).size, 71);
 });
 
 test('damaged reading settings fall back to the defaults', () => {
   for (const raw of [null, '{', '42', '{"size":99,"font":"x","theme":"y"}']) assert.deepEqual(parseSettings(raw), DEFAULT_SETTINGS);
-  assert.deepEqual(parseSettings('{"size":3,"font":"serif","theme":"dark"}'), { size: 3, font: 'serif', theme: 'dark' });
+  assert.deepEqual(parseSettings('{"size":3,"font":"serif","theme":"dark"}'), { size: 3, font: 'serif', theme: 'dark', guides: 'open' });
 });

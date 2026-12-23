@@ -81,12 +81,12 @@ type PassageChronology = {
   resolution?: 'chapter';
 };
 
-type GuideBlock =
-  | { kind: 'chain'; title: string; items: Array<
-      | { name: string; detail: string; side?: string; tone?: 'support' | 'attack' }
-      | { arrow: 'right' | 'left'; tone: 'support' | 'attack' | 'neutral'; label: string }> }
-  | { kind: 'steps'; title: string; steps: string[] }
-  | { kind: 'debate'; title: string; sides: Array<{ name: string; text: string }>; result: string; remark?: string };
+type GuideBlock = { title?: string; remark?: string } & (
+  | { kind: 'chain'; items: Array<
+      | { name: string; detail?: string; side?: string; tone?: 'support' | 'attack' }
+      | { arrow: 'right' | 'left' | 'none'; tone: 'support' | 'attack' | 'neutral'; label: string }> }
+  | { kind: 'steps'; steps: string[] }
+  | { kind: 'debate'; sides: Array<{ name: string; text: string }>; result?: string });
 
 type Passage = {
   id: string;
@@ -382,23 +382,23 @@ function KoreanText({ passage, firstNote }: { passage: Passage; firstNote: numbe
 }
 
 /** Editorial help kept visibly apart from the author's words. */
-function ReadingGuide({ guide }: { guide: NonNullable<Passage['guide']> }) {
+function ReadingGuide({ guide, open }: { guide: NonNullable<Passage['guide']>; open: boolean }) {
   return (
-    <details className="reading-guide" open>
+    <details className="reading-guide" open={open}>
       <summary>풀이 <small>번역문이 아닌 편집자의 정리입니다</small></summary>
-      {guide.blocks.map((block) => (
-        <section key={block.title}>
-          <h3>{block.title}</h3>
+      {guide.blocks.map((block, blockIndex) => (
+        <section key={blockIndex}>
+          {block.title && <h3>{block.title}</h3>}
           {block.kind === 'chain' && (
             <div className="guide-chain">
-              {block.items.map((item) => 'name' in item ? (
-                <div className="guide-person" key={item.name} data-tone={item.tone}>
+              {block.items.map((item, index) => 'name' in item ? (
+                <div className="guide-person" key={index} data-tone={item.tone}>
                   {item.side && <em>{item.side}</em>}
                   <strong>{item.name}</strong>
-                  <span>{item.detail}</span>
+                  {item.detail && <span>{item.detail}</span>}
                 </div>
               ) : (
-                <div className="guide-arrow" key={item.label} data-direction={item.arrow} data-tone={item.tone}><span>{item.label}</span><i aria-hidden="true" /></div>
+                <div className="guide-arrow" key={index} data-direction={item.arrow} data-tone={item.tone}><span>{item.label}</span><i aria-hidden="true" /></div>
               ))}
             </div>
           )}
@@ -406,9 +406,10 @@ function ReadingGuide({ guide }: { guide: NonNullable<Passage['guide']> }) {
           {block.kind === 'debate' && (
             <div className="guide-debate">
               {block.sides.map((side) => <div key={side.name}><strong>{side.name}</strong><p>{side.text}</p></div>)}
-              <p><strong>결론</strong> {block.result}{block.remark && <small>{block.remark}</small>}</p>
+              {block.result && <p><strong>결론</strong> {block.result}</p>}
             </div>
           )}
+          {block.remark && <p className="guide-remark">{block.remark}</p>}
         </section>
       ))}
       {guide.supplement && <p className="guide-supplement"><strong>본문에 없는 보충</strong> {guide.supplement}</p>}
@@ -776,7 +777,7 @@ export function RomanHistoryReader({
 
   const changeSettings = (change: Partial<ReaderSettings>) => {
     const next = { ...settings, ...change };
-    if (next.size !== settings.size || next.font !== settings.font) scrollToPassage(activeRow?.id);
+    if (next.size !== settings.size || next.font !== settings.font || next.guides !== settings.guides) scrollToPassage(activeRow?.id);
     setSettings(next);
     applySettings(next);
     writePreference(SETTINGS_KEY, JSON.stringify(next));
@@ -1058,6 +1059,7 @@ export function RomanHistoryReader({
                   </div>
                 </fieldset>
                 <Choices label="한국어 글꼴" value={settings.font} options={[['sans', '고딕'], ['serif', '명조']]} onChange={(font) => changeSettings({ font })} />
+                {book.passages.some((passage) => passage.guide) && <Choices label="풀이" value={settings.guides} options={[['open', '펼치기'], ['closed', '접기']]} onChange={(guides) => changeSettings({ guides })} />}
                 <Choices label="화면 밝기" value={settings.theme} options={[['light', '밝게'], ['dark', '어둡게'], ['system', '기기 따름']]} onChange={(theme) => changeSettings({ theme })} />
               </PopoverContent>
             </Popover>
@@ -1155,7 +1157,7 @@ export function RomanHistoryReader({
                       )}
                     </div>
                   </div>
-                  {passage.guide && <ReadingGuide guide={passage.guide} />}
+                  {passage.guide && <ReadingGuide guide={passage.guide} open={settings.guides === 'open'} />}
                   {passage.illustration && (
                     <figure className="passage-illustration">
                       <Image
